@@ -143,17 +143,21 @@ def q5_waiting(claims: pd.DataFrame) -> pd.DataFrame:
 # ---- Q6 CSE 2013 ------------------------------------------------------------------------------------------------
 def q6_compare(cse: pd.DataFrame, pairs: pd.DataFrame, alias: pd.DataFrame) -> pd.DataFrame:
     """Each crop CSE (2013) printed as registered without an MRL, with its status now: still_no_mrl | now_mrl |
-    not_registered_now | unmapped (crop name not in the crop map or the CSE alias table)."""
+    not_registered_now | non_food (crop outside the food strata) | unmapped (pesticide or crop name not mapped)."""
     from lmc.names import crop_keys, mrl_keys
     al = dict(zip(alias["name_raw"], alias["crop_key"]))
     pal = {"2,4 \u2013 D": "2,4-d", "2,4 - D": "2,4-d"}
     cat = {(p, c): k for p, c, k in zip(pairs["pesticide_key"], pairs["crop_key"], pairs["category"])}
+    food_crops = set(pairs.loc[pairs["stratum"].isin(["field_crop", "stored_product"]), "crop_key"])
+    known = set(pairs["crop_key"])
     out = []
     for r in cse[(cse["column"] == "registered_no_mrl") & (cse["crop_raw"] != "")].to_dict("records"):
         pk = (mrl_keys(r["pesticide"]) or [pal.get(r["pesticide"].replace("\ufffd", "\u2013"), "")])[0]
         cks = [al[r["crop_raw"]]] if r["crop_raw"] in al else crop_keys(r["crop_raw"])
-        if not cks:
+        if not cks or not pk:
             status = "unmapped"
+        elif all(ck in known and ck not in food_crops for ck in cks):
+            status = "non_food"                           # outside the food census: not compared
         else:
             ks = [cat.get((pk, ck), "") for ck in cks]
             status = ("still_no_mrl" if "registered_no_mrl" in ks else "now_mrl" if "registered_with_mrl" in ks

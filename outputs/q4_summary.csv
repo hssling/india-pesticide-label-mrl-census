@@ -1,5 +1,6 @@
 cxl_level,pairs,pct
 commodity,218,23.8
 group,84,9.2
-none,589,64.4
-subgroup,24,2.6
+none,587,64.2
+not_looked_up,1,0.1
+subgroup,25,2.7

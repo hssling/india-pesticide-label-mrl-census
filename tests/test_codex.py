@@ -39,3 +39,34 @@ def test_parse_detail_reads_rows():
     html = ('<tbody><tr><td><a></a></td><td data-label="Commodities"> Eggplants </td><td>0.5 mg/Kg</td><td>2016</td>'
             '<td>(*)</td><td>Po</td></tr></tbody>')
     assert parse_detail(html) == [{"commodity": "Eggplants", "mrl": "0.5", "year": "2016", "symbols": "(*)", "notes": "Po"}]
+
+
+def _except_case(note, crop, word, commodity="Dry beans (subgroup)"):
+    gap = pd.DataFrame({"pesticide_key": ["fluopyram"], "crop_key": [crop]})
+    cxl = pd.DataFrame({"codex_name": ["Fluopyram (243)"], "commodity": [commodity], "mrl": ["0.15"], "year": ["2016"],
+                        "symbols": [""], "notes": [note]})
+    cmap = pd.DataFrame({"crop_key": [crop], "codex_commodity": [commodity], "level": ["subgroup"], "except_word": [word],
+                         "note": [""]})
+    pmap = pd.DataFrame({"pesticide_key": ["fluopyram"], "codex_name": ["Fluopyram (243)"]})
+    return codex_match(gap, cxl, cmap, pmap).iloc[0]["cxl_level"]
+
+
+def test_except_soya_bean_does_not_exclude_kidney_bean():
+    assert _except_case("Except soya bean (dry).", "kidney bean", "bean") == "subgroup"
+
+
+def test_except_list_excludes_a_named_crop():
+    assert _except_case("Except chili pepper, fungi, and sweet corn.", "chilli", "chili") == "none"
+    assert _except_case("Except maize and rice.", "rice", "rice") == "none"
+    assert _except_case("Except pistachio nut.", "group:nuts", "nut", "Tree nuts (group)") == "subgroup"
+
+
+def test_crop_without_codex_mapping_is_not_looked_up():
+    assert _except_case("", "betel leaf", "betel", "Unmapped commodity") in ("subgroup",)   # mapped: found
+    gap = pd.DataFrame({"pesticide_key": ["fluopyram"], "crop_key": ["betel leaf"]})
+    cxl = pd.DataFrame({"codex_name": ["Fluopyram (243)"], "commodity": ["Dry beans (subgroup)"], "mrl": ["0.15"],
+                        "year": [""], "symbols": [""], "notes": [""]})
+    cmap = pd.DataFrame({"crop_key": ["rice"], "codex_commodity": ["Rice"], "level": ["commodity"], "except_word": ["rice"],
+                         "note": [""]})
+    pmap = pd.DataFrame({"pesticide_key": ["fluopyram"], "codex_name": ["Fluopyram (243)"]})
+    assert codex_match(gap, cxl, cmap, pmap).iloc[0]["cxl_level"] == "not_looked_up"

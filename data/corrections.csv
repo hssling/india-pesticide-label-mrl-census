@@ -57,3 +57,13 @@ claims,set,mup_fungicide-00424,waiting_period_days,,third read fungicide p37: la
 claims,set,mup_fungicide-00425,waiting_period_days,,third read fungicide p37: last column 'Seed dresser'
 claims,set,mup_fungicide-00985,waiting_period_days,,third read fungicide p84: merged waiting-period cell spans wheat and cotton
 claims,set,mup_pgr-00076,waiting_period_days,,third read pgr p10: script read the method column
+claims,drop,mup_fungicide-00222,,,"third read (final review): wrapped fragment, not a separate use; dose/dilution tails of Tomato row mup_fungicide-00221 (p15)"
+claims,drop,mup_fungicide-00556,,,"third read (final review): wrapped fragment, not a separate use; pest-name tail of Tomato row mup_fungicide-00555 (p46)"
+claims,drop,mup_fungicide-00614,,,"third read (final review): wrapped fragment, not a separate use; pest and dose tail of Rice row mup_fungicide-00613 (p51)"
+claims,drop,mup_fungicide-00986,,,"third read (final review): wrapped fragment, not a separate use; dose tail of Cotton row mup_fungicide-00985 (p84)"
+claims,drop,mup_herbicide-00166,,,"third read (final review): wrapped fragment, not a separate use; weed-list tail of Sugarcane row mup_herbicide-00165 (p28); waiting period 60 already on the parent row"
+claims,drop,mup_herbicide-00434,,,"third read (final review): wrapped fragment, not a separate use; weed and dose tail of Maize row mup_herbicide-00433 (p78)"
+claims,drop,mup_insecticide-00186,,,"third read (final review): wrapped fragment, not a separate use; pest-name tail of Maize row mup_insecticide-00185 (p14)"
+claims,drop,mup_insecticide-00397,,,"third read (final review): wrapped fragment, not a separate use; pest-list and waiting-period text tail of Godown fumigation row mup_insecticide-00396 (p26)"
+claims,drop,mup_insecticide-01038,,,"third read (final review): wrapped fragment, not a separate use; pest and dose tail of Brinjal row mup_insecticide-01037 (p68)"
+claims,drop,mup_pgr-00078,,,"third read (final review): wrapped fragment, not a separate use; timing and dose-note tail of Mango row mup_pgr-00077 (p10)"

@@ -93,3 +93,17 @@ def test_table1_totals_match_census(primary):
     assert t.loc["All registered food uses", "registered"] == o.registered_food
     assert t.loc["All registered food uses", "no_mrl"] == o.no_mrl
     assert t.loc[["Field crops", "Stored products"], "registered"].sum() == o.registered_food
+
+
+def test_q6_non_food_crop_is_not_reported_as_deregistered():
+    from lmc.analyses import q6_compare
+    cse = pd.DataFrame([{"pesticide": "Mancozeb", "column": "registered_no_mrl", "crop_raw": "Tobacco"},
+                        {"pesticide": "Unknownicide", "column": "registered_no_mrl", "crop_raw": "Rice"}])
+    cse = pd.concat([cse, pd.DataFrame([{"pesticide": "Quinalphos", "column": "registered_no_mrl", "crop_raw": "Mustard"}])])
+    pairs = pd.DataFrame([{"pesticide_key": "mancozeb", "crop_key": "tobacco", "category": "", "stratum": "non_food"},
+                          {"pesticide_key": "quinalphos", "crop_key": "mustard", "category": "registered_no_mrl",
+                           "stratum": "field_crop"},
+                          {"pesticide_key": "dimethoate", "crop_key": "mustard", "category": "", "stratum": "processed_food"}])
+    alias = pd.DataFrame(columns=["name_raw", "crop_key"])
+    st = q6_compare(cse, pairs, alias).status_now.tolist()
+    assert st == ["non_food", "unmapped", "still_no_mrl"]          # a crop with an oil row is still a food crop

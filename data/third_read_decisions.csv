@@ -1,0 +1,77 @@
+source_id,pdf_page,product_raw,crop_raw,kind,row_id,script,image_read,decision,basis
+mup_fungicide,6,(continued),Sugar beet,missing_in_image_read,mup_fungicide-00063,-,,script_confirmed,page image: separate use row; top row; crop carried from previous page
+mup_fungicide,7,(continued),Wheat,missing_in_image_read,mup_fungicide-00086,Only one time seed treatment required,,script_confirmed,page image: separate use row; top row; waiting period printed as text
+mup_fungicide,16,(continued),Tomato,missing_in_image_read,mup_fungicide-00222,,,wrapped_fragment_dropped,page image: dose/dilution tails of Tomato row mup_fungicide-00221 (p15); dropped in data/corrections.csv
+mup_fungicide,19,(continued),Groundnut,missing_in_image_read,mup_fungicide-00261,-,,script_confirmed,page image: separate use row; top row; crop carried from previous page
+mup_fungicide,32,(continued),Potato,value_differs,mup_fungicide-00378,-,,agree_both_missing,both reads show no waiting period
+mup_fungicide,37,Tebuconazole 5.4% w/w FS,Chickpea,value_differs,mup_fungicide-00424,-,Seed dresser,corrected,data/corrections.csv row(s) for mup_fungicide-00424
+mup_fungicide,37,Tebuconazole 5.4% w/w FS,Groundnut,value_differs,mup_fungicide-00423,-,Seed dresser,corrected,data/corrections.csv row(s) for mup_fungicide-00423
+mup_fungicide,37,Tebuconazole 5.4% w/w FS,Wheat,value_differs,mup_fungicide-00425,,Seed dresser,corrected,data/corrections.csv row(s) for mup_fungicide-00425
+mup_fungicide,39,(continued),Soybean,missing_in_image_read,mup_fungicide-00446,28,,script_confirmed,page image: separate use row; own doses (drone application) and waiting period 28
+mup_fungicide,47,(continued),Tomato,missing_in_image_read,mup_fungicide-00556,,,wrapped_fragment_dropped,page image: pest-name tail of Tomato row mup_fungicide-00555 (p46); dropped in data/corrections.csv
+mup_fungicide,52,(continued),Rice,missing_in_image_read,mup_fungicide-00614,,,wrapped_fragment_dropped,page image: pest and dose tail of Rice row mup_fungicide-00613 (p51); dropped in data/corrections.csv
+mup_fungicide,57,Carboxin37.5%+ Thiram37.5%WS,Soybean,value_differs,mup_fungicide-00686,Being seed treatment,Being seed treatment waiting not required,agree_text_form,both reads give a text statement (the image read is longer)
+mup_fungicide,84,Sedaxane 2.2% w/w + Fludioxonil 2.2% w/w + Thiamethoxam 22.8%w/w FS,Cotton,value_differs,mup_fungicide-00985,,"Seed treatment is done at the time of sowing, hence waiting period is not applicable.",corrected,data/corrections.csv row(s) for mup_fungicide-00985
+mup_fungicide,85,(continued),Cotton,missing_in_image_read,mup_fungicide-00986,,,wrapped_fragment_dropped,page image: dose tail of Cotton row mup_fungicide-00985 (p84); dropped in data/corrections.csv
+mup_fungicide,91,(continued),Cucumber,missing_in_image_read,mup_fungicide-01059,05 days,,corrected,data/corrections.csv row(s) for mup_fungicide-01059
+mup_fungicide,91,(continued),Grape,missing_in_image_read,mup_fungicide-01058,14 days,,corrected,data/corrections.csv row(s) for mup_fungicide-01058
+mup_fungicide,91,(continued),Potato,missing_in_image_read,mup_fungicide-01057,20 days,,corrected,data/corrections.csv row(s) for mup_fungicide-01057
+mup_fungicide,91,(continued),Tomato,missing_in_image_read,mup_fungicide-01056,5 days,,corrected,data/corrections.csv row(s) for mup_fungicide-01056
+mup_fungicide,91,Valifenalate 6% + Mancozeb 60% WG,Cucumber,missing_in_script,,,05 days,corrected,image row matches a corrected or added row on this page (data/corrections.csv)
+mup_fungicide,91,Valifenalate 6% + Mancozeb 60% WG,Grape,missing_in_script,,,14 days,corrected,image row matches a corrected or added row on this page (data/corrections.csv)
+mup_fungicide,91,Valifenalate 6% + Mancozeb 60% WG,Potato,missing_in_script,,,20 days,corrected,image row matches a corrected or added row on this page (data/corrections.csv)
+mup_fungicide,91,Valifenalate 6% + Mancozeb 60% WG,Tomato,missing_in_script,,,5 days,corrected,image row matches a corrected or added row on this page (data/corrections.csv)
+mup_herbicide,11,"2,4-D Ethyl Ester 20 % WP",Sorghum,value_differs,mup_herbicide-00064,,-,agree_both_missing,both reads show no waiting period
+mup_herbicide,29,(continued),Sugarcane,missing_in_image_read,mup_herbicide-00166,60,,wrapped_fragment_dropped,page image: weed-list tail of Sugarcane row mup_herbicide-00165 (p28); waiting period 60 already on the parent row; dropped in data/corrections.csv
+mup_herbicide,69,Penoxsulam 2% + Oxadiazon 21 % w/w SC,Paddy (Transplanted rice),value_differs,mup_herbicide-00390,78 78,78,agree_value,same value; the script read it printed twice
+mup_herbicide,79,(continued),Maize,missing_in_image_read,mup_herbicide-00434,,,wrapped_fragment_dropped,page image: weed and dose tail of Maize row mup_herbicide-00433 (p78); dropped in data/corrections.csv
+mup_insecticide,15,(continued),Maize,missing_in_image_read,mup_insecticide-00186,,,wrapped_fragment_dropped,page image: pest-name tail of Maize row mup_insecticide-00185 (p14); dropped in data/corrections.csv
+mup_insecticide,23,(continued),Bhindi (Okra),missing_in_image_read,mup_insecticide-00317,01,,script_confirmed,page image: separate use row; top row; crop carried from previous page
+mup_insecticide,27,(continued),Godown fumigation,missing_in_image_read,mup_insecticide-00397,hr. followed by 24 hr. complete Aeration waiting period of 24 hr.,,wrapped_fragment_dropped,page image: pest-list and waiting-period text tail of Godown fumigation row mup_insecticide-00396 (p26); dropped in data/corrections.csv
+mup_insecticide,46,(continued),Bhindi (Okra),missing_in_image_read,mup_insecticide-00759,-,,script_confirmed,page image: separate use row; top row; crop carried from previous page
+mup_insecticide,51,(continued),Cotton,value_differs,mup_insecticide-00858,8-10 ml/kg seed,10-15 ml/kg seed,corrected,data/corrections.csv row(s) for mup_insecticide-00858
+mup_insecticide,51,(continued),Groundnut,value_differs,mup_insecticide-00861,3 ml/kg seed,6-8 ml/kg seed,corrected,data/corrections.csv row(s) for mup_insecticide-00861
+mup_insecticide,51,(continued),Maize,value_differs,mup_insecticide-00854,8,This is used as seed dresser,corrected,data/corrections.csv row(s) for mup_insecticide-00854
+mup_insecticide,51,(continued),Okra (Bhindi),value_differs,mup_insecticide-00853,5.7,This is used as seed dresser,corrected,data/corrections.csv row(s) for mup_insecticide-00853
+mup_insecticide,51,(continued),Soybean,value_differs,mup_insecticide-00859,4 ml/kg seed,6-8 ml/kg seed,corrected,data/corrections.csv row(s) for mup_insecticide-00859
+mup_insecticide,51,(continued),Sunflower,value_differs,mup_insecticide-00855,10,This is used as seed dresser,corrected,data/corrections.csv row(s) for mup_insecticide-00855
+mup_insecticide,51,Thiamethoxam 30 % WS (Seed treatment),Cotton,value_differs,mup_insecticide-00865,8-10 ml/kg seed,,corrected,data/corrections.csv row(s) for mup_insecticide-00865
+mup_insecticide,51,Thiamethoxam 30 % WS (Seed treatment),Groundnut,value_differs,mup_insecticide-00868,3 ml/kg seed,,corrected,data/corrections.csv row(s) for mup_insecticide-00868
+mup_insecticide,51,Thiamethoxam 30 % WS (Seed treatment),Maize,value_differs,mup_insecticide-00863,6 ml/kg seed,,corrected,data/corrections.csv row(s) for mup_insecticide-00863
+mup_insecticide,51,Thiamethoxam 30 % WS (Seed treatment),Soybean,value_differs,mup_insecticide-00866,4 ml/kg seed,,corrected,data/corrections.csv row(s) for mup_insecticide-00866
+mup_insecticide,51,Thiamethoxam 70 % WS,Cotton,value_differs,mup_insecticide-00870,430,Use as seed dresser at the time of sowing,corrected,data/corrections.csv row(s) for mup_insecticide-00870
+mup_insecticide,51,Thiamethoxam 70 % WS,Okra (Bhindi),value_differs,mup_insecticide-00871,286,Use as seed dresser at the time of sowing,corrected,data/corrections.csv row(s) for mup_insecticide-00871
+mup_insecticide,53,(continued),Potato,value_differs,mup_insecticide-00891,77 77,77,agree_value,same value; the script read it printed twice
+mup_insecticide,58,(continued),Paddy (Rice),missing_in_image_read,mup_insecticide-00940,21,,corrected,data/corrections.csv row(s) for mup_insecticide-00940
+mup_insecticide,58,",",Paddy (Rice),missing_in_script,,,21,corrected,image row matches a corrected or added row on this page (data/corrections.csv)
+mup_insecticide,69,(continued),Brinjal,missing_in_image_read,mup_insecticide-01038,,,wrapped_fragment_dropped,page image: pest and dose tail of Brinjal row mup_insecticide-01037 (p68); dropped in data/corrections.csv
+mup_insecticide,83,Pyraclostrobin 3.5% + Thiram 15.0% + Clothianidin 22.5% FS,Ground nut,missing_in_script,,,Not applicable for seed treatment,same_use_other_key,same use; the reads keyed the crop cell differently (pest names or a bracketed note)
+mup_insecticide,83,Pyraclostrobin 3.5% + Thiram 15.0% + Clothianidin 22.5% FS,Ground nut (Seed Treatment),missing_in_image_read,mup_insecticide-01201,Not applicable for seed treatment,,same_use_other_key,same use; the reads keyed the crop cell differently (pest names or a bracketed note)
+mup_insecticide,93,Temephos 1% granules,"Clean (Standing water, Shallow Ponds, Lakes, Woodland pools)",missing_in_script,,,,non_food_site,"crop cell names a public-health or household site, not a food crop"
+mup_insecticide,93,Temephos 1% granules,"Highly polluted (Drains, Cesspits)",missing_in_script,,,,non_food_site,"crop cell names a public-health or household site, not a food crop"
+mup_insecticide,93,Temephos 1% granules,"Moderately Polluted (Tidal waters, Marshes, Swamps, Etc)",missing_in_script,,,,non_food_site,"crop cell names a public-health or household site, not a food crop"
+mup_insecticide,93,Temephos 1% granules,"Ponds, Step wells",missing_in_script,,,,non_food_site,"crop cell names a public-health or household site, not a food crop"
+mup_insecticide,97,(continued),"For impregnation of polyester , nylon and cotton bed net",missing_in_script,,,,non_food_site,"crop cell names a public-health or household site, not a food crop"
+mup_insecticide,97,Deltamethrin 02.50 % WP,Grain and seeds in stacks,missing_in_script,,,,same_use_other_key,same use; the reads keyed the crop cell differently (pest names or a bracketed note)
+mup_insecticide,97,Deltamethrin 02.50 % WP,"Lesser grain borer Rice moth, Saw toothed grain beetle, Red flour beetle, Khapra beetle, Almond moth",missing_in_image_read,mup_insecticide-01329,-,,same_use_other_key,same use; the reads keyed the crop cell differently (pest names or a bracketed note)
+mup_insecticide,97,Deltamethrin 02.50 % WP,Rice weevil,missing_in_image_read,mup_insecticide-01330,-,,same_use_other_key,same use; the reads keyed the crop cell differently (pest names or a bracketed note)
+mup_insecticide,97,Deltamethrin 02.50 % WP,"Walls, Ceilings & Floor",missing_in_script,,,,non_food_site,"crop cell names a public-health or household site, not a food crop"
+mup_insecticide,97,Diflubenzuron 02 % Tablets,Unused Coolers,missing_in_script,,,,non_food_site,"crop cell names a public-health or household site, not a food crop"
+mup_insecticide,97,Diflubenzuron 20 % + Deltamethrin 02% SC,Poultry Manure & kitchen garbage,missing_in_script,,,-,non_food_site,"crop cell names a public-health or household site, not a food crop"
+mup_insecticide,98,(continued),"In poultry manure garbage, filth & dumping areas",missing_in_script,,,,non_food_site,"crop cell names a public-health or household site, not a food crop"
+mup_insecticide,98,(continued),"Sewage pits, Soak pits, Latrines, Septic tanks",missing_in_script,,,,non_food_site,"crop cell names a public-health or household site, not a food crop"
+mup_insecticide,99,D-Allethrin 21.97 % w/w Mosquito Mat.,"Open Area like Park, Garden and FarmHouses etc. only.",missing_in_script,,,,non_food_site,"crop cell names a public-health or household site, not a food crop"
+mup_insecticide,101,Imidacloprid 21 % + Beta-cyfluthrin 10.50 % w/w SC,"Hospitals, Houses, Commercial establishments, Hotels, Dormitories, Old age Homes, Hostels, etc.",missing_in_script,,,,non_food_site,"crop cell names a public-health or household site, not a food crop"
+mup_insecticide,101,Imidacloprid 21 % + Beta-cyfluthrin 10.50 % w/w SC,"Houses, Factories, Offices,Market places, Restaurants, Hotels, Shops, Ships, Hospital, Poultry, Diaries, Cattle sheds etc",missing_in_script,,,,non_food_site,"crop cell names a public-health or household site, not a food crop"
+mup_insecticide,101,Imidacloprid 21 % + Beta-cyfluthrin 10.50 % w/w SC,"Houses, factories, offices, market places, restaurants, hotels, shops, ships, hospitals etc.",missing_in_script,,,,non_food_site,"crop cell names a public-health or household site, not a food crop"
+mup_insecticide,101,Imidacloprid 21 % + Beta-cyfluthrin 10.50 % w/w SC,"Private Houses, Factories, Offices, Market places, Restaurants, Hotels, Shops, Ships, Hospital etc.",missing_in_script,,,,non_food_site,"crop cell names a public-health or household site, not a food crop"
+mup_insecticide,102,Lambda-cyhalothrin 02.43 % CS,Non-porous surfaces,missing_in_script,,,,non_food_site,"crop cell names a public-health or household site, not a food crop"
+mup_insecticide,102,Lambda-cyhalothrin 02.43 % CS,Porous surfaces,missing_in_script,,,,non_food_site,"crop cell names a public-health or household site, not a food crop"
+mup_pgr,2,Alpha Naphthyl Acetic Acid 4.5% SL (Na salt),Grapes,value_differs,mup_pgr-00003,- -,-,agree_both_missing,both reads show no waiting period
+mup_pgr,2,Alpha Naphthyl Acetic Acid 4.5% SL (Na salt),Mango,value_differs,mup_pgr-00002,- -,-,agree_both_missing,both reads show no waiting period
+mup_pgr,2,Alpha Naphthyl Acetic Acid 4.5% SL (Na salt),Pineapple,value_differs,mup_pgr-00004,- -,-,agree_both_missing,both reads show no waiting period
+mup_pgr,3,(continued),Pineapple,missing_in_image_read,mup_pgr-00005,-,,script_confirmed,page image: separate use row; top row; crop carried from previous page
+mup_pgr,4,Ethephon 20% WP,Mango,missing_in_script,,,NA,corrected,image row matches a corrected or added row on this page (data/corrections.csv)
+mup_pgr,7,(continued),Rice,missing_in_image_read,mup_pgr-00050,,,script_confirmed,page image: separate use row; top row; waiting-period cell blank
+mup_pgr,10,"Paclobutrazol 23% SC (W/W) / (25% W/V) (Import Source:- PGR International Pty. Ltd., 4 Dairy road, Werribee Vic. 3030 Australia)",Mango,value_differs,mup_pgr-00076,Make a round furrow about 5 to 10 cms deep at least 30 cm away from the trunk. Mix the recommended dose with about 5- 10 litres of clean water and apply to the furrow. Fill up with soil after application and irrigate once or twice a month subsequently,Waiting Period - NIL as the chemical is applied 8 months before harvest of fruits,corrected,data/corrections.csv row(s) for mup_pgr-00076
+mup_pgr,11,(continued),Mango,missing_in_image_read,mup_pgr-00078,,,wrapped_fragment_dropped,page image: timing and dose-note tail of Mango row mup_pgr-00077 (p10); dropped in data/corrections.csv

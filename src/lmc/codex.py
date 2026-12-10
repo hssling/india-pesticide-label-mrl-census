@@ -26,6 +26,18 @@ def parse_detail(html: str) -> list[dict]:
     return out
 
 
+def excluded(note: str, word: str) -> bool:
+    """True when a CXL note's 'Except ...' list names the crop: the clause after 'except' is split into items (commas,
+    'and', 'or'; parentheses and trailing sentences dropped) and an item names the crop when it begins with the crop's
+    except_word ('soya bean' does not name 'bean'; 'chili pepper' names 'chili')."""
+    m = re.search(r"\bexcept(?:\s+for)?\s+([^.]*)", note, re.I)
+    if not m or not word:
+        return False
+    items = re.split(r",|\band\b|\bor\b", re.sub(r"\([^)]*\)?", " ", m.group(1).lower()))
+    w = word.lower().strip()
+    return any(re.match(re.escape(w), " ".join(i.split())) for i in items if i.strip())
+
+
 def codex_match(gap: pd.DataFrame, cxl: pd.DataFrame, crop_codex: pd.DataFrame, pest_codex: pd.DataFrame
                 ) -> pd.DataFrame:
     """For each gap pair: the most specific CXL (commodity > subgroup > group) on a Codex commodity mapped to the crop,
@@ -36,13 +48,14 @@ def codex_match(gap: pd.DataFrame, cxl: pd.DataFrame, crop_codex: pd.DataFrame, 
     for p, c in zip(gap["pesticide_key"], gap["crop_key"]):
         name = pmap.get(p)
         level, mrl, comm = ("not_looked_up", "", "") if name is None else ("none", "", "")
-        if name:
+        if name and not (crop_codex["crop_key"] == c).any():
+            level = "not_looked_up"                       # no Codex commodity mapped for the crop: not checked
+        elif name:
             rows = cxl[cxl["codex_name"] == name]
             best = None
             for m in crop_codex[crop_codex["crop_key"] == c].to_dict("records"):
                 for r in rows[rows["commodity"] == m["codex_commodity"]].to_dict("records"):
-                    note = str(r.get("notes", "")).lower()
-                    if "except" in note and m["except_word"] and m["except_word"].lower() in note:
+                    if excluded(str(r.get("notes", "")), m["except_word"]):
                         continue
                     rank = LEVEL_ORDER.index(m["level"])
                     if best is None or rank < best[0]:

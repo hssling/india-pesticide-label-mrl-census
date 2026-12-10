@@ -1,20 +1,20 @@
-pesticide,not_registered_now,now_mrl,still_no_mrl
-"2,4 – D",0,1,0
-Acephate,0,1,0
-Captan,2,1,0
-Carbendazim,2,2,0
-Carbofuran,3,1,1
-Chlorpyrifos,0,0,3
-Cypermethrin,0,1,1
-Dichlorvos,7,0,0
-Dimethoate,4,1,5
-Malathion,5,0,0
-Mancozeb,3,6,0
-Methyl Parathion,7,0,0
-Monocrotophos,4,0,0
-Paraquat Dichloride,2,1,0
-Phosalone,5,0,3
-Quinalphos,7,8,13
-Triazophos,1,0,0
-Zineb,1,0,4
-all,53,23,30
+pesticide,non_food,not_registered_now,now_mrl,still_no_mrl
+"2,4 – D",0,0,1,0
+Acephate,0,0,1,0
+Captan,2,0,1,0
+Carbendazim,2,0,2,0
+Carbofuran,1,2,1,1
+Chlorpyrifos,0,0,0,3
+Cypermethrin,0,0,1,1
+Dichlorvos,1,6,0,0
+Dimethoate,2,2,1,5
+Malathion,1,4,0,0
+Mancozeb,1,2,6,0
+Methyl Parathion,0,7,0,0
+Monocrotophos,1,3,0,0
+Paraquat Dichloride,2,0,1,0
+Phosalone,1,4,0,3
+Quinalphos,1,6,8,13
+Triazophos,0,1,0,0
+Zineb,1,0,0,4
+all,16,37,23,30

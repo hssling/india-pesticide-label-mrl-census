@@ -16,7 +16,7 @@ aluminium phosphide,group:nuts,Hydrogen Phosphide (46),commodity,0.01,Tree nuts 
 aluminium phosphide,group:spices,Hydrogen Phosphide (46),commodity,0.01,Spices
 aluminium phosphide,group:oil seeds,Hydrogen Phosphide (46),none,,
 aluminium phosphide,rice,Hydrogen Phosphide (46),group,0.1,Cereal grains (group)
-aluminium phosphide,group:processed food,Hydrogen Phosphide (46),none,,
+aluminium phosphide,group:processed food,Hydrogen Phosphide (46),not_looked_up,,
 benzpyrimoxan,rice,,none,,
 bifenazate,grape,Bifenazate (219),commodity,0.7,Grapes
 broflanilide,chilli,Broflanilide (326),none,,
@@ -616,7 +616,7 @@ fluopyram,rice,Fluopyram (243),commodity,4.0,Rice
 fluopyram,apple,Fluopyram (243),group,0.5,Pome fruits (group)
 fluopyram,onion,Fluopyram (243),commodity,0.07,"Onion, bulb"
 fluopyram,mango,Fluopyram (243),commodity,1.0,Mango
-fluopyram,kidney bean,Fluopyram (243),none,,
+fluopyram,kidney bean,Fluopyram (243),subgroup,0.15,Dry beans (subgroup)
 tebuconazole,kidney bean,Tebuconazole (189),none,,
 fluopyram,pomegranate,Fluopyram (243),none,,
 trifloxystrobin,onion,Trifloxystrobin (213),none,,

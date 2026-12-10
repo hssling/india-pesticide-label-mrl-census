@@ -55,3 +55,12 @@ def test_author_sample_is_seeded_capped_and_page_referenced():
     assert {"source_id", "pdf_page", "MATCH_Y_N"} <= set(a.columns) and (a.MATCH_Y_N == "").all()
     small = author_sample(claims.head(900), mrl.head(100), seed=1, frac=0.10, cap=300)
     assert len(small) == 100                                   # 10% of 1,000
+
+
+def test_misspelt_correction_field_raises():
+    claims = pd.DataFrame([{"row_id": "r1", "waiting_period_days": "7"}])
+    mrl = pd.DataFrame(columns=["pdf_page", "pesticide_raw", "food_raw"])
+    corr = pd.DataFrame([{"table": "claims", "row_id": "r1", "action": "set", "field": "waiting_period_day",
+                          "corrected_value": "5"}])
+    with pytest.raises(KeyError, match="field"):
+        apply_corrections(claims, mrl, corr)

@@ -1,0 +1,19 @@
+row_id,verdict,waiting_period_on_page,note
+mup_fungicide-00063,real_row,-,top row; crop carried from previous page
+mup_fungicide-00086,real_row,Only one time seed treatment required,top row; waiting period printed as text
+mup_fungicide-00222,wrapped_fragment,,dose/dilution tails of Tomato row mup_fungicide-00221 (p15)
+mup_fungicide-00261,real_row,-,top row; crop carried from previous page
+mup_fungicide-00446,real_row,28,own doses (drone application) and waiting period 28
+mup_fungicide-00556,wrapped_fragment,,pest-name tail of Tomato row mup_fungicide-00555 (p46)
+mup_fungicide-00614,wrapped_fragment,,pest and dose tail of Rice row mup_fungicide-00613 (p51)
+mup_fungicide-00986,wrapped_fragment,,dose tail of Cotton row mup_fungicide-00985 (p84)
+mup_herbicide-00166,wrapped_fragment,60,weed-list tail of Sugarcane row mup_herbicide-00165 (p28); waiting period 60 already on the parent row
+mup_herbicide-00434,wrapped_fragment,,weed and dose tail of Maize row mup_herbicide-00433 (p78)
+mup_insecticide-00186,wrapped_fragment,,pest-name tail of Maize row mup_insecticide-00185 (p14)
+mup_insecticide-00317,real_row,01,top row; crop carried from previous page
+mup_insecticide-00397,wrapped_fragment,hr. followed by 24 hr. complete Aeration waiting period of 24 hr.,pest-list and waiting-period text tail of Godown fumigation row mup_insecticide-00396 (p26)
+mup_insecticide-00759,real_row,-,top row; crop carried from previous page
+mup_insecticide-01038,wrapped_fragment,,pest and dose tail of Brinjal row mup_insecticide-01037 (p68)
+mup_pgr-00005,real_row,-,top row; crop carried from previous page
+mup_pgr-00050,real_row,,top row; waiting-period cell blank
+mup_pgr-00078,wrapped_fragment,,timing and dose-note tail of Mango row mup_pgr-00077 (p10)

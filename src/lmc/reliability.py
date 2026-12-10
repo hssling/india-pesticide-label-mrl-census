@@ -63,6 +63,8 @@ def apply_corrections(claims: pd.DataFrame, mrl: pd.DataFrame, corr: pd.DataFram
             if r["action"] == "drop":
                 df = df[~hit].reset_index(drop=True)
             else:
+                if r["field"] not in df.columns:
+                    raise KeyError(f"correction field not in the {r['table']} table: {r['field']}")
                 df.loc[hit, r["field"]] = r["corrected_value"]
         if r["table"] == "claims":
             c = df
