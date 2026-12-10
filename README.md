@@ -1,11 +1,11 @@
 # Registered but unregulated? A census of India's pesticide label claims against its legal residue limits
 
 Pre-registration (v0.1.0, analysis plan v1.0 frozen 10 December 2026): https://doi.org/10.5281/zenodo.25036275.
-Code, data and results (v1.0.0): https://doi.org/10.5281/zenodo.25042720. All versions (concept DOI): https://doi.org/10.5281/zenodo.25036274.
+Code, data and results: v1.0.1 https://doi.org/10.5281/zenodo.25044776 (v1.0.0: https://doi.org/10.5281/zenodo.25042720). All versions (concept DOI): https://doi.org/10.5281/zenodo.25036274.
 
 Code, derived data and outputs for a study by Siddalingaiah H S.
 
-**Status (v1.0.0):** census complete. Every pesticide x crop use registered by India's Central Insecticides Board and
+**Status (v1.0.1):** census complete. Every pesticide x crop use registered by India's Central Insecticides Board and
 Registration Committee (CIB&RC "Major uses of pesticides", as on 30.09.2026) matched to the maximum residue limits
 (MRLs) of FSSAI regulation 2.3.1 in force on the same date: 915 of 1,689 registered food pairs (54.2%) have no MRL for
 the crop. Changes after the pre-registration are logged in `docs/DEVIATIONS.md` (DEV-1 to DEV-8).
