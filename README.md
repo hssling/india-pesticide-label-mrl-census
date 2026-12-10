@@ -8,11 +8,11 @@ Code, derived data and outputs for a study by Siddalingaiah H S.
 **Status (v1.0.0):** census complete. Every pesticide x crop use registered by India's Central Insecticides Board and
 Registration Committee (CIB&RC "Major uses of pesticides", as on 30.09.2026) matched to the maximum residue limits
 (MRLs) of FSSAI regulation 2.3.1 in force on the same date: 915 of 1,689 registered food pairs (54.2%) have no MRL for
-the crop. Changes after the pre-registration are logged in `docs/DEVIATIONS.md` (DEV-1 to DEV-7).
+the crop. Changes after the pre-registration are logged in `docs/DEVIATIONS.md` (DEV-1 to DEV-8).
 
 ## Run
 
-    python -I -m pytest -q                       # 103 tests, including: outputs equal a fresh run on current inputs
+    python -I -m pytest -q                       # 104 tests, including: outputs equal a fresh run on current inputs
     python -I src/09_census.py                   # Q1-Q3 census and sensitivity analyses S1-S6
     python -I src/10_codex.py                    # Q4 Codex coverage (from the archived Codex pages in data_raw/codex)
     python -I src/11_q5_q7.py                    # Q5 waiting periods, Q6 CSE 2013, Q7 default limits

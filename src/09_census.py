@@ -21,6 +21,12 @@ for v in VARIANTS:
         p.to_csv(O / "census_pairs.csv", index=False)
         summarise(p).to_csv(O / "q1_q3_summary.csv", index=False)
         q3_pesticides(p).to_csv(O / "q3_pesticides.csv", index=False)
+        from lmc.analyses import shared_definition_only            # post hoc, DEV-8
+        from lmc.names import mrl_keys
+        _r = lambda f: pd.read_csv(f, dtype=str, keep_default_na=False)  # noqa: E731
+        reg = {k for n in _r(REPO_ROOT / "data" / "registered_pesticides.csv")["name_raw"] for k in mrl_keys(n)}
+        sh = sorted(shared_definition_only(_r(O / "mrl_as_at_2026-09-30.csv"), reg))
+        pd.DataFrame({"pesticide_key": sh}).to_csv(O / "q3_shared_definitions.csv", index=False)
     else:
         p.to_csv(O / f"census_{v}.csv", index=False)
     s = summarise(p).query("level in ['overall', 'stratum']").assign(variant=v)

@@ -120,3 +120,13 @@ def test_q5_merged_cell_reading_fills_blank_rows_only_from_same_product_crop_pag
     merged = q5_waiting(claims, fill_merged=True).set_index("pclass").loc["all"]
     assert (plain["days"], plain["missing"]) == (1, 3)
     assert (merged["days"], merged["missing"]) == (2, 2)      # only the Maize blank takes the printed 21
+
+
+def test_shared_residue_definition_is_not_an_own_mrl():
+    from lmc.analyses import shared_definition_only
+    mrl = pd.DataFrame({"pesticide_raw": ["Sum of benomyl and carbendazim expressed as carbendazim", "Carbaryl",
+                                          "Acephate (expressed as mixture of Methamidophos and acephate)."],
+                        "mrl_mg_kg": ["0.5", "1", "2"]})
+    assert shared_definition_only(mrl, registered={"carbendazim", "acephate"}) == {"benomyl", "methamidophos"}
+    own = pd.concat([mrl, pd.DataFrame({"pesticide_raw": ["Benomyl"], "mrl_mg_kg": ["0.01"]})])     # an entry of its own
+    assert shared_definition_only(own, registered={"carbendazim", "acephate"}) == {"methamidophos"}

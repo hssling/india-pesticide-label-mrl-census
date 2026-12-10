@@ -227,3 +227,22 @@ def table1(pairs: pd.DataFrame, s1: pd.DataFrame, q4: pd.DataFrame) -> pd.DataFr
                    ("pgr", "Plant growth regulators")):
         rows.append(row(lab, pairs[pairs["pclass"].str.split(";").map(lambda x: c in x)]))
     return pd.DataFrame(rows)
+
+
+# ---- residue definitions shared with another active (post hoc, DEV-8) ---------------------------------------------
+def shared_definition_only(mrl: pd.DataFrame, registered: set) -> set:
+    """Pesticides whose every numeric MRL entry is a residue definition shared with a registered active (e.g. 'Sum of
+    benomyl and carbendazim expressed as carbendazim'; the dithiocarbamates expressed as CS2): such an entry is the
+    registered active's limit, not a limit kept for the other pesticide."""
+    from lmc.names import mrl_keys
+    own, shared = set(), set()
+    for name, v in zip(mrl["pesticide_raw"], mrl["mrl_mg_kg"]):
+        if pd.isna(pd.to_numeric(v, errors="coerce")):
+            continue
+        keys = mrl_keys(name)
+        for k in keys:
+            if len(keys) == 1:
+                own.add(k)
+            elif any(o in registered for o in keys if o != k):
+                shared.add(k)
+    return shared - own
