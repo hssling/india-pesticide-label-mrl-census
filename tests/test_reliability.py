@@ -42,3 +42,16 @@ def test_corrections_change_claims():
 def test_wilson_ci():
     lo, hi = wilson(313, 313)
     assert round(lo, 3) == 0.988 and hi == 1.0
+
+
+def test_author_sample_is_seeded_capped_and_page_referenced():
+    from lmc.reliability import author_sample
+    claims = pd.DataFrame({"row_id": [f"c{i}" for i in range(4000)], "pclass": "insecticide", "product_raw": "P",
+                           "crop_raw": "Rice", "waiting_period_raw": "7", "pdf_page": 5})
+    mrl = pd.DataFrame({"pesticide_raw": [f"x{i}" for i in range(600)], "food_raw": "Rice", "mrl_raw": "0.1", "pdf_page": 16})
+    a = author_sample(claims, mrl, seed=20261210, frac=0.10, cap=300)
+    b = author_sample(claims, mrl, seed=20261210, frac=0.10, cap=300)
+    assert len(a) == 300 and a.equals(b)                       # 10% of 4,600 = 460 -> capped at 300; deterministic
+    assert {"source_id", "pdf_page", "MATCH_Y_N"} <= set(a.columns) and (a.MATCH_Y_N == "").all()
+    small = author_sample(claims.head(900), mrl.head(100), seed=1, frac=0.10, cap=300)
+    assert len(small) == 100                                   # 10% of 1,000

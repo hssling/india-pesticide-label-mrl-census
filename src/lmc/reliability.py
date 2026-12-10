@@ -78,3 +78,24 @@ def wilson(k: int, n: int, z: float = 1.96) -> tuple[float, float]:
     c = (p + z * z / (2 * n)) / d
     h = z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / d
     return max(0.0, c - h), min(1.0, c + h)
+
+
+def author_sample(claims: pd.DataFrame, mrl: pd.DataFrame, seed: int, frac: float, cap: int,
+                  mrl_source: str = "fssai_ctr_compendium_2022") -> pd.DataFrame:
+    """Seeded simple random sample of extracted rows (use rows and MRL rows pooled) for the author's check against the
+    printed page: round(frac x rows), at most cap. One row per sampled record with its source file and PDF page."""
+    c = pd.DataFrame({"record": claims["row_id"].astype(str), "source_id": "mup_" + claims["pclass"].astype(str),
+                      "pdf_page": claims["pdf_page"].astype(int), "row_type": "use row",
+                      "item": claims["product_raw"], "crop_or_food": claims["crop_raw"],
+                      "value_extracted": "waiting period: " + claims["waiting_period_raw"].astype(str).replace("", "(blank)")})
+    m = pd.DataFrame({"record": "mrl-" + mrl.index.astype(str), "source_id": mrl_source,
+                      "pdf_page": mrl["pdf_page"].astype(int), "row_type": "MRL row", "item": mrl["pesticide_raw"],
+                      "crop_or_food": mrl["food_raw"],
+                      "value_extracted": "MRL (mg/kg): " + (mrl["mrl_mg_kg"].astype(str).mask(mrl["mrl_mg_kg"].astype(str) == "", mrl["mrl_raw"].astype(str))
+                                                  if "mrl_mg_kg" in mrl else mrl["mrl_raw"].astype(str))})
+    pool = pd.concat([c, m], ignore_index=True)
+    n = min(cap, int(round(frac * len(pool))))
+    s = pool.sample(n=n, random_state=seed).sort_values(["source_id", "pdf_page", "record"]).reset_index(drop=True)
+    s.insert(0, "check_id", [f"A{i + 1:03d}" for i in range(len(s))])
+    s["MATCH_Y_N"], s["NOTE"] = "", ""
+    return s
