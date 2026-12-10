@@ -1,9 +1,9 @@
 source_id,gazette_date,status,scope_pesticide,applied,title,index_source
 fssai_ctr_compendium_2022,2022-01-27,base,true,true,"Compendium version VI (27.01.2022): regulation 2.3.1 identical to version V (19.08.2020), 1097 entries for 219 pesticides",fssai.gov.in
-fssai_draft_2020_pesticides,2020-08-20,draft,true,false,"Draft FSS (Contaminants, Toxins and Residues) Amendment Regulation 2020 (MRL of pesticides, antibiotics, toxins)",pfndai.org/gazette.html
+fssai_draft_2020_pesticides,2020-08-20,draft,true,false,"Draft Amendment Regulation 2020 (pesticides, antibiotics, toxins); finalised 17.10.2024 without changes to reg 2.3.1",gazette copy of the final (author)
 fssai_tea_direction_2023,2023-04-27,direction,true,false,"Direction under Section 16(5) operationalising draft MRLs of five pesticides in tea (sensitivity S3)",pfndai.org/gazette.html; Food Safety Bulletin 2023
 fssai_spice_default_2024,2024-04-08,order,true,false,"Order on MRLs of pesticides for spices and culinary herbs (default 0.1 mg/kg; Q7)",pfndai.org/gazette.html
 fssai_draft_2024_pesticides,2024-09-19,draft,true,false,"Draft Amendment Regulations 2024: comprehensive revision of MRL of pesticides",pfndai.org/gazette.html
-fssai_first_amend_2024,2024-10-22,final,false,false,"First Amendment Regulations 2024: tolerance limit of antibiotics and crop contaminants",pfndai.org/gazette.html
-fssai_amend_2026_metals,2026-05-25,final,false,false,"Amendment Regulations 2026: metal contaminants, naturally occurring toxic substances, antibiotic residues",pfndai.org/gazette.html
-fssai_draft_2026_tea,2026-10-15,draft,true,false,"Draft Amendment Regulations 2026: MRLs of pesticide residues in tea",pfndai.org/gazette.html
+fssai_first_amend_2024,2024-10-17,final,false,false,"First Amendment Regulations 2024 (final of the 20.08.2020 draft; in force 1.4.2025): amends regs 2.2 and 2.3.2 only, not 2.3.1",gazette copy (author)
+fssai_amend_2026_metals,2026-05-14,final,false,false,"Amendment Regulations 2026 (in force 1.12.2026): amends regs 2.1, 2.2 and 2.3.2 only, not 2.3.1",gazette copy (author)
+fssai_draft_2026_tea,2026-10-15,draft,true,false,"Draft Amendment Regulations 2026: MRLs of pesticide residues in tea (reg 2.3.1)",gazette copy (author)
