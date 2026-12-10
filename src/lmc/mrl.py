@@ -18,6 +18,7 @@ import pandas as pd
 from lmc.mup import _page_rows
 
 SERIAL = re.compile(r"^(\d+)\.?\s*(.*)$")
+SUB = re.compile(r"^\(([a-z])\)\s*(.+)$")
 PAIR = re.compile(r"([A-Za-z][A-Za-z ,()]*?)\s*-?\s*(\d+(?:\.\d+)?)")   # hyphen optional: "other food grains 1.5"
 NUMBER = re.compile(r"\s*(\d+(?:\.\d+)?)")
 
@@ -45,7 +46,7 @@ def _table_pages(pdf: Path) -> tuple[int, int]:
 
 def parse_mrl_table(pdf: Path) -> pd.DataFrame:
     start, end = _table_pages(pdf)
-    raw_rows, name, food_pending, started = [], "", "", False
+    raw_rows, name, parent, food_pending, started = [], "", "", "", False
     for pg in range(start, end + 1):
         for cells in _page_rows(pdf, pg):
             if len(cells) != 4:
@@ -57,9 +58,15 @@ def parse_mrl_table(pdf: Path) -> pd.DataFrame:
             if not started or c[0] == "(1)":
                 continue
             m = SERIAL.match(c[0])
+            sub = SUB.match(c[1]) if not c[0] else None
             if m and c[0]:
                 name, food_pending = (c[1] or m.group(2)).strip(), ""
+                parent = name
+            elif sub:                                       # '(a) Alpha Cypermethrin': a sub-entry of the serial entry
+                name, food_pending = sub.group(2).strip(), ""
             elif c[1] and not c[0]:
+                if name == parent:
+                    parent = f"{parent} {c[1]}".strip()
                 name = f"{name} {c[1]}".strip()
             if not name:
                 continue
@@ -68,7 +75,7 @@ def parse_mrl_table(pdf: Path) -> pd.DataFrame:
             elif c[3] and not c[2] and raw_rows and raw_rows[-1]["pesticide_raw"] == name:
                 raw_rows[-1]["mrl_raw"] = f"{raw_rows[-1]['mrl_raw']} {c[3]}".strip()
             elif c[3]:
-                raw_rows.append({"pesticide_raw": name, "food": f"{food_pending} {c[2]}".strip(), "mrl_raw": c[3],
+                raw_rows.append({"pesticide_raw": name, "pesticide_parent_raw": parent, "food": f"{food_pending} {c[2]}".strip(), "mrl_raw": c[3],
                                  "pdf_page": pg})
                 food_pending = ""
     # names that wrap continue after their first food row: take the fullest form of each pesticide's name
@@ -77,7 +84,8 @@ def parse_mrl_table(pdf: Path) -> pd.DataFrame:
         items = expand_compound(r["food"], r["mrl_raw"])
         group = r["food"] if len(items) > 1 or items[0][0] != r["food"] else ""
         for food, val in items:
-            out.append({"pesticide_raw": r["pesticide_raw"], "food_raw": food, "food_group_raw": group,
+            out.append({"pesticide_raw": r["pesticide_raw"].rstrip("”\" "), "pesticide_parent_raw":
+                        r["pesticide_parent_raw"].rstrip("”\" "), "food_raw": food, "food_group_raw": group,
                         "mrl_mg_kg": val, "mrl_raw": r["mrl_raw"], "loq": "*" in r["mrl_raw"], "pdf_page": r["pdf_page"]})
     df = pd.DataFrame(out)
     df["dup_in_source"] = df.duplicated(["pesticide_raw", "food_raw"], keep=False)   # the table lists the pair twice

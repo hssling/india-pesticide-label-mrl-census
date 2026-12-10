@@ -659,7 +659,7 @@ mup_insecticide-00656,insecticide,Agricultural Use,Novaluron 10 % EC,Novaluron,C
 mup_insecticide-00657,insecticide,Agricultural Use,Novaluron 10 % EC,Novaluron,Tomato,Fruit borer,500 – 1000,500,41
 mup_insecticide-00658,insecticide,Agricultural Use,Novaluron 10 % EC,Novaluron,Chilli,"Fruit borer, Tobacco Caterpillar",500,500,41
 mup_insecticide-00659,insecticide,Agricultural Use,Novaluron 10 % EC,Novaluron,Bengal gram,Pod borer,500,500,41
-mup_insecticide-00660,insecticide,Agricultural Use,Novaluron 8.8 w/w % SC,Novaluron 8.8,Cotton,"American boll worm (Helicoverpa armigera), Tobacco caterpillar (Spodoptera litura)",500 -1000,500,41
+mup_insecticide-00660,insecticide,Agricultural Use,Novaluron 8.8 w/w % SC,Novaluron,Cotton,"American boll worm (Helicoverpa armigera), Tobacco caterpillar (Spodoptera litura)",500 -1000,500,41
 mup_insecticide-00661,insecticide,Agricultural Use,Oxydemeton-methyl 25 % EC,Oxydemeton-methyl,Paddy (Rice),Blue leaf hopper,500 – 1000,500,41
 mup_insecticide-00662,insecticide,Agricultural Use,Oxydemeton-methyl 25 % EC,Oxydemeton-methyl,Paddy (Rice),White leaf hopper,500 – 1000,500,41
 mup_insecticide-00663,insecticide,Agricultural Use,Oxydemeton-methyl 25 % EC,Oxydemeton-methyl,Maize,Shoot fly,500 – 1000,500,41
@@ -1006,7 +1006,7 @@ mup_insecticide-01003,insecticide,Combination Product,Chlorantraniliprole 10% w/
 mup_insecticide-01004,insecticide,Combination Product,CHLORANTRANILIPROLE 5.2% + NOVALURON 8.5% SC,CHLORANTRANILIPROLE + NOVALURON,Chickpea,"Pod borer (Helicoverpa armigera),",7,7,64
 mup_insecticide-01005,insecticide,Combination Product,CHLORANTRANILIPROLE 5.2% + NOVALURON 8.5% SC,CHLORANTRANILIPROLE + NOVALURON,Chilli,"Fruit borer (Helicoverpa armigera), Tobacco caterpillar (Spodoptera litura)",7,7,64
 mup_insecticide-01006,insecticide,Combination Product,CHLORANTRANILIPROLE 5.2% + NOVALURON 8.5% SC,CHLORANTRANILIPROLE + NOVALURON,Tomato,"Fruit borer (Helicoverpa armigera), Tobacco caterpillar (Spodoptera litura)",7,7,64
-mup_insecticide-01007,insecticide,Combination Product,Chlorantraniliprole 4.5 % + Novaluron 11.5 + Emamectin Benzoate 1.5 % SE,Chlorantraniliprole + Novaluron 11.5 + Emamectin Benzoate,Brinjal,Shoot & Fruit borer,16,16,64
+mup_insecticide-01007,insecticide,Combination Product,Chlorantraniliprole 4.5 % + Novaluron 11.5 + Emamectin Benzoate 1.5 % SE,Chlorantraniliprole + Novaluron + Emamectin Benzoate,Brinjal,Shoot & Fruit borer,16,16,64
 mup_insecticide-01008,insecticide,Combination Product,Chlorantraniliprole 0.64% + Tebuconazole 3% + Clothianidin 1.92% GR,Chlorantraniliprole + Tebuconazole + Clothianidin,Paddy,Yellow Stem Borer and Sheath Blight,46,46,64
 mup_insecticide-01009,insecticide,Combination Product,Chlorantraniliprole 00.50 % + Thiamethoxam 01 % w/w GR,Chlorantraniliprole + Thiamethoxam,Rice,"Stem borer, Leaf folder, Brown plant hopper, Green leaf hopper",60,60,64
 mup_insecticide-01010,insecticide,Combination Product,Chlorantraniliprole 08.80 % + Thiamethoxam 17.50 % w/w SC,Chlorantraniliprole + Thiamethoxam,Tomato,"Leaf Miner, Whitefly, Fruit borer",36,36,65
@@ -1134,7 +1134,7 @@ mup_insecticide-01131,insecticide,Combination Product,Fipronil 15% + Flonicamid 
 mup_insecticide-01132,insecticide,Combination Product,Fipronil 15% + Flonicamid 15% WDG,Fipronil + Flonicamid,Paddy,"Brown plant hopper, green leaf hopper, stem borer and leaf folder",30,30,76
 mup_insecticide-01133,insecticide,Combination Product,Flonicamid 11.7% + Diafenthiuron 36% WG,Flonicamid + Diafenthiuron,Cotton,"White fly, Aphids, Jassids",80,80,76
 mup_insecticide-01134,insecticide,Combination Product,Flonicamid 11.7% + Diafenthiuron 36% WG,Flonicamid + Diafenthiuron,Tomato,"White fly, Aphids, Jassids",5,5,76
-mup_insecticide-01135,insecticide,Combination Product,Flonicamid -20% + Fipronil- 8% SC (W/W),Flonicamid -20% + Fipronil-,Cotton,"Aphids, Jassids, Thrips & White fly",35,35,76
+mup_insecticide-01135,insecticide,Combination Product,Flonicamid -20% + Fipronil- 8% SC (W/W),Flonicamid + Fipronil,Cotton,"Aphids, Jassids, Thrips & White fly",35,35,76
 mup_insecticide-01136,insecticide,Combination Product,Fluxametamide 5.81% + Bifenthrin 5.81 % EC (11.62% EC w/w) (12% EC w/v),Fluxametamide + Bifenthrin,Chilli,Fruit borer (Helicoverpa armigera),7,7,76
 mup_insecticide-01137,insecticide,Combination Product,Fluxametamide 5.81% + Bifenthrin 5.81 % EC (11.62% EC w/w) (12% EC w/v),Fluxametamide + Bifenthrin,Chilli,Thrips (Scirtothrips dorsalis) Whitefly (Bemisia tabaci),7,7,76
 mup_insecticide-01138,insecticide,Combination Product,Fluxametamide 5.81% + Bifenthrin 5.81 % EC (11.62% EC w/w) (12% EC w/v),Fluxametamide + Bifenthrin,Tomato,Fruit borer (Helicoverpa armigera),7,7,76
@@ -1146,7 +1146,7 @@ mup_insecticide-01143,insecticide,Combination Product,Flubendiamide 5.75% + Emam
 mup_insecticide-01144,insecticide,Combination Product,Fluxametamide 3.8% w/w + Pyridaben 9.5 % w/w SC,Fluxametamide + Pyridaben,Brinjal,Leaf hopper – Amrasca biguttula biguttula Thrips – Thrips palmi Fruit & shoot Borer – Leucinodes orbonalis Red spider mite – Tetranychus urticae Whitefly – Bemisia tabaci,5,5,77
 mup_insecticide-01145,insecticide,Combination Product,Fluxametamide 3.8% w/w + Pyridaben 9.5 % w/w SC,Fluxametamide + Pyridaben,Chilli,"Thrips- Scirtothrips dorsalis, Fruit borer- Helicovepra armigera, Tobacco caterpillar- Spodoptera litura. Yellow mite – Polyphagotarsonemus latus",5,5,77
 mup_insecticide-01146,insecticide,Combination Product,Hexythiazox 3.5% + Diafenthiuron 42% WDG,Hexythiazox + Diafenthiuron,Chilli,"Mites, Thrips, Jassids, Aphids & White fly",07,7,77
-mup_insecticide-01147,insecticide,Combination Product,Imidacloprid 18 + Carboxin 22.5% + Thiram 22.5,Imidacloprid 18 + Carboxin + Thiram 22.5,Wheat,"Aphids, Termites",-,,77
+mup_insecticide-01147,insecticide,Combination Product,Imidacloprid 18 + Carboxin 22.5% + Thiram 22.5,Imidacloprid + Carboxin + Thiram,Wheat,"Aphids, Termites",-,,77
 mup_insecticide-01148,insecticide,Combination Product,Imidacloprid 18.50 % + Hexaconazole 01.50 % FS,Imidacloprid + Hexaconazole,Groundnut,"Termites, Thrips, Jassids, Root grubs, Collar rot, Stem rot, Tikka leaf spot & Rust",This is used as seed dresser,,77
 mup_insecticide-01149,insecticide,Combination Product,Imidacloprid 18.50 % + Hexaconazole 01.50 % FS,Imidacloprid + Hexaconazole,Wheat,"Termites, Aphids, Smut, Rust",This is used as seed dresser,,77
 mup_insecticide-01150,insecticide,Combination Product,Imidacloprid 06 % + Lambda-cyhalothrin 04 % SL,Imidacloprid + Lambda-cyhalothrin,Paddy (Rice),"Stem borer, Hispa, Plant hopper, Gundhi bug",10,10,77
@@ -1221,11 +1221,11 @@ mup_insecticide-01218,insecticide,Combination Product,Pyriproxyfen 05 % + Fenpro
 mup_insecticide-01219,insecticide,Combination Product,Pyriproxyfen 05 % + Fenpropathrin 15 % EC,Pyriproxyfen + Fenpropathrin,Chilli,"Whitefly, Fruit borer",07,7,84
 mup_insecticide-01220,insecticide,Combination Product,Pyriproxyfen 05 % + Diafenthiuron 25 % SE,Pyriproxyfen + Diafenthiuron,Cotton,"Whitefly (Bemisia tabaci), Thrips (Thrips tabaci), Jassid (Amrasca biguttula biguttula), Aphid (Aphis gossypi)",35,35,84
 mup_insecticide-01221,insecticide,Combination Product,Pyriproxyfen 05 % + Diafenthiuron 25 % SE,Pyriproxyfen + Diafenthiuron,Chilli,"Whitefly (Bemisia tabaci), Thrips (Thrips tabaci) and Mites (Polyphagotarsonem us latus)",10,10,84
-mup_insecticide-01222,insecticide,Combination Product,Pyriproxyfen 10 % + Bifenthrin10 % w/w EC,Pyriproxyfen + Bifenthrin10 %,Cotton,Whitefly,19,19,84
-mup_insecticide-01223,insecticide,Combination Product,Pyriproxyfen 10 % + Bifenthrin10 % w/w EC,Pyriproxyfen + Bifenthrin10 %,Chilli,"Yellow mites, Thrips, whitefly, fruit borer",15,15,84
-mup_insecticide-01224,insecticide,Combination Product,Pyriproxyfen 10 % + Bifenthrin10 % w/w EC,Pyriproxyfen + Bifenthrin10 %,Brinjal,"Whitefly, Shoot & Fruit Borer",15,15,84
-mup_insecticide-01225,insecticide,Combination Product,Pyriproxyfen 10 % + Bifenthrin10 % w/w EC,Pyriproxyfen + Bifenthrin10 %,Soybean,Whitefly,35,35,84
-mup_insecticide-01226,insecticide,Combination Product,Pyriproxyfen 10 % + Bifenthrin10 % w/w EC,Pyriproxyfen + Bifenthrin10 %,Green gram,Whitefly,25,25,84
+mup_insecticide-01222,insecticide,Combination Product,Pyriproxyfen 10 % + Bifenthrin10 % w/w EC,Pyriproxyfen + Bifenthrin,Cotton,Whitefly,19,19,84
+mup_insecticide-01223,insecticide,Combination Product,Pyriproxyfen 10 % + Bifenthrin10 % w/w EC,Pyriproxyfen + Bifenthrin,Chilli,"Yellow mites, Thrips, whitefly, fruit borer",15,15,84
+mup_insecticide-01224,insecticide,Combination Product,Pyriproxyfen 10 % + Bifenthrin10 % w/w EC,Pyriproxyfen + Bifenthrin,Brinjal,"Whitefly, Shoot & Fruit Borer",15,15,84
+mup_insecticide-01225,insecticide,Combination Product,Pyriproxyfen 10 % + Bifenthrin10 % w/w EC,Pyriproxyfen + Bifenthrin,Soybean,Whitefly,35,35,84
+mup_insecticide-01226,insecticide,Combination Product,Pyriproxyfen 10 % + Bifenthrin10 % w/w EC,Pyriproxyfen + Bifenthrin,Green gram,Whitefly,25,25,84
 mup_insecticide-01227,insecticide,Combination Product,Pyriproxyfen 8% + Dinotefuran 5% + Diafenthiuron 18% SC,Pyriproxyfen + Dinotefuran + Diafenthiuron,Brinjal,"Whitefly, Jassid, Thrips and Aphids",8-10,8,84
 mup_insecticide-01228,insecticide,Combination Product,Pyriproxyfen 8% + Dinotefuran 5% + Diafenthiuron 18% SC,Pyriproxyfen + Dinotefuran + Diafenthiuron,Cotton,"Whitefly, Jassids, Thrips and Aphids",48,48,84
 mup_insecticide-01229,insecticide,Combination Product,Pyriproxyfen 8% + Dinotefuran 5% + Diafenthiuron 18% SC,Pyriproxyfen + Dinotefuran + Diafenthiuron,Chilli,"Whitefly, Jassids, Thrips and Aphids",5,5,85
@@ -1481,9 +1481,9 @@ mup_fungicide-00013,fungicide,,Aureofungin 46.15% w/v SP,Aureofungin,Grapes,Down
 mup_fungicide-00014,fungicide,,Aureofungin 46.15% w/v SP,Aureofungin,Citrus,Gummosis,30,30,3
 mup_fungicide-00015,fungicide,,Aureofungin 46.15% w/v SP,Aureofungin,Apple,Powdery mildew White root rot,30,30,3
 mup_fungicide-00016,fungicide,,Aureofungin 46.15% w/v SP,Aureofungin,Potato,Early blight,30,30,3
-mup_fungicide-00017,fungicide,,Bitertanol25%WP,Bitertanol25%WP,Groundnut,Rust,30,30,3
-mup_fungicide-00018,fungicide,,Bitertanol25%WP,Bitertanol25%WP,Groundnut,Tikka,30,30,3
-mup_fungicide-00019,fungicide,,Bitertanol25%WP,Bitertanol25%WP,Wheat,Karnal bunt,-,,3
+mup_fungicide-00017,fungicide,,Bitertanol25%WP,Bitertanol,Groundnut,Rust,30,30,3
+mup_fungicide-00018,fungicide,,Bitertanol25%WP,Bitertanol,Groundnut,Tikka,30,30,3
+mup_fungicide-00019,fungicide,,Bitertanol25%WP,Bitertanol,Wheat,Karnal bunt,-,,3
 mup_fungicide-00020,fungicide,,Bupirimate 26.7% w/w EC,Bupirimate,Rose,Powdery mildew,5,5,3
 mup_fungicide-00021,fungicide,,Bupirimate 26.7% w/w EC,Bupirimate,Apple,Powdery mildew,15,15,3
 mup_fungicide-00022,fungicide,,Bupirimate 26.7% w/w EC,Bupirimate,Grapes,Powdery mildew,15,15,3
@@ -1634,7 +1634,7 @@ mup_fungicide-00166,fungicide,,Dinocap 48% EC,Dinocap,Rose,Powdery mildew,-,,11
 mup_fungicide-00167,fungicide,,Dithianon 75%WP,Dithianon,Apple,Scab,14-21,14,12
 mup_fungicide-00168,fungicide,,Dodine 40% SC,Dodine,Apple,Alternaria leaf blight/Blotch,21,21,12
 mup_fungicide-00169,fungicide,,Dodine 40% SC,Dodine,Apple,Premature leaf fall,21,21,12
-mup_fungicide-00170,fungicide,,Dodine65%WP,Dodine65%WP,Apple,Scab,21,21,12
+mup_fungicide-00170,fungicide,,Dodine65%WP,Dodine,Apple,Scab,21,21,12
 mup_fungicide-00171,fungicide,,Ediphenphos 50%EC,Ediphenphos,Paddy (Rice),Blast,21,21,12
 mup_fungicide-00172,fungicide,,Ediphenphos 50%EC,Ediphenphos,Paddy (Rice),Brown leaf spot,21,21,12
 mup_fungicide-00173,fungicide,,Ethaboxam 40% SC,Ethaboxam,Potato,Late blight,11,11,12
@@ -1856,14 +1856,14 @@ mup_fungicide-00388,fungicide,,Pyriofenone 18.0% w/v SC,Pyriofenone,Tomato/Chill
 mup_fungicide-00389,fungicide,,Pyriofenone 18.0% w/v SC,Pyriofenone,Tea,Blister Blight,-,,34
 mup_fungicide-00390,fungicide,,Pyriofenone 18.0% w/v SC,Pyriofenone,Tea,,,,35
 mup_fungicide-00391,fungicide,,Pyriofenone 18 % w/v SC,Pyriofenone,Grape,Powdery mildew,5,5,35
-mup_fungicide-00392,fungicide,,Sulphur40%SC,Sulphur40%SC,Beans,Powdery mildew,-,,35
-mup_fungicide-00393,fungicide,,Sulphur40%SC,Sulphur40%SC,Cumin,Powdery mildew,-,,35
-mup_fungicide-00394,fungicide,,Sulphur40%SC,Sulphur40%SC,Grapes,Powdery mildew,-,,35
-mup_fungicide-00395,fungicide,,Sulphur40%SC,Sulphur40%SC,Groundnut,Tikka leaf spot,-,,35
-mup_fungicide-00396,fungicide,,Sulphur40%SC,Sulphur40%SC,Mango,Powdery mildew,-,,35
-mup_fungicide-00397,fungicide,,Sulphur40%SC,Sulphur40%SC,Opium,Powdery mildew,-,,35
-mup_fungicide-00398,fungicide,,Sulphur40%SC,Sulphur40%SC,Peas,Powdery mildew,-,,35
-mup_fungicide-00399,fungicide,,Sulphur40%SC,Sulphur40%SC,Roses,Powdery mildew,-,,35
+mup_fungicide-00392,fungicide,,Sulphur40%SC,Sulphur,Beans,Powdery mildew,-,,35
+mup_fungicide-00393,fungicide,,Sulphur40%SC,Sulphur,Cumin,Powdery mildew,-,,35
+mup_fungicide-00394,fungicide,,Sulphur40%SC,Sulphur,Grapes,Powdery mildew,-,,35
+mup_fungicide-00395,fungicide,,Sulphur40%SC,Sulphur,Groundnut,Tikka leaf spot,-,,35
+mup_fungicide-00396,fungicide,,Sulphur40%SC,Sulphur,Mango,Powdery mildew,-,,35
+mup_fungicide-00397,fungicide,,Sulphur40%SC,Sulphur,Opium,Powdery mildew,-,,35
+mup_fungicide-00398,fungicide,,Sulphur40%SC,Sulphur,Peas,Powdery mildew,-,,35
+mup_fungicide-00399,fungicide,,Sulphur40%SC,Sulphur,Roses,Powdery mildew,-,,35
 mup_fungicide-00400,fungicide,,Sulphur 52% FS,Sulphur,Pea,Powdery mildew,-,,35
 mup_fungicide-00401,fungicide,,Sulphur 52% FS,Sulphur,Chilli,Powdery mildew,-,,35
 mup_fungicide-00402,fungicide,,Sulphur 55.16% SC,Sulphur,Grapes,Powdery mildew,10,10,35
@@ -1934,9 +1934,9 @@ mup_fungicide-00466,fungicide,,Tetraconazole 3.8% w/w EW,Tetraconazole,Watermelo
 mup_fungicide-00467,fungicide,,Tetraconazole 3.8% w/w EW,Tetraconazole,Tea,Blister Blight,7,7,39
 mup_fungicide-00468,fungicide,,Tetraconazole 3.8% w/w EW,Tetraconazole,Cucumber,powdery mildew,10,10,39
 mup_fungicide-00469,fungicide,,Tetraconazole 11.6% w/w (12.5% w/v) SL,Tetraconazole,Cotton,Root rot (Rhizoctonia solani),NA (Seed dresser),,39
-mup_fungicide-00470,fungicide,,Thifluzamide24%SC,Thifluzamide24%SC,Rice (Paddy),"Sheath blight, (Rhizoctonia solani)",28,28,39
-mup_fungicide-00471,fungicide,,Thifluzamide24%SC,Thifluzamide24%SC,Tomato,Early blight,7,7,39
-mup_fungicide-00472,fungicide,,Thifluzamide24%SC,Thifluzamide24%SC,Potato,Black Scurf,Used as seed treatment,,39
+mup_fungicide-00470,fungicide,,Thifluzamide24%SC,Thifluzamide,Rice (Paddy),"Sheath blight, (Rhizoctonia solani)",28,28,39
+mup_fungicide-00471,fungicide,,Thifluzamide24%SC,Thifluzamide,Tomato,Early blight,7,7,39
+mup_fungicide-00472,fungicide,,Thifluzamide24%SC,Thifluzamide,Potato,Black Scurf,Used as seed treatment,,39
 mup_fungicide-00473,fungicide,,Thiophanate Methyl 70%WP,Thiophanate Methyl,Papaya,Powdery mildew,4-8,4,40
 mup_fungicide-00474,fungicide,,Thiophanate Methyl 70%WP,Thiophanate Methyl,Apple,Scab,3,3,40
 mup_fungicide-00475,fungicide,,Thiophanate Methyl 70%WP,Thiophanate Methyl,Tomato,Ring rot,7,7,40
@@ -1947,21 +1947,21 @@ mup_fungicide-00479,fungicide,,Thiophanate Methyl 70%WP,Thiophanate Methyl,Rice,
 mup_fungicide-00480,fungicide,,Thiophanate Methyl 70%WP,Thiophanate Methyl,Grapes,"Powdery mildew, Downy mildew and Anthracnose",7,7,40
 mup_fungicide-00481,fungicide,,Thiophanate Methyl 70%WP,Thiophanate Methyl,Cotton,Alternaria Leaf spot and Grey Mildew,47,47,40
 mup_fungicide-00482,fungicide,,Thiophanate Methyl 70%WP,Thiophanate Methyl,Soybean,Anthracnose (Pod blight),23,23,40
-mup_fungicide-00483,fungicide,,Thiophanatemethyl70%WG,Thiophanatemethyl70%WG,Bottle gourd,Anthracnose,1,1,40
-mup_fungicide-00484,fungicide,,Thiophanatemethyl70%WG,Thiophanatemethyl70%WG,Chilli,"Powdery Mildew, Dieback and Anthracnose diseases",7,7,40
+mup_fungicide-00483,fungicide,,Thiophanatemethyl70%WG,Thiophanatemethyl,Bottle gourd,Anthracnose,1,1,40
+mup_fungicide-00484,fungicide,,Thiophanatemethyl70%WG,Thiophanatemethyl,Chilli,"Powdery Mildew, Dieback and Anthracnose diseases",7,7,40
 mup_fungicide-00485,fungicide,,Thiophanatemethyl 41.7% SC,Thiophanatemethyl,Paddy,"Blast, Sheath rot, Grain Discoloration",37,37,40
 mup_fungicide-00486,fungicide,,Thiophanatemethyl 41.7% SC,Thiophanatemethyl,Groundnut,Tikka leaf spot,27,27,40
 mup_fungicide-00487,fungicide,,Thiophanatemethyl 41.7% SC,Thiophanatemethyl,Chilli,Fruit Rot/Antracnose,10,10,40
 mup_fungicide-00488,fungicide,,Thiram 40% FS,Thiram,Maize,Seedling blight,Seed dresser,,41
-mup_fungicide-00489,fungicide,,Thiram75%WS,Thiram75%WS,Groundnut,Collar rot,7-10,7,41
-mup_fungicide-00490,fungicide,,Thiram75%WS,Thiram75%WS,Wheat,Flag smut,7-10,7,41
-mup_fungicide-00491,fungicide,,Thiram75%WS,Thiram75%WS,Wheat,Karnal bunt,7-10,7,41
-mup_fungicide-00492,fungicide,,Thiram75%WS,Thiram75%WS,Barley,Leaf stripe,7-10,7,41
-mup_fungicide-00493,fungicide,,Thiram75%WS,Thiram75%WS,Maize,Seedling blight,7-10,7,41
-mup_fungicide-00494,fungicide,,Thiram75%WS,Thiram75%WS,Sorghum,Loose smut,7-10,7,41
-mup_fungicide-00495,fungicide,,Thiram75%WS,Thiram75%WS,Sorghum,Seedling blight,7-10,7,41
-mup_fungicide-00496,fungicide,,Thiram75%WS,Thiram75%WS,Potato,Scab,7-10,7,41
-mup_fungicide-00497,fungicide,,Thiram75%WS,Thiram75%WS,Rice (Paddy) &cotton,Seed born disease,7-10,7,41
+mup_fungicide-00489,fungicide,,Thiram75%WS,Thiram,Groundnut,Collar rot,7-10,7,41
+mup_fungicide-00490,fungicide,,Thiram75%WS,Thiram,Wheat,Flag smut,7-10,7,41
+mup_fungicide-00491,fungicide,,Thiram75%WS,Thiram,Wheat,Karnal bunt,7-10,7,41
+mup_fungicide-00492,fungicide,,Thiram75%WS,Thiram,Barley,Leaf stripe,7-10,7,41
+mup_fungicide-00493,fungicide,,Thiram75%WS,Thiram,Maize,Seedling blight,7-10,7,41
+mup_fungicide-00494,fungicide,,Thiram75%WS,Thiram,Sorghum,Loose smut,7-10,7,41
+mup_fungicide-00495,fungicide,,Thiram75%WS,Thiram,Sorghum,Seedling blight,7-10,7,41
+mup_fungicide-00496,fungicide,,Thiram75%WS,Thiram,Potato,Scab,7-10,7,41
+mup_fungicide-00497,fungicide,,Thiram75%WS,Thiram,Rice (Paddy) &cotton,Seed born disease,7-10,7,41
 mup_fungicide-00498,fungicide,,Triadimefon 25% WP,Triadimefon,Wheat,Bunt of Wheat,25,25,41
 mup_fungicide-00499,fungicide,,Triadimefon 25% WP,Triadimefon,Wheat,Powdery mildew,25,25,41
 mup_fungicide-00500,fungicide,,Triadimefon 25% WP,Triadimefon,Wheat,"Brown rust, Yellow rust, Black rust",25,25,41
@@ -1972,9 +1972,9 @@ mup_fungicide-00504,fungicide,,Tribasic Copper sulfate 34.5% SC,Tribasic Copper 
 mup_fungicide-00505,fungicide,,Tribasic Copper sulfate 34.5% SC,Tribasic Copper sulfate,Rice,False smut & Bacterial leaf,32,32,41
 mup_fungicide-00506,fungicide,,Tribasic Copper sulfate 34.5% SC,Tribasic Copper sulfate,Rice,blight,,,42
 mup_fungicide-00507,fungicide,,Tribasic Copper sulfate 34.5% SC,Tribasic Copper sulfate,Grapes,Anthracnose & Downy mildew,15,15,42
-mup_fungicide-00508,fungicide,,Tricyclazole75%WP,Tricyclazole75%WP,Paddy (Rice),Blast,30,30,42
+mup_fungicide-00508,fungicide,,Tricyclazole75%WP,Tricyclazole,Paddy (Rice),Blast,30,30,42
 mup_fungicide-00509,fungicide,,Triflumizole 15 % w/w EC,Triflumizole,Chilli,Powdery mildew (Leveillula taurica),6.4,,42
-mup_fungicide-00510,fungicide,,Validamycin3%L,Validamycin3%L,Rice (Paddy),Sheath Blight,There should be no residues on grains and straw of paddy14day s before the harvest,,42
+mup_fungicide-00510,fungicide,,Validamycin3%L,Validamycin,Rice (Paddy),Sheath Blight,There should be no residues on grains and straw of paddy14day s before the harvest,,42
 mup_fungicide-00511,fungicide,,Zineb 75%WP,Zineb,Jowar,Red leaf spot,,,42
 mup_fungicide-00512,fungicide,,Zineb 75%WP,Zineb,Jowar,Leafspot,,,42
 mup_fungicide-00513,fungicide,,Zineb 75%WP,Zineb,Jowar,Leaf blight,,,42
@@ -2130,16 +2130,16 @@ mup_fungicide-00662,fungicide,,Propiconazole 13.9% w/w + Difenconazole 13.9 % w/
 mup_fungicide-00663,fungicide,,Azoxystrobin 16.7% + Tricyclazole 33.30% SC,Azoxystrobin + Tricyclazole,Rice,"Sheath blight, Blast, Brown spot",24,24,53
 mup_fungicide-00664,fungicide,,Benalaxyl-M 4% + Mancozeb 65% WP,Benalaxyl-M + Mancozeb,Grape,Downey mildew,48,48,54
 mup_fungicide-00665,fungicide,,Benalaxyl 8% + Mancozeb 65% WP,Benalaxyl + Mancozeb,Cucumber,Downy mildew,5,5,54
-mup_fungicide-00666,fungicide,,Boscalid 25.2%+Pyraclostrobin12.8%WG,Boscalid + Pyraclostrobin12.8%WG,Grape,Downey Mildew& Powdery mildew,34,34,54
-mup_fungicide-00667,fungicide,,Boscalid 25.2%+Pyraclostrobin12.8%WG,Boscalid + Pyraclostrobin12.8%WG,Chilli,Powdery mildew Anthracnose (Colletotri chum capsici) Choanephora B light (Choanephora cuc urbitarum),10,10,54
-mup_fungicide-00668,fungicide,,Boscalid 25.2%+Pyraclostrobin12.8%WG,Boscalid + Pyraclostrobin12.8%WG,Chilli,,,,54
-mup_fungicide-00669,fungicide,,Boscalid 25.2%+Pyraclostrobin12.8%WG,Boscalid + Pyraclostrobin12.8%WG,Chilli,,,,54
-mup_fungicide-00670,fungicide,,Boscalid 25.2%+Pyraclostrobin12.8%WG,Boscalid + Pyraclostrobin12.8%WG,Chilli,,,,54
-mup_fungicide-00671,fungicide,,Boscalid 25.2%+Pyraclostrobin12.8%WG,Boscalid + Pyraclostrobin12.8%WG,Chilli,,,,54
-mup_fungicide-00672,fungicide,,Boscalid 25.2%+Pyraclostrobin12.8%WG,Boscalid + Pyraclostrobin12.8%WG,Chilli,,,,54
-mup_fungicide-00673,fungicide,,Boscalid 25.2%+Pyraclostrobin12.8%WG,Boscalid + Pyraclostrobin12.8%WG,Apple,Powdery mildew,41,41,54
-mup_fungicide-00674,fungicide,,Boscalid 25.2%+Pyraclostrobin12.8%WG,Boscalid + Pyraclostrobin12.8%WG,Onion,"Purple blotch, Stemphylum blight",24,24,54
-mup_fungicide-00675,fungicide,,Boscalid 25.2%+Pyraclostrobin12.8%WG,Boscalid + Pyraclostrobin12.8%WG,Tomato,Early blight,10,10,54
+mup_fungicide-00666,fungicide,,Boscalid 25.2%+Pyraclostrobin12.8%WG,Boscalid + Pyraclostrobin,Grape,Downey Mildew& Powdery mildew,34,34,54
+mup_fungicide-00667,fungicide,,Boscalid 25.2%+Pyraclostrobin12.8%WG,Boscalid + Pyraclostrobin,Chilli,Powdery mildew Anthracnose (Colletotri chum capsici) Choanephora B light (Choanephora cuc urbitarum),10,10,54
+mup_fungicide-00668,fungicide,,Boscalid 25.2%+Pyraclostrobin12.8%WG,Boscalid + Pyraclostrobin,Chilli,,,,54
+mup_fungicide-00669,fungicide,,Boscalid 25.2%+Pyraclostrobin12.8%WG,Boscalid + Pyraclostrobin,Chilli,,,,54
+mup_fungicide-00670,fungicide,,Boscalid 25.2%+Pyraclostrobin12.8%WG,Boscalid + Pyraclostrobin,Chilli,,,,54
+mup_fungicide-00671,fungicide,,Boscalid 25.2%+Pyraclostrobin12.8%WG,Boscalid + Pyraclostrobin,Chilli,,,,54
+mup_fungicide-00672,fungicide,,Boscalid 25.2%+Pyraclostrobin12.8%WG,Boscalid + Pyraclostrobin,Chilli,,,,54
+mup_fungicide-00673,fungicide,,Boscalid 25.2%+Pyraclostrobin12.8%WG,Boscalid + Pyraclostrobin,Apple,Powdery mildew,41,41,54
+mup_fungicide-00674,fungicide,,Boscalid 25.2%+Pyraclostrobin12.8%WG,Boscalid + Pyraclostrobin,Onion,"Purple blotch, Stemphylum blight",24,24,54
+mup_fungicide-00675,fungicide,,Boscalid 25.2%+Pyraclostrobin12.8%WG,Boscalid + Pyraclostrobin,Tomato,Early blight,10,10,54
 mup_fungicide-00676,fungicide,,Captan 70%+ Hexaconazole 5%WP,Captan + Hexaconazole,Chilli,Fruit rot (Anthracnose),5,5,54
 mup_fungicide-00677,fungicide,,Captan 70%+ Hexaconazole 5%WP,Captan + Hexaconazole,Potato,Early blight &Late blight,21,21,54
 mup_fungicide-00678,fungicide,,Captan 70%+ Hexaconazole 5%WP,Captan + Hexaconazole,Black gram,"Powdery mildew, Rust",20,20,54
@@ -2183,20 +2183,20 @@ mup_fungicide-00715,fungicide,,Carbendazim 25 %+ Flusilazole 12.5% SE,Carbendazi
 mup_fungicide-00716,fungicide,,Carbendazim 25 %+ Flusilazole 12.5% SE,Carbendazim + Flusilazole,Chilli,"Powdery mildew, Fruit rot, Die-Back",05,5,57
 mup_fungicide-00717,fungicide,,Carbendazim 25 %+ Flusilazole 12.5% SE,Carbendazim + Flusilazole,Apple,Alternaria blotch and Premature leaf fall,09,9,57
 mup_fungicide-00718,fungicide,,Carbendazim 11.57% + Tebuconazole 11.57% SC,Carbendazim + Tebuconazole,Paddy,Blast and sheath blight,39,39,57
-mup_fungicide-00719,fungicide,,Carboxin17.5%+ Thiram17.5%FF,Carboxin17.5% + Thiram17.5%FF,Wheat,Loose smut,Seed treatment,,57
-mup_fungicide-00720,fungicide,,Carboxin37.5%+ Thiram37.5%WS,Carboxin37.5% + Thiram37.5%WS,Wheat,Loose smut and other seed borne and early soil borne diseases,Being seed treatment waiting not required,,57
-mup_fungicide-00721,fungicide,,Carboxin37.5%+ Thiram37.5%WS,Carboxin37.5% + Thiram37.5%WS,Soybean,"Collar rot, Charcoal rot and other seedling",Being seed treatment,,57
-mup_fungicide-00722,fungicide,,Carboxin37.5%+ Thiram37.5%WS,Carboxin37.5% + Thiram37.5%WS,Soybean,diseases,waiting not required,,57
-mup_fungicide-00723,fungicide,,Carboxin37.5%+ Thiram37.5%WS,Carboxin37.5% + Thiram37.5%WS,Cotton,"Root rot, Bacterial bight",Being seed treatment waiting not required,,58
-mup_fungicide-00724,fungicide,,Carboxin37.5%+ Thiram37.5%WS,Carboxin37.5% + Thiram37.5%WS,Groundnut,"Collar rot, Seed rot, Root rot, Stem rot",Being seed treatment waiting not required,,58
-mup_fungicide-00725,fungicide,,Carboxin37.5%+ Thiram37.5%WS,Carboxin37.5% + Thiram37.5%WS,Pigeon pea,"Seed rot, Root rot, Stem rot, Fusarium wilt",Being seed treatment waiting not required,,58
-mup_fungicide-00726,fungicide,,Carboxin37.5%+ Thiram37.5%WS,Carboxin37.5% + Thiram37.5%WS,Potato,Black scurf,Being seed treatment waiting not required,,58
-mup_fungicide-00727,fungicide,,Chlorothalonil 40.0% w/w + Difenoconazole 4.0 w/w SC,Chlorothalonil + Difenoconazole 4.0,Tomato,"Early blight, Late blight",7,7,58
-mup_fungicide-00728,fungicide,,Chlorothalonil 40.0% w/w + Difenoconazole 4.0 w/w SC,Chlorothalonil + Difenoconazole 4.0,Chilli,"Powdery mildew, Anthracnose, Fruit rot",7,7,58
-mup_fungicide-00729,fungicide,,Chlorothalonil 40.0% w/w + Difenoconazole 4.0 w/w SC,Chlorothalonil + Difenoconazole 4.0,Ground nut,Tikka leaf spot and Rust,47,47,58
-mup_fungicide-00730,fungicide,,Chlorothalonil 40.0% w/w + Difenoconazole 4.0 w/w SC,Chlorothalonil + Difenoconazole 4.0,Apple,"Powdery mildew,",24,24,58
-mup_fungicide-00731,fungicide,,Chlorothalonil 40.0% w/w + Difenoconazole 4.0 w/w SC,Chlorothalonil + Difenoconazole 4.0,Apple,Premature leaf fall and Scab,,,58
-mup_fungicide-00732,fungicide,,Chlorothalonil 40.0% w/w + Difenoconazole 4.0 w/w SC,Chlorothalonil + Difenoconazole 4.0,Rose,Leaf Spots; Powdery Mildew,10,10,59
+mup_fungicide-00719,fungicide,,Carboxin17.5%+ Thiram17.5%FF,Carboxin + Thiram,Wheat,Loose smut,Seed treatment,,57
+mup_fungicide-00720,fungicide,,Carboxin37.5%+ Thiram37.5%WS,Carboxin + Thiram,Wheat,Loose smut and other seed borne and early soil borne diseases,Being seed treatment waiting not required,,57
+mup_fungicide-00721,fungicide,,Carboxin37.5%+ Thiram37.5%WS,Carboxin + Thiram,Soybean,"Collar rot, Charcoal rot and other seedling",Being seed treatment,,57
+mup_fungicide-00722,fungicide,,Carboxin37.5%+ Thiram37.5%WS,Carboxin + Thiram,Soybean,diseases,waiting not required,,57
+mup_fungicide-00723,fungicide,,Carboxin37.5%+ Thiram37.5%WS,Carboxin + Thiram,Cotton,"Root rot, Bacterial bight",Being seed treatment waiting not required,,58
+mup_fungicide-00724,fungicide,,Carboxin37.5%+ Thiram37.5%WS,Carboxin + Thiram,Groundnut,"Collar rot, Seed rot, Root rot, Stem rot",Being seed treatment waiting not required,,58
+mup_fungicide-00725,fungicide,,Carboxin37.5%+ Thiram37.5%WS,Carboxin + Thiram,Pigeon pea,"Seed rot, Root rot, Stem rot, Fusarium wilt",Being seed treatment waiting not required,,58
+mup_fungicide-00726,fungicide,,Carboxin37.5%+ Thiram37.5%WS,Carboxin + Thiram,Potato,Black scurf,Being seed treatment waiting not required,,58
+mup_fungicide-00727,fungicide,,Chlorothalonil 40.0% w/w + Difenoconazole 4.0 w/w SC,Chlorothalonil + Difenoconazole,Tomato,"Early blight, Late blight",7,7,58
+mup_fungicide-00728,fungicide,,Chlorothalonil 40.0% w/w + Difenoconazole 4.0 w/w SC,Chlorothalonil + Difenoconazole,Chilli,"Powdery mildew, Anthracnose, Fruit rot",7,7,58
+mup_fungicide-00729,fungicide,,Chlorothalonil 40.0% w/w + Difenoconazole 4.0 w/w SC,Chlorothalonil + Difenoconazole,Ground nut,Tikka leaf spot and Rust,47,47,58
+mup_fungicide-00730,fungicide,,Chlorothalonil 40.0% w/w + Difenoconazole 4.0 w/w SC,Chlorothalonil + Difenoconazole,Apple,"Powdery mildew,",24,24,58
+mup_fungicide-00731,fungicide,,Chlorothalonil 40.0% w/w + Difenoconazole 4.0 w/w SC,Chlorothalonil + Difenoconazole,Apple,Premature leaf fall and Scab,,,58
+mup_fungicide-00732,fungicide,,Chlorothalonil 40.0% w/w + Difenoconazole 4.0 w/w SC,Chlorothalonil + Difenoconazole,Rose,Leaf Spots; Powdery Mildew,10,10,59
 mup_fungicide-00733,fungicide,,Chlorothalonil 12.5% + Mancozeb 62.5% WG,Chlorothalonil + Mancozeb,Grape,Downy mildew and Anthracnose,07,7,59
 mup_fungicide-00734,fungicide,,Chlorothalonil 12.5% + Mancozeb 62.5% WG,Chlorothalonil + Mancozeb,Potato,Early blight and Late blight,35,35,59
 mup_fungicide-00735,fungicide,,Chlorothalonil 40% + Thiophanate Methyl 35% WDG,Chlorothalonil + Thiophanate Methyl,Groundnut,"Tikka, Rust",27,27,59
@@ -2231,14 +2231,14 @@ mup_fungicide-00763,fungicide,,Dimethomorph 12% + Pyraclostrobin 6.7% WG,Dimetho
 mup_fungicide-00764,fungicide,,Dimethomorph 12% + Pyraclostrobin 6.7% WG,Dimethomorph + Pyraclostrobin,Cucumber,Downy mildew,10,10,61
 mup_fungicide-00765,fungicide,,Dimethomorph 12% + Pyraclostrobin 6.7% WG,Dimethomorph + Pyraclostrobin,Potato,Late blight,26,26,61
 mup_fungicide-00766,fungicide,,Dimethomorph 12% + Pyraclostrobin 6.7% WG,Dimethomorph + Pyraclostrobin,Tomato,Early Blight,10,10,61
-mup_fungicide-00767,fungicide,,Famoxadone16.6%+ Cymoxanil22.1%SC,Famoxadone16.6% + Cymoxanil22.1%SC,Grapes,Downy mildew,27,27,61
-mup_fungicide-00768,fungicide,,Famoxadone16.6%+ Cymoxanil22.1%SC,Famoxadone16.6% + Cymoxanil22.1%SC,Potato,Late blight,40,40,61
-mup_fungicide-00769,fungicide,,Famoxadone16.6%+ Cymoxanil22.1%SC,Famoxadone16.6% + Cymoxanil22.1%SC,Tomato,Early and Late blight,3,3,61
-mup_fungicide-00770,fungicide,,Famoxadone16.6%+ Cymoxanil22.1%SC,Famoxadone16.6% + Cymoxanil22.1%SC,Gherkin,Downy mildew,3,3,61
+mup_fungicide-00767,fungicide,,Famoxadone16.6%+ Cymoxanil22.1%SC,Famoxadone + Cymoxanil,Grapes,Downy mildew,27,27,61
+mup_fungicide-00768,fungicide,,Famoxadone16.6%+ Cymoxanil22.1%SC,Famoxadone + Cymoxanil,Potato,Late blight,40,40,61
+mup_fungicide-00769,fungicide,,Famoxadone16.6%+ Cymoxanil22.1%SC,Famoxadone + Cymoxanil,Tomato,Early and Late blight,3,3,61
+mup_fungicide-00770,fungicide,,Famoxadone16.6%+ Cymoxanil22.1%SC,Famoxadone + Cymoxanil,Gherkin,Downy mildew,3,3,61
 mup_fungicide-00771,fungicide,,Fenamidone 4.44%+ Fosetyl-AL 66.7%WDG,Fenamidone + Fosetyl-AL,Grape,Downy mildew,90day s,,61
-mup_fungicide-00772,fungicide,,Fenamidone10%+ Mancozeb50%WG,Fenamidone10% + Mancozeb50%WG,Potato,Late blight,30,30,61
-mup_fungicide-00773,fungicide,,Fenamidone10%+ Mancozeb50%WG,Fenamidone10% + Mancozeb50%WG,Grapes,Downy mildew,85,85,61
-mup_fungicide-00774,fungicide,,Fenamidone10%+ Mancozeb50%WG,Fenamidone10% + Mancozeb50%WG,Gherkin,Downy mildew,5,5,61
+mup_fungicide-00772,fungicide,,Fenamidone10%+ Mancozeb50%WG,Fenamidone + Mancozeb,Potato,Late blight,30,30,61
+mup_fungicide-00773,fungicide,,Fenamidone10%+ Mancozeb50%WG,Fenamidone + Mancozeb,Grapes,Downy mildew,85,85,61
+mup_fungicide-00774,fungicide,,Fenamidone10%+ Mancozeb50%WG,Fenamidone + Mancozeb,Gherkin,Downy mildew,5,5,61
 mup_fungicide-00775,fungicide,,Flubendamide 3.5% + Hexaconazole 5% WG,Flubendamide + Hexaconazole,Paddy (Rice),"Sheath blight, Sheath rot",30,30,61
 mup_fungicide-00776,fungicide,,Flubendamide 3.5% + Hexaconazole 5% WG,Flubendamide + Hexaconazole,Groundnut,Tikka Leaf spot & Rust,31,31,61
 mup_fungicide-00777,fungicide,,Flubendamide 3.5% + Hexaconazole 5% WG,Flubendamide + Hexaconazole,Chilli,"Leaf spot, Powdery mildew & Anthracnose",10,10,61
@@ -2254,15 +2254,15 @@ mup_fungicide-00786,fungicide,,Fluopicolide 6.25% + Propamocarb hydrochloride 62
 mup_fungicide-00787,fungicide,,Fluopicolide 17.54% w/w + Cymoxanil 21.05% w/w SC,Fluopicolide + Cymoxanil,Grape,Downy mildew (Plasmopara viticola),60,60,62
 mup_fungicide-00788,fungicide,,Fluopicolide 17.54% w/w + Cymoxanil 21.05% w/w SC,Fluopicolide + Cymoxanil,Potato,Late blight (Phytophthora infestans),25,25,63
 mup_fungicide-00789,fungicide,,Fluopicolide 17.54% w/w + Cymoxanil 21.05% w/w SC,Fluopicolide + Cymoxanil,Cucumber,Downy mildew (Pseudoperonospora cubensis),10,10,63
-mup_fungicide-00790,fungicide,,Fluopyram17.7% w/w+Tebuconazole 17.7%w/w SC,Fluopyram17.7% + Tebuconazole,Grape,Powdery mildew and Anthraconase,10,10,63
-mup_fungicide-00791,fungicide,,Fluopyram17.7% w/w+Tebuconazole 17.7%w/w SC,Fluopyram17.7% + Tebuconazole,Chilli,Powdery mildew and Anthracnose,5,5,63
-mup_fungicide-00792,fungicide,,Fluopyram17.7% w/w+Tebuconazole 17.7%w/w SC,Fluopyram17.7% + Tebuconazole,Rice (Paddy),"False smut, Dirty panicle",22,22,63
-mup_fungicide-00793,fungicide,,Fluopyram17.7% w/w+Tebuconazole 17.7%w/w SC,Fluopyram17.7% + Tebuconazole,Apple,"Marssonina leaf blotch, Alternaria leaf spot and Fruit rot",30,30,63
-mup_fungicide-00794,fungicide,,Fluopyram17.7% w/w+Tebuconazole 17.7%w/w SC,Fluopyram17.7% + Tebuconazole,Onion,Post-harvest Diseases (Black mold and neck rot),30,30,63
-mup_fungicide-00795,fungicide,,Fluopyram17.7% w/w+Tebuconazole 17.7%w/w SC,Fluopyram17.7% + Tebuconazole,Mango,Powdery mildew and Post- Harvest diseases (Anthracnose and Soft rot),20,20,63
-mup_fungicide-00796,fungicide,,Fluopyram17.7% w/w+Tebuconazole 17.7%w/w SC,Fluopyram17.7% + Tebuconazole,Kidney bean,Leaf spot,25,25,63
-mup_fungicide-00797,fungicide,,Fluopyram17.7% w/w+Tebuconazole 17.7%w/w SC,Fluopyram17.7% + Tebuconazole,Rose,"Powdery mildew, Black spot disease, Anthracnose leaf spot diseases of Rose, Post harvest diseases",7,7,63
-mup_fungicide-00798,fungicide,,Fluopyram17.7% w/w+Tebuconazole 17.7%w/w SC,Fluopyram17.7% + Tebuconazole,Pomegranate,"Leaf spot and Fruit spot, Post-harvest Diseases",15,15,63
+mup_fungicide-00790,fungicide,,Fluopyram17.7% w/w+Tebuconazole 17.7%w/w SC,Fluopyram + Tebuconazole,Grape,Powdery mildew and Anthraconase,10,10,63
+mup_fungicide-00791,fungicide,,Fluopyram17.7% w/w+Tebuconazole 17.7%w/w SC,Fluopyram + Tebuconazole,Chilli,Powdery mildew and Anthracnose,5,5,63
+mup_fungicide-00792,fungicide,,Fluopyram17.7% w/w+Tebuconazole 17.7%w/w SC,Fluopyram + Tebuconazole,Rice (Paddy),"False smut, Dirty panicle",22,22,63
+mup_fungicide-00793,fungicide,,Fluopyram17.7% w/w+Tebuconazole 17.7%w/w SC,Fluopyram + Tebuconazole,Apple,"Marssonina leaf blotch, Alternaria leaf spot and Fruit rot",30,30,63
+mup_fungicide-00794,fungicide,,Fluopyram17.7% w/w+Tebuconazole 17.7%w/w SC,Fluopyram + Tebuconazole,Onion,Post-harvest Diseases (Black mold and neck rot),30,30,63
+mup_fungicide-00795,fungicide,,Fluopyram17.7% w/w+Tebuconazole 17.7%w/w SC,Fluopyram + Tebuconazole,Mango,Powdery mildew and Post- Harvest diseases (Anthracnose and Soft rot),20,20,63
+mup_fungicide-00796,fungicide,,Fluopyram17.7% w/w+Tebuconazole 17.7%w/w SC,Fluopyram + Tebuconazole,Kidney bean,Leaf spot,25,25,63
+mup_fungicide-00797,fungicide,,Fluopyram17.7% w/w+Tebuconazole 17.7%w/w SC,Fluopyram + Tebuconazole,Rose,"Powdery mildew, Black spot disease, Anthracnose leaf spot diseases of Rose, Post harvest diseases",7,7,63
+mup_fungicide-00798,fungicide,,Fluopyram17.7% w/w+Tebuconazole 17.7%w/w SC,Fluopyram + Tebuconazole,Pomegranate,"Leaf spot and Fruit spot, Post-harvest Diseases",15,15,63
 mup_fungicide-00799,fungicide,,Fluopyram 21.37% w/w + Trifloxystrobin 21.37% w/w SC,Fluopyram + Trifloxystrobin,Onion,Purple blotch,30,30,64
 mup_fungicide-00800,fungicide,,Fluopyram 21.37% w/w + Trifloxystrobin 21.37% w/w SC,Fluopyram + Trifloxystrobin,Chilli,Powdery mildew and Anthracnose,05,5,64
 mup_fungicide-00801,fungicide,,Fluopyram 21.37% w/w + Trifloxystrobin 21.37% w/w SC,Fluopyram + Trifloxystrobin,Rice,"Sheath Blight, Leaf and Neck Blast",32,32,64
@@ -2324,7 +2324,7 @@ mup_fungicide-00856,fungicide,,Ipconazole 2.35% + Metalaxyl 1.88% w/w ME,Ipconaz
 mup_fungicide-00857,fungicide,,Ipconazole 2.35% + Metalaxyl 1.88% w/w ME,Ipconazole + Metalaxyl,Soyabean,"Root rot, Collar rot & Charcoal rot",This is used as seed treatm ent,,68
 mup_fungicide-00858,fungicide,,Ipflufenoquin 20% W/V SC (18.30% w/w),Ipflufenoquin,Transplanted Paddy,Leaf blast & Neck blast (Magnaporthe oryzae),28,28,68
 mup_fungicide-00859,fungicide,,Ipflufenoquin 10% + Azoxystrobin 22.5% WG,Ipflufenoquin + Azoxystrobin,Paddy,Leaf & Neck Blast (pyricularia oryzae) & grain discolouration,34,34,68
-mup_fungicide-00860,fungicide,,Iprodione25%+ Carbendazim25%WP,Iprodione25% + Carbendazim25%WP,Rice (Paddy),"Sheath blight, Blast",30,30,68
+mup_fungicide-00860,fungicide,,Iprodione25%+ Carbendazim25%WP,Iprodione + Carbendazim,Rice (Paddy),"Sheath blight, Blast",30,30,68
 mup_fungicide-00861,fungicide,,Iprovalicarb 5.5% + Propineb 61.25% WP,Iprovalicarb + Propineb,Potato,Late Blight,26,26,68
 mup_fungicide-00862,fungicide,,Iprovalicarb 5.5% + Propineb 61.25% WP,Iprovalicarb + Propineb,Grapes,Downy Mildew,55,55,68
 mup_fungicide-00863,fungicide,,Iprovalicarb 5.5% + Propineb 61.25% WP,Iprovalicarb + Propineb,Tomato,Early and late blight,5,5,68
@@ -2407,14 +2407,14 @@ mup_fungicide-00939,fungicide,,Metalaxyl M 3.3%+ Chlorothalonil 33.1% SC,Metalax
 mup_fungicide-00940,fungicide,,Metalaxyl M 3.3%+ Chlorothalonil 33.1% SC,Metalaxyl M + Chlorothalonil,Onion,Downy Mildew and Purple blotch and Stemphylium Leaf Blight,10,10,74
 mup_fungicide-00941,fungicide,,Metalaxyl M 3.9% + Mancozeb 64% WG,Metalaxyl M + Mancozeb,Grapes,Downy Mildew,60,60,74
 mup_fungicide-00942,fungicide,,Metalaxyl M 3.9% + Mancozeb 64% WG,Metalaxyl M + Mancozeb,Potato,Early blight and Late blight,32,32,74
-mup_fungicide-00943,fungicide,,Metalaxy l8%+ Mancozeb 64%WP,Metalaxy l8% + Mancozeb,Grapes,Downy mildew,Not less than7 weeks,,74
-mup_fungicide-00944,fungicide,,Metalaxy l8%+ Mancozeb 64%WP,Metalaxy l8% + Mancozeb,Tobacco Nursery,Damping off,Not less than7,,74
-mup_fungicide-00945,fungicide,,Metalaxy l8%+ Mancozeb 64%WP,Metalaxy l8% + Mancozeb,Tobacco Nursery,,weeks,,75
-mup_fungicide-00946,fungicide,,Metalaxy l8%+ Mancozeb 64%WP,Metalaxy l8% + Mancozeb,Tobacco Nursery,Leaf blight/ Black Shank (Soil drench at sowing and sprayat30days after sowing),Not less than7 weeks,,75
-mup_fungicide-00947,fungicide,,Metalaxy l8%+ Mancozeb 64%WP,Metalaxy l8% + Mancozeb,Potato,Late blight,Not less than7 weeks,,75
-mup_fungicide-00948,fungicide,,Metalaxy l8%+ Mancozeb 64%WP,Metalaxy l8% + Mancozeb,Mustard,White rust and Alternaria blight,Not less than8 weeks,,75
-mup_fungicide-00949,fungicide,,Metalaxy l8%+ Mancozeb 64%WP,Metalaxy l8% + Mancozeb,Black Pepper,Phytophthora foot rot,Not less than21 weeks,,75
-mup_fungicide-00950,fungicide,,Metalaxy l8%+ Mancozeb 64%WP,Metalaxy l8% + Mancozeb,Pearlmillet,Downy mildew,Not less than7 weeks,,75
+mup_fungicide-00943,fungicide,,Metalaxy l8%+ Mancozeb 64%WP,Metalaxy + Mancozeb,Grapes,Downy mildew,Not less than7 weeks,,74
+mup_fungicide-00944,fungicide,,Metalaxy l8%+ Mancozeb 64%WP,Metalaxy + Mancozeb,Tobacco Nursery,Damping off,Not less than7,,74
+mup_fungicide-00945,fungicide,,Metalaxy l8%+ Mancozeb 64%WP,Metalaxy + Mancozeb,Tobacco Nursery,,weeks,,75
+mup_fungicide-00946,fungicide,,Metalaxy l8%+ Mancozeb 64%WP,Metalaxy + Mancozeb,Tobacco Nursery,Leaf blight/ Black Shank (Soil drench at sowing and sprayat30days after sowing),Not less than7 weeks,,75
+mup_fungicide-00947,fungicide,,Metalaxy l8%+ Mancozeb 64%WP,Metalaxy + Mancozeb,Potato,Late blight,Not less than7 weeks,,75
+mup_fungicide-00948,fungicide,,Metalaxy l8%+ Mancozeb 64%WP,Metalaxy + Mancozeb,Mustard,White rust and Alternaria blight,Not less than8 weeks,,75
+mup_fungicide-00949,fungicide,,Metalaxy l8%+ Mancozeb 64%WP,Metalaxy + Mancozeb,Black Pepper,Phytophthora foot rot,Not less than21 weeks,,75
+mup_fungicide-00950,fungicide,,Metalaxy l8%+ Mancozeb 64%WP,Metalaxy + Mancozeb,Pearlmillet,Downy mildew,Not less than7 weeks,,75
 mup_fungicide-00951,fungicide,,Metiram 44% + Dimethomorph 9% WG,Metiram + Dimethomorph,Grapes,Downy mildew,10,10,75
 mup_fungicide-00952,fungicide,,Metiram 44% + Dimethomorph 9% WG,Metiram + Dimethomorph,Cucumber,Downy mildew,24,24,75
 mup_fungicide-00953,fungicide,,Metiram 44% + Dimethomorph 9% WG,Metiram + Dimethomorph,Potato,Late blight,11,11,75
@@ -2475,7 +2475,7 @@ mup_fungicide-01007,fungicide,,Picoxystrobin 10%+ Isoprothiolane 25% EC,Picoxyst
 mup_fungicide-01008,fungicide,,Prochloraz 34.8% + Propiconazole 7.8% w/w EC,Prochloraz + Propiconazole,Rice,"Grain discoloration (Fungal complex i.e. Curvularia sp., Sarocladium oryza e, Phoma sp.,",15,15,79
 mup_fungicide-01009,fungicide,,Prochloraz 34.8% + Propiconazole 7.8% w/w EC,Prochloraz + Propiconazole,Rice,"Microdochiumsp., Nigrosporasp., Fusarium sp., etc.)",,,80
 mup_fungicide-01010,fungicide,,Prochloraz 34.8% + Propiconazole 7.8% w/w EC,Prochloraz + Propiconazole,Groundnut,"Early leaf spot (Cercospora arachidicola), Late leaf spot (Phaeoisariopsis personata) & Rust (Puccinia arachidis)",19,19,80
-mup_fungicide-01011,fungicide,,Prochloraz23.5% + Tricyclazole 20.0% w/w SE,Prochloraz23.5% + Tricyclazole,Rice,Blast disease,28,28,80
+mup_fungicide-01011,fungicide,,Prochloraz23.5% + Tricyclazole 20.0% w/w SE,Prochloraz + Tricyclazole,Rice,Blast disease,28,28,80
 mup_fungicide-01012,fungicide,,Prochloraz 24.4% + Tebuconazole 12.1% w/w EW,Prochloraz + Tebuconazole,Chilli,"Fruit rot, Die- back &Powdery mildew",5,5,80
 mup_fungicide-01013,fungicide,,Prochloraz 5.7% + Tebuconazole 1.4% w/w ES,Prochloraz + Tebuconazole,Chickpea,"Root rot (Rhizoctonia solani), Wilt (Fusarium spp.)",Seed dresser,,80
 mup_fungicide-01014,fungicide,,Prochloraz 5.7% + Tebuconazole 1.4% w/w ES,Prochloraz + Tebuconazole,Groundnut,"Stem rot (Sclerotium rolfsii), Collar rot (Aspergillus niger), Root rot (Rhizoctonia batat icola)",Seed dresser,,80
@@ -2554,11 +2554,11 @@ mup_fungicide-01086,fungicide,,Sulphur 75% + Chlorantraniliprole 0.85% WDG,Sulph
 mup_fungicide-01087,fungicide,,Sulphur 50% + Propineb 25% DF,Sulphur + Propineb,Grape,,-,,86
 mup_fungicide-01088,fungicide,,Sulphur 50% + Propineb 25% DF,Sulphur + Propineb,Chilli,,-,,86
 mup_fungicide-01089,fungicide,,Sulphur 50% + Propineb 25% DF,Sulphur + Propineb,Paddy,,-,,86
-mup_fungicide-01090,fungicide,,Tebuconazole10%+Sulphur65%WG,Tebuconazole10% + Sulphur65%WG,Chilli,Powdery mildew& Fruit rot,5,5,86
-mup_fungicide-01091,fungicide,,Tebuconazole10%+Sulphur65%WG,Tebuconazole10% + Sulphur65%WG,Soybean,Leaf spot & Pod blight,26,26,86
-mup_fungicide-01092,fungicide,,Tebuconazole10%+Sulphur65%WG,Tebuconazole10% + Sulphur65%WG,Groundnut,Tikka disease,31,31,86
-mup_fungicide-01093,fungicide,,Tebuconazole10%+Sulphur65%WG,Tebuconazole10% + Sulphur65%WG,Mango,Powdery mildew,97,97,86
-mup_fungicide-01094,fungicide,,Tebuconazole10%+Sulphur65%WG,Tebuconazole10% + Sulphur65%WG,Wheat,"Powdery Mildew, Leaf Blight and Rust",48,48,86
+mup_fungicide-01090,fungicide,,Tebuconazole10%+Sulphur65%WG,Tebuconazole + Sulphur,Chilli,Powdery mildew& Fruit rot,5,5,86
+mup_fungicide-01091,fungicide,,Tebuconazole10%+Sulphur65%WG,Tebuconazole + Sulphur,Soybean,Leaf spot & Pod blight,26,26,86
+mup_fungicide-01092,fungicide,,Tebuconazole10%+Sulphur65%WG,Tebuconazole + Sulphur,Groundnut,Tikka disease,31,31,86
+mup_fungicide-01093,fungicide,,Tebuconazole10%+Sulphur65%WG,Tebuconazole + Sulphur,Mango,Powdery mildew,97,97,86
+mup_fungicide-01094,fungicide,,Tebuconazole10%+Sulphur65%WG,Tebuconazole + Sulphur,Wheat,"Powdery Mildew, Leaf Blight and Rust",48,48,86
 mup_fungicide-01095,fungicide,,Tebuconazole 50% + Trifloxystrobin 25% WG,Tebuconazole + Trifloxystrobin,Rice (Paddy),"Sheath blight, Leaf, Neck Blast, Glume discoloration (dirty panicle)",21,21,87
 mup_fungicide-01096,fungicide,,Tebuconazole 50% + Trifloxystrobin 25% WG,Tebuconazole + Trifloxystrobin,Tomato,Early blight,5,5,87
 mup_fungicide-01097,fungicide,,Tebuconazole 50% + Trifloxystrobin 25% WG,Tebuconazole + Trifloxystrobin,Grapes,Powdery mildew,34,34,87
@@ -2625,11 +2625,11 @@ mup_fungicide-01157,fungicide,,Trifloxystrobin 25% + Tebuconazole 35% + Mepiquat
 mup_fungicide-01158,fungicide,,Trifloxystrobin 25% + Tebuconazole 35% + Mepiquat Chloride 10% WG,Trifloxystrobin + Tebuconazole + Mepiquat Chloride,Rice,,,,90
 mup_fungicide-01159,fungicide,,Triticonazole 80 g/l + Pyraclostrobin 40 g/l (w/v) FS,Triticonazole + Pyraclostrobin,Wheat,Loose smut,NA,,90
 mup_fungicide-01160,fungicide,,Validamycin 2.8 % + Propiconazole 6% EW,Validamycin + Propiconazole,Rice,Rice Sheath blight (Rhizoctonia solani) & Brown spot (Helminthosporium oryzae),17,17,90
-mup_fungicide-01161,fungicide,,Validamycin5%+Tebuconazole15%SC,Validamycin5% + Tebuconazole15%SC,Rice,Sheath blight (Rhizoctonia solani) and Blast (Pyricularia oryzae) of Rice,47,47,90
-mup_fungicide-01162,fungicide,,Validamycin5%+Tebuconazole15%SC,Validamycin5% + Tebuconazole15%SC,Tomato,Early blight & Late blight,5 days,5,91
-mup_fungicide-01163,fungicide,,Validamycin5%+Tebuconazole15%SC,Validamycin5% + Tebuconazole15%SC,Potato,Late blight,20 days,20,91
-mup_fungicide-01164,fungicide,,Validamycin5%+Tebuconazole15%SC,Validamycin5% + Tebuconazole15%SC,Grape,Downy mildew,14 days,14,91
-mup_fungicide-01165,fungicide,,Validamycin5%+Tebuconazole15%SC,Validamycin5% + Tebuconazole15%SC,Cucumber,Downy mildew,05 days,5,91
+mup_fungicide-01161,fungicide,,Validamycin5%+Tebuconazole15%SC,Validamycin + Tebuconazole,Rice,Sheath blight (Rhizoctonia solani) and Blast (Pyricularia oryzae) of Rice,47,47,90
+mup_fungicide-01162,fungicide,,Validamycin5%+Tebuconazole15%SC,Validamycin + Tebuconazole,Tomato,Early blight & Late blight,5 days,5,91
+mup_fungicide-01163,fungicide,,Validamycin5%+Tebuconazole15%SC,Validamycin + Tebuconazole,Potato,Late blight,20 days,20,91
+mup_fungicide-01164,fungicide,,Validamycin5%+Tebuconazole15%SC,Validamycin + Tebuconazole,Grape,Downy mildew,14 days,14,91
+mup_fungicide-01165,fungicide,,Validamycin5%+Tebuconazole15%SC,Validamycin + Tebuconazole,Cucumber,Downy mildew,05 days,5,91
 mup_fungicide-01166,fungicide,,Zoxamide 33% + Cymoxanil 33% WP,Zoxamide + Cymoxanil,Grape,Downy mildew,15,15,91
 mup_herbicide-00000,herbicide,,Ametryn 80% WG,Ametryn,Sugarcane,"Digitaria sanguinalis, Cynodon dactylon, Trianthema monogyna, Ageratum conyzoides, Dactyloctenium aegyptium",311,311,2
 mup_herbicide-00001,herbicide,,Anilofos 30% EC,Anilofos,Transplanted paddy,"Echinochloa crusgalli Echinochloa colonum Cyperus difformis, Cyperus iria, Eclipta alba Ischaemum rugosum Fimbristylis sp. Marsilea quadrifoliata",30,30,2
@@ -3066,7 +3066,7 @@ mup_herbicide-00431,herbicide,,Propanil 35.1% + Penoxsulam 0.9% w/w SC,Propanil 
 mup_herbicide-00432,herbicide,,Pyriftalid 31.0% w/w + Bensulfuron methyl 15.7% w/w SC,Pyriftalid + Bensulfuron methyl,Transplanted Rice,"Echinochloa sp., Cyperus spp., Sphenochlea zeylanica, Ludwigia spp., Eclipta alba, Marsilea spp., Fimbristylis miliacea",99,99,74
 mup_herbicide-00433,herbicide,,Pyrithiobac Sodium 3.1 % w /w + Pendimethalin 34.0 % w/w ZC,Pyrithiobac Sodium + Pendimethalin,Cotton,"Digitaria sanguinalis, Commelina benghalensis, Amaranthus viridis, Parthenium hysterophorus, Celosia argentia",152,152,74
 mup_herbicide-00434,herbicide,,Pyrithiobac Sodium 6% w/w+ Quizalofop-ethyl 4% w/w EC,Pyrithiobac Sodium + Quizalofop-ethyl,Cotton,Trianthema spp Digera spp Celosia argentia Dinebra retroflexa Digitaria marginata,160,160,74
-mup_herbicide-00435,herbicide,,Pyrithiobac Sodium 4.5 w/w % + Glyphosate 60% w/w SG,Pyrithiobac Sodium 4.5 + Glyphosate,Non crop area,"Echinochloa colonum, Cynodon dactylon, Cyperus rotundus, Trianthema portulacastrum, Parthenium hysterophorus, Phyllanthus niruri, Cleome viscosa, Eclipta alba",-,,74
+mup_herbicide-00435,herbicide,,Pyrithiobac Sodium 4.5 w/w % + Glyphosate 60% w/w SG,Pyrithiobac Sodium + Glyphosate,Non crop area,"Echinochloa colonum, Cynodon dactylon, Cyperus rotundus, Trianthema portulacastrum, Parthenium hysterophorus, Phyllanthus niruri, Cleome viscosa, Eclipta alba",-,,74
 mup_herbicide-00436,herbicide,,Pyroxasulfone 63.75 % + Diclosulam 13.00 % w/w WG,Pyroxasulfone + Diclosulam,Soybean,"Commelina benghalensis, Digera arvensis, Parthenium hysterophorus, Amaranthus viridis, Echinocloa colona, Echinocloa crusgalli",106,106,74
 mup_herbicide-00437,herbicide,,Pyroxasulfone 63.75 % + Diclosulam 13.00 % w/w WG,Pyroxasulfone + Diclosulam,Sugarcane,,289,289,75
 mup_herbicide-00438,herbicide,,Pyroxasulfone 17.54% w/w + Metribuzin 21.05% w/w SC,Pyroxasulfone + Metribuzin,Wheat,,128 days,128,75
@@ -3077,10 +3077,10 @@ mup_herbicide-00442,herbicide,,Quizalofop Ethyl 10% EC + Chlorimuron Ethyl 25% W
 mup_herbicide-00443,herbicide,,Quizalofop ethyl 7.5% + Imazethapyr 15% w/w EC,Quizalofop ethyl + Imazethapyr,Groundnut,Dactyloctenium aegyptium Digitaria spp. Echinochloa spp. Cyperus rotundus Commelina bengalensis Digera arvensis,90,90,76
 mup_herbicide-00444,herbicide,,Quizalofop ethyl 7.5% + Imazethapyr 15% w/w EC,Quizalofop ethyl + Imazethapyr,Soybean,"Dinebra arabica (Viper Grass), Digitaria sanguinalis (Crabgrass), Dactyloctenium aegyptium (Crowfoot grass), Digera arvensis (False amaranth), Cynodon dactylon (Bermuda grass), Commelina benghalensis (Tropical spiderwort)",75,75,76
 mup_herbicide-00445,herbicide,,Saflufenacil 68 g/l + Dimethenamid- p 600 g/l EC,Saflufenacil + Dimethenamid- p,Maize,"Cynodon dactylon, Cyperus rotundus, Commelina benghalensis, Acanthospermum hispidum, Amaranthus viridis",98,98,76
-mup_herbicide-00446,herbicide,,Haloxyfop R Methyl Ester16.5% + Clodinafop Propargyl 8% EC,Haloxyfop R Methyl Ester16.5% + Clodinafop Propargyl,Soybean,"Acalypha indica, Alternanthera philoxeroides, Amaranthus spp., Celosia argentea, Cleome viscose, Commelina benghalinsis, Dactyloctanium aegyptium, Digera arvensis, Digitaria sanguinalis, Echinochloa spp., Eleusine indica, Euphorbia spp., Parthenium spp., Phyllanthus niruri, Physalis minima, Stellaria media Trianthema monogyna",61,61,77
-mup_herbicide-00447,herbicide,,Haloxyfop R Methyl Ester16.5% + Clodinafop Propargyl 8% EC,Haloxyfop R Methyl Ester16.5% + Clodinafop Propargyl,Black gram,"Echinochloa colona, Eleusine indica, Phyllanthus niruri, Digera arvensis, Acalypha indica, Celosia argentea, Parthenium hysterophorus",54,54,77
-mup_herbicide-00448,herbicide,,Haloxyfop R Methyl Ester16.5% + Clodinafop Propargyl 8% EC,Haloxyfop R Methyl Ester16.5% + Clodinafop Propargyl,Green gram,"Echinochloa colona, Eleusine indica, Dactyloctenium aegyptium, Commelina benghalensis, Amaranthus viridis, Digera arvensis, Trianthema monogyna",54,54,77
-mup_herbicide-00449,herbicide,,Haloxyfop R Methyl Ester16.5% + Clodinafop Propargyl 8% EC,Haloxyfop R Methyl Ester16.5% + Clodinafop Propargyl,Groundnut,"Echinochloa colona, Eleusine indica, Digitaria sanguinalis, Euphorbia geniculata, Phyllanthus niruri, Digera arvensis",54,54,77
+mup_herbicide-00446,herbicide,,Haloxyfop R Methyl Ester16.5% + Clodinafop Propargyl 8% EC,Haloxyfop R Methyl Ester + Clodinafop Propargyl,Soybean,"Acalypha indica, Alternanthera philoxeroides, Amaranthus spp., Celosia argentea, Cleome viscose, Commelina benghalinsis, Dactyloctanium aegyptium, Digera arvensis, Digitaria sanguinalis, Echinochloa spp., Eleusine indica, Euphorbia spp., Parthenium spp., Phyllanthus niruri, Physalis minima, Stellaria media Trianthema monogyna",61,61,77
+mup_herbicide-00447,herbicide,,Haloxyfop R Methyl Ester16.5% + Clodinafop Propargyl 8% EC,Haloxyfop R Methyl Ester + Clodinafop Propargyl,Black gram,"Echinochloa colona, Eleusine indica, Phyllanthus niruri, Digera arvensis, Acalypha indica, Celosia argentea, Parthenium hysterophorus",54,54,77
+mup_herbicide-00448,herbicide,,Haloxyfop R Methyl Ester16.5% + Clodinafop Propargyl 8% EC,Haloxyfop R Methyl Ester + Clodinafop Propargyl,Green gram,"Echinochloa colona, Eleusine indica, Dactyloctenium aegyptium, Commelina benghalensis, Amaranthus viridis, Digera arvensis, Trianthema monogyna",54,54,77
+mup_herbicide-00449,herbicide,,Haloxyfop R Methyl Ester16.5% + Clodinafop Propargyl 8% EC,Haloxyfop R Methyl Ester + Clodinafop Propargyl,Groundnut,"Echinochloa colona, Eleusine indica, Digitaria sanguinalis, Euphorbia geniculata, Phyllanthus niruri, Digera arvensis",54,54,77
 mup_herbicide-00450,herbicide,,Sulfentrazone 28% + Clomazone 30% WP,Sulfentrazone + Clomazone,Soybean,"Commelina benghalinsis, Acalypha indica, Corchorus spp., Euphorbia spp., Parthenium hysterophorus, Echinochloa colonum, Brachiaria spp., Dinebra spp., Cyperus rotundus.",84,84,77
 mup_herbicide-00451,herbicide,,Sulfentrazone 28% + Clomazone 30% WP,Sulfentrazone + Clomazone,Sugarcane,"Amaranthus viridis, Trianthema spp., Digera arvensis, Physalis spp., Brachiaria spp., Cynodon dactylon, Echinochloa spp., Dactyloctenium aegyptium, Cyperus rotundus",302,302,78
 mup_herbicide-00452,herbicide,,Sulfentrazone 19% + Pretilachlor 28.5% w/w SE,Sulfentrazone + Pretilachlor,Transplanted Rice,"Echinocloa crusgalli, Echinocloa colona, Cyperus difformis, Cyperus iria, Commelina bengalensis",96,96,78
@@ -3090,8 +3090,8 @@ mup_herbicide-00455,herbicide,,Topramezone 10 g/l + Atrazine 300 g/l SC,Topramez
 mup_herbicide-00456,herbicide,,Topramezone 10 g/l + Atrazine 300 g/l SC,Topramezone + Atrazine,Sugarcane,Amaranthus viridis Cynodon dactylon Portulaca oleracea Alternenthera sessilis,268,268,78
 mup_herbicide-00457,herbicide,,Topramezone 32 g/l + Dimethenamid-p 538 g/l EC,Topramezone + Dimethenamid-p,Maize,"Digitaria sanguinalis, Panicum repens, Dinebra retroflexa, Parthenium hysterophorus,",85,85,78
 mup_herbicide-00458,herbicide,,Topramezone 32 g/l + Dimethenamid-p 538 g/l EC,Topramezone + Dimethenamid-p,Maize,Alternanthera sessilis,,,79
-mup_herbicide-00459,herbicide,,Triafamone 20% + Ethoxysulfuron l0% WG,Triafamone + Ethoxysulfuron l0% WG,Transplanted Rice,"Echinochloa colona, Echinochloa crusgalli, Cyperus rotundus, Cyperus difformis, Fimbristylis miliacea, Marsilea quadrifolia",83,83,79
-mup_herbicide-00460,herbicide,,Triafamone 20% + Ethoxysulfuron l0% WG,Triafamone + Ethoxysulfuron l0% WG,Direct Seeded Rice,"Echinochloa colona, Cyperus rotundus, Digera arvensis, Commelina benghalensis",83,83,79
+mup_herbicide-00459,herbicide,,Triafamone 20% + Ethoxysulfuron l0% WG,Triafamone + Ethoxysulfuron,Transplanted Rice,"Echinochloa colona, Echinochloa crusgalli, Cyperus rotundus, Cyperus difformis, Fimbristylis miliacea, Marsilea quadrifolia",83,83,79
+mup_herbicide-00460,herbicide,,Triafamone 20% + Ethoxysulfuron l0% WG,Triafamone + Ethoxysulfuron,Direct Seeded Rice,"Echinochloa colona, Cyperus rotundus, Digera arvensis, Commelina benghalensis",83,83,79
 mup_herbicide-00461,herbicide,,Orthosulfamuron 0.6% + Pretilachlor 6% w/w G.R.,Orthosulfamuron + Pretilachlor,Transplanted Rice,"Echinochloa colona, Cyperus iria, Cyperus difformis, Ludwigia parviflora, Eclipta alba, Monochoria vaginalis",83,83,79
 mup_pgr-00000,pgr,,Alpha Naphthyl Acetic Acid 4.5% SL (Na salt),Alpha Naphthyl Acetic Acid,Tomato,At the time of flowering two spray.,-,,2
 mup_pgr-00001,pgr,,Alpha Naphthyl Acetic Acid 4.5% SL (Na salt),Alpha Naphthyl Acetic Acid,Chillies,1st spray during flowering & 2nd spray 20 -30 days later.,-,,2
@@ -3238,7 +3238,7 @@ mup_pgr-00141,pgr,,Triacontanol 0.1% EW,Triacontanol,Tea,"Three sprays: 1st spra
 mup_pgr-00142,pgr,,Cyclanilide 2.10% w/w +Mepiquat Chloride 8.40% w/w SC,Cyclanilide + Mepiquat Chloride,Cotton,First spray should be applied at square formation stage or after 45-55 days of sowing. 2nd and 3rd spray should be applied at an interval of 15 days.,21,21,13
 mup_pgr-00143,pgr,,Gibberellic acid 1.8% + 6-Benzyladenine 1.8% L,Gibberellic acid + 6-Benzyladenine,Apple,"To increase the yield through enhancement of fruit size and weight, to improve the shape and development of prominent calyx lobes (typiness). To increase lateral bud",-,,13
 mup_pgr-00144,pgr,,Gibberellic acid 1.8% + 6-Benzyladenine 1.8% L,Gibberellic acid + 6-Benzyladenine,Apple,break and shoot growth (branching) & improving branch angle of nursery stock young apple trees,,,14
-mup_pgr-00145,pgr,,Paclobutrazol0.4%+ Propiconazole 0.2% GR,Paclobutrazol0.4% + Propiconazole,Rice,Rice blast/ PGR 25 DAYS AFTER PLANTING,-,,14
+mup_pgr-00145,pgr,,Paclobutrazol0.4%+ Propiconazole 0.2% GR,Paclobutrazol + Propiconazole,Rice,Rice blast/ PGR 25 DAYS AFTER PLANTING,-,,14
 mup_bio_insecticide-00000,bio_insecticide,,Azadirachtin 0.15% EC w/w Min. Neem Seed Kernel Based,Azadirachtin,Cotton,"White fly, Bollworms",05,5,2
 mup_bio_insecticide-00001,bio_insecticide,,Azadirachtin 0.15% EC w/w Min. Neem Seed Kernel Based,Azadirachtin,Rice (Paddy),"Thrips, Stem borer, Brown plant hopper, Leaf folder",05,5,2
 mup_bio_insecticide-00002,bio_insecticide,,Azadirachtin 00.30% EC (3000 PPM) Min. Neem Seed Kernel Based,Azadirachtin,Cotton,American bollworm,05,5,2
@@ -3494,7 +3494,7 @@ mup_bio_fungicide-00050,bio_fungicide,,Trichoderma harzianum 1.0% WP (Strain No.
 mup_bio_fungicide-00051,bio_fungicide,,Trichoderma harzianum 1.0% WP (Strain No. IIHR-TH-2 Accessions No. ITCC6888),Trichoderma harzianum,Okra,Wilt (Fusarium oxysporum ),Treat the seed with Trichoderma harzianum 1.0% WP @ 20gm/kg of seeds and apply Trichoderma harzianum1.0% WP @ 5kg/ha enriched FYM*@ 5tons/ha to the soil before sowing.,,9
 mup_bio_fungicide-00052,bio_fungicide,,Trichoderma harzianum 1.0% WP (Strain no. Th3 Accession no. 5593),Trichoderma harzianum,Chickpea,Root rot (Rhizoctonia solani),6 gm/kg of seeds (seed treatment) and soil drenching with Trichoderma harzianum after 50 days of sowing.,,9
 mup_bio_fungicide-00053,bio_fungicide,,Trichoderma harzianum 1.5% AS (CFU 2 x 10 ⁶/mL min.; (AMMFA-TH1 strain; NCMR Accession number MCC 0583),Trichoderma harzianum,Tomato,Wilt of tomato (Fusarium oxysporum f.sp. lycopersici),Seedling dip treatment of AMMAtricho-H (Trichoderma harzianum) 1.5% AS (AMMFA TH-1) at the time of transplanting and Drenching 15 days after transplanting @ 2500 ml/ha,,9
-mup_bio_fungicide-00054,bio_fungicide,,"Trichoderma viride1.5% AS (CFU count: 2x10^6 /ml Min.), Strain name: AMMFA-TV1 NCMR, Accession Number: MCC 0582",Trichoderma viride1.5% AS,Tomato,Wilt of tomato (Fusarium oxysporum f.sp. lycopersici),77,77,9
+mup_bio_fungicide-00054,bio_fungicide,,"Trichoderma viride1.5% AS (CFU count: 2x10^6 /ml Min.), Strain name: AMMFA-TV1 NCMR, Accession Number: MCC 0582",Trichoderma viride,Tomato,Wilt of tomato (Fusarium oxysporum f.sp. lycopersici),77,77,9
 mup_bio_fungicide-00055,bio_fungicide,,Trichoderma harzianum 2.0% WP (NBRI-1055),Trichoderma harzianum,Maize,"Root rot (Fusarium moniliforme), Fusarium wilt",-,,10
 mup_bio_fungicide-00056,bio_fungicide,,Trichoderma reesei 3.0% WP (CSR-T-3 Strain Accession No. NAIMCC-SF-0030),Trichoderma reesei,Banana,Panama wilt,7 days,7,10
 mup_bio_fungicide-00057,bio_fungicide,,Trichoderma reesei 3.0% WP (CSR-T-3 Strain Accession No. NAIMCC-SF-0030),Trichoderma reesei,Cumin,Fusaium wilt,-,,10

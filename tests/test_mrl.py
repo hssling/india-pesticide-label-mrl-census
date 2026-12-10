@@ -71,3 +71,14 @@ def test_pairs_printed_twice_survive_and_are_both_amended():
     assert sorted(out[out["pesticide_raw"] == "Carbaryl"]["mrl_mg_kg"]) == [1.0, 1.0]
     out = table_as_at(base, [("2021-01-01", _a([("omit", "Carbaryl", "Maize", None, "")]))], "2026-09-30")
     assert "Carbaryl" not in set(out["pesticide_raw"])
+
+
+@need
+def test_lettered_sub_entries_are_separate_pesticides_with_parent():
+    t = parse_mrl_table(SRC / "fssai_ctr_compendium_2022.pdf")
+    a = t[(t["pesticide_raw"] == "Alpha Cypermethrin") & (t["food_raw"] == "Cotton seed Oil")].iloc[0]
+    assert a["mrl_mg_kg"] == 0.05 and a["pesticide_parent_raw"].startswith("Cypermethrin (sum of isomers)")
+    assert (t[t["pesticide_raw"].str.startswith("Cypermethrin (sum of isomers)")]["food_raw"] == "Rice").any()
+    eb = t[t["pesticide_raw"].str.startswith("Ethylene bis- dithiocarbamates")]
+    assert "Cherries" in set(eb["food_raw"]) and eb["pesticide_parent_raw"].str.startswith("Dithiocarbamates").all()
+    assert not t["pesticide_raw"].str.contains(r"\(b\)|\(c\)").any()

@@ -22,7 +22,7 @@ SECTION = re.compile(r"\b(use|uses|combinations?|locust|household|public health)
 HEADER_PHRASES = ("waiting period", "common name", "dosage", "dilution in", "a.i (gm)", "a.i. (g)", "name of crop")
 WP = re.compile(r"(\d+)(?:\s*[-–]\s*\d+)?(?:\s*days?)?", re.I)
 ACTIVE_END = re.compile(
-    r"\s+\d[\d. ]*\s*%|\s+\d[\d.]*\s*(?:PPM|ppm)\b|\s+\d[\d.]*\s*(?:WP|EC|SC|GR|SL|WG|WDG|DP|CS|EW|OD|ME|FS|SG|ZC|SE|DF|G|P|"
+    r"(?<=[A-Za-z])\d[\d.]*\s*%|\s+[l\d][\d. ]*\s*%|\s+\d[\d.]*\s*(?:PPM|ppm)\b|\s+\d[\d.]*\s*(?:WP|EC|SC|GR|SL|WG|WDG|DP|CS|EW|OD|ME|FS|SG|ZC|SE|DF|G|P|"
     r"Tablet)\b|,\s*(?:serotype|strain|potency)|\s+\(|\s+w/w|\s+Min\.", re.I)
 
 
@@ -70,6 +70,8 @@ def actives_of(product: str) -> list[str]:
     out = []
     for part in re.split(r"\s\+\s|\+", product):
         name = ACTIVE_END.split(" " + part.strip(), maxsplit=1)[0].strip(" ,")
+        name = re.sub(r"\s+[-–]?\s*[\d.]+\s*%?\s*(?:[A-Z]{1,3})?$", "", name).strip(" ,-")   # 'Novaluron 11.5'
+        name = re.sub(r"\s+[-–]$", "", name)
         if name:
             out.append(name)
     return out

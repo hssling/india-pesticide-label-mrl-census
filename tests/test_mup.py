@@ -63,3 +63,16 @@ def test_crop_wrapped_onto_next_page_is_not_a_product():
     assert not r["product_raw"].str.startswith("(").any()
     assert "Bhindi (Okra)" in set(r["crop_raw"])
     assert r[r["pdf_page"] == 4]["product_raw"].str.contains("galleriae").any()
+
+
+def test_actives_with_concentration_glued_to_the_name():
+    from lmc.mup import actives_of
+    assert actives_of("Bitertanol25%WP") == ["Bitertanol"]
+    assert actives_of("Carboxin37.5% + Thiram37.5% DS") == ["Carboxin", "Thiram"]
+    assert actives_of("Ethoxysulfuron l0% WG") == ["Ethoxysulfuron"]
+
+
+def test_actives_drop_trailing_concentration_numbers():
+    from lmc.mup import actives_of
+    assert actives_of("Novaluron 11.5 + Indoxacarb 4.5 SC") == ["Novaluron", "Indoxacarb"]
+    assert actives_of("Flonicamid -20% WG") == ["Flonicamid"]
