@@ -1,0 +1,1098 @@
+pesticide_raw,food_raw,food_group_raw,mrl_mg_kg,mrl_raw,loq,pdf_page,dup_in_source
+"2,4-Dichlorophenoxy Acetic Acid",Sugarcane,,0.05,0.05,False,16,False
+"2,4-Dichlorophenoxy Acetic Acid",Maize,Food grains,0.05,"Maize-0.05, Wheat-2 and Rice-0.1and other food grains- 0.01",False,16,False
+"2,4-Dichlorophenoxy Acetic Acid",Wheat,Food grains,2.0,"Maize-0.05, Wheat-2 and Rice-0.1and other food grains- 0.01",False,16,False
+"2,4-Dichlorophenoxy Acetic Acid",Rice,Food grains,0.1,"Maize-0.05, Wheat-2 and Rice-0.1and other food grains- 0.01",False,16,False
+"2,4-Dichlorophenoxy Acetic Acid",other food grains,Food grains,0.01,"Maize-0.05, Wheat-2 and Rice-0.1and other food grains- 0.01",False,16,False
+"2,4-Dichlorophenoxy Acetic Acid",Milled food grains,,0.01,0.01,False,16,False
+"2,4-Dichlorophenoxy Acetic Acid",Potato,,0.2,0.2,False,16,False
+"2,4-Dichlorophenoxy Acetic Acid",Milk and Milk products,,0.05,0.05,False,16,False
+"2,4-Dichlorophenoxy Acetic Acid",Meat and Poultry,,0.2,0.2,False,16,False
+"2,4-Dichlorophenoxy Acetic Acid",Eggs,,0.05,0.05 (shell free basis),False,16,False
+"2,4-Dichlorophenoxy Acetic Acid",Fruits,,2.0,2,False,16,False
+Acephate (expressed as mixture of Methamidophos and acephate).,Rice,,1.0,1,False,16,False
+Acephate (expressed as mixture of Methamidophos and acephate).,Safflower seed,,2.0,2,False,16,False
+Acephate (expressed as mixture of Methamidophos and acephate).,Cottonseed,,2.0,2,False,16,False
+Acephate (expressed as mixture of Methamidophos and acephate).,Milk and Milk products,,0.02,0.02,False,16,False
+Acephate (expressed as mixture of Methamidophos and acephate).,Meat and Meat products,,0.05,0.05,False,16,False
+Acetamiprid,Chilli,,2.0,2,False,16,False
+Acetamiprid,Dried Chilli,,20.0,20,False,16,False
+Acetamiprid,Rice,,0.01,0.01,False,16,False
+Acetamiprid,Okra,,0.1,0.1,False,16,False
+Acetamiprid,Cabbage,,0.7,0.7,False,16,False
+Acetamiprid,Milk and Milk products,,0.02,0.02,False,16,False
+Acetamiprid,Meat and Meat products,,0.05,0.05,False,16,False
+Acetamiprid,Cotton seed Oil,,0.1,0.1,False,16,False
+Alachlor,Cotton seed,,0.05,0.05,False,17,False
+Alachlor,Groundnut,,0.05,0.05,False,17,False
+Alachlor,Maize,,0.1,0.1,False,17,False
+Alachlor,Soya bean,,0.1,0.1,False,17,False
+Alpha cypermethrin,Cotton seed Oil,,0.05,0.05,False,17,False
+Alpha cypermethrin,Pine apple,,0.5,0.5,False,17,False
+Alpha naphthyl Acetic Acid,Tomato,,0.1,0.1,False,17,False
+Alpha naphthyl Acetic Acid,Chilli,,0.2,0.2,False,17,False
+Alpha naphthyl Acetic Acid,Dried Chilli,,2.0,2,False,17,False
+Alpha naphthyl Acetic Acid,Mango,,0.05,0.05,False,17,False
+Alpha naphthyl Acetic Acid,Cotton seed Oil,,0.05,0.05,False,17,False
+Alpha naphthyl Acetic Acid,Grapes,,0.05,0.05,False,17,False
+Alpha naphthyl Acetic Acid,Pineapple,,0.5,0.5,False,17,False
+Ametroctradin,Grapes,,6.0,6,False,17,False
+Ametroctradin,Potato,,0.05,0.05,False,17,False
+Ametroctradin,Cucumber,,0.4,0.4,False,17,False
+Ametroctradin,Tomato,,0.3,0.3,False,17,False
+Anilophos,Rice,,0.1,0.1,False,17,False
+Atrazine,Maize,,0.01,0.01,False,17,False
+Atrazine,Sugarcane,,0.25,0.25,False,17,False
+Azimsulfuron,Rice,,0.02,0.02*,True,17,False
+Azoxystrobin,Grapes,,2.0,2,False,17,False
+Azoxystrobin,Tomato,,1.0,1,False,17,False
+Azoxystrobin,Mango,,0.7,0.7,False,17,False
+Azoxystrobin,Chilli,,1.0,1,False,17,False
+Azoxystrobin,Dried Chilli,,10.0,10,False,17,False
+Azoxystrobin,Cucumber,,0.05,0.05*,True,17,False
+Azoxystrobin,Potato,,7.0,7,False,17,False
+Azoxystrobin,Milk and Milk products,,0.01,0.01,False,17,False
+Azoxystrobin,Cumin,,0.03,0.03*,True,17,False
+Azoxystrobin,Maize,,0.03,0.03*,True,17,False
+Azoxystrobin,Wheat,,0.2,0.2,False,17,False
+Azoxystrobin,Rice,,0.03,0.03*,True,17,False
+Azoxystrobin,Onion,,0.05,0.05,False,17,False
+Benfuracarb,Red Gram,,0.05,0.05,False,17,False
+Benfuracarb,Rice,,0.05,0.05,False,17,False
+Sum of benomyl and carbendazim expressed as carbendazim,Food grains,,0.5,0.5,False,17,False
+Sum of benomyl and carbendazim expressed as carbendazim,Milled food grains,,0.1,0.1,False,17,False
+Sum of benomyl and carbendazim expressed as carbendazim,Vegetables,,0.5,0.5,False,17,False
+Sum of benomyl and carbendazim expressed as carbendazim,Mango,,2.0,2,False,17,False
+Sum of benomyl and carbendazim expressed as carbendazim,Banana (whole),,1.0,1,False,17,False
+Sum of benomyl and carbendazim expressed as carbendazim,Other fruits,,5.0,5,False,17,False
+Sum of benomyl and carbendazim expressed as carbendazim,Cottonseed,,0.1,0.1,False,17,False
+Sum of benomyl and carbendazim expressed as carbendazim,Groundnut,,0.1,0.1,False,17,False
+Sum of benomyl and carbendazim expressed as carbendazim,Sugar beet,,0.1,0.1,False,17,False
+Sum of benomyl and carbendazim expressed as carbendazim,Dry fruits,,0.1,0.1,False,17,False
+Sum of benomyl and carbendazim expressed as carbendazim,Eggs,,0.1,0.1 (shell free basis),False,17,False
+Sum of benomyl and carbendazim expressed as carbendazim,Meat and Poultry,,0.1,0.1 (carcass fat basis),False,17,False
+Sum of benomyl and carbendazim expressed as carbendazim,Milk and Milk products,,0.1,0.1 (F),False,18,False
+Bensulfuron Methyl,Rice,,0.01,0.01,False,18,False
+Beta Cyfluthrin,Okra,,0.01,0.01*,True,18,False
+Beta Cyfluthrin,Brinjal,,0.2,0.2,False,18,False
+Beta Cyfluthrin,Cotton seed,,0.7,0.7,False,18,False
+Beta Cyfluthrin,Soya bean,,0.03,0.03,False,18,False
+Beta Cyfluthrin,Soya bean Oil,,0.01,0.01*,True,18,False
+Bifenthrin,Sugarcane,,0.03,0.03,False,18,False
+Bifenthrin,Rice,,0.05,0.05,False,18,False
+Bifenthrin,Apple,,0.5,0.5,False,18,False
+Bifenthrin,Tea,,30.0,30,False,18,False
+Bifenthrin,Cotton seed,,0.5,0.5,False,18,False
+Bifenthrin,Milk and Milk products,,0.2,0.2,False,18,False
+Bispyribac Sodium,Rice,,0.05,0.05,False,18,False
+Bitertanol,Wheat,,0.05,0.05,False,18,False
+Bitertanol,Groundnut,,0.05,0.05,False,18,False
+Bitertanol,Milk and Milk products,,0.05,0.05,False,18,False
+Bitertanol,Meat and Meat products,,0.05,0.05,False,18,False
+Bitertanol,Tea,,0.05,0.05*,True,18,False
+Bitertanol,Apple,,0.4,0.4,False,18,False
+Buprofezin,Cotton seed Oil,,0.01,0.01,False,18,False
+Buprofezin,Chilli,,2.0,2,False,18,False
+Buprofezin,Dried Chilli,,20.0,20,False,18,False
+Buprofezin,Mango,,0.1,0.1,False,18,False
+Buprofezin,Grapes,,1.0,1,False,18,False
+Buprofezin,Okra,,0.01,0.01*,True,18,False
+Buprofezin,Rice,,0.05,0.05,False,18,False
+Buprofezin,Milk and Milk products,,0.01,0.01,False,18,False
+Butachlor,Rice,,0.05,0.05,False,18,False
+Captan,Rice,,0.3,0.3,False,18,False
+Captan,Cherries,Fruit and Vegetables,25.0,"Cherries-25, Grapes-25 and Melons-10, other fruits & other vegetables 15",False,18,False
+Captan,Grapes,Fruit and Vegetables,25.0,"Cherries-25, Grapes-25 and Melons-10, other fruits & other vegetables 15",False,18,False
+Captan,Melons,Fruit and Vegetables,10.0,"Cherries-25, Grapes-25 and Melons-10, other fruits & other vegetables 15",False,18,False
+Captan,other vegetables,Fruit and Vegetables,15.0,"Cherries-25, Grapes-25 and Melons-10, other fruits & other vegetables 15",False,18,False
+Captan,Black gram,,0.01,0.01*,True,18,False
+Carbaryl,Sesamum,,0.05,0.05,False,18,False
+Carbaryl,Fish,,0.2,0.2,False,18,False
+Carbaryl,Wheat,Food grains,2.0,"Wheat-2.0 and Maize- 0.02, other food grains 1.5",False,18,False
+Carbaryl,Maize,Food grains,0.02,"Wheat-2.0 and Maize- 0.02, other food grains 1.5",False,18,True
+Carbaryl,other food grains,Food grains,1.5,"Wheat-2.0 and Maize- 0.02, other food grains 1.5",False,18,False
+Carbaryl,Milled food grains,,0.01,0.01,False,18,False
+Carbaryl,Okra and leafy vegetables,,10.0,10,False,18,False
+Carbaryl,Potato,,0.2,0.2,False,18,False
+Carbaryl,Other vegetables,,5.0,5,False,18,False
+Carbaryl,Cotton seed (whole),,1.0,1,False,18,False
+Carbaryl,Maize cob (kernels),,1.0,1,False,18,False
+Carbaryl,Rice,,2.5,2.5,False,18,False
+Carbaryl,Maize,,0.5,0.5,False,18,True
+Carbaryl,Chilli,,5.0,5,False,19,False
+Carbaryl,Dried Chilli,,50.0,50,False,19,False
+Carbaryl,Citrus (Orange),,15.0,15,False,19,False
+Carbaryl,Milk and Milk products,,0.05,0.05,False,19,False
+Carbendazim,Wheat,Food grains,0.05,"Wheat-0.05, Rice-2.0 and other food grains 0.1",False,19,False
+Carbendazim,Rice,Food grains,2.0,"Wheat-0.05, Rice-2.0 and other food grains 0.1",False,19,True
+Carbendazim,other food grains,Food grains,0.1,"Wheat-0.05, Rice-2.0 and other food grains 0.1",False,19,False
+Carbendazim,Milled food grains,,0.1,0.1,False,19,False
+Carbendazim,Vegetables,,0.5,0.5,False,19,False
+Carbendazim,Mango,,5.0,5,False,19,False
+Carbendazim,Banana (whole),,1.0,1,False,19,False
+Carbendazim,Other fruits,,5.0,5,False,19,False
+Carbendazim,Cotton seed,,0.1,0.1,False,19,False
+Carbendazim,Groundnut,,0.1,0.1,False,19,False
+Carbendazim,Sugar beet,,0.1,0.1,False,19,False
+Carbendazim,Dry fruits,,0.1,0.1,False,19,False
+Carbendazim,Eggs,,0.1,0.1(shell free basis),False,19,False
+Carbendazim,Meat & Poultry,,0.1,0.1(Carcass fat basis),False,19,False
+Carbendazim,Milk and Milk products,,0.1,0.1 (F),False,19,False
+Carbendazim,Potato,,0.01,0.01*,True,19,False
+Carbendazim,Tea,,0.5,0.5,False,19,False
+Carbendazim,Grapes,,3.0,3,False,19,False
+Carbendazim,Rice,,2.0,2*,True,19,True
+Carbofuran (sum of carbofuran and 3-hydroxy carbofuran expressed as carbofuran),Food grains,,0.1,0.10,False,19,False
+Carbofuran (sum of carbofuran and 3-hydroxy carbofuran expressed as carbofuran),Milled food grains,,0.03,0.03,False,19,False
+Carbofuran (sum of carbofuran and 3-hydroxy carbofuran expressed as carbofuran),Fruits & Vegetables,,0.1,0.10,False,19,False
+Carbofuran (sum of carbofuran and 3-hydroxy carbofuran expressed as carbofuran),Oil seeds,,0.1,0.10,False,19,False
+Carbofuran (sum of carbofuran and 3-hydroxy carbofuran expressed as carbofuran),Sugarcane,,0.1,0.10,False,19,False
+Carbofuran (sum of carbofuran and 3-hydroxy carbofuran expressed as carbofuran),Meat & Poultry,,0.1,0.10 (carcass fat basis),False,19,False
+Carbofuran (sum of carbofuran and 3-hydroxy carbofuran expressed as carbofuran),Milk and Milk products,,0.05,0.05 (fat basis),False,19,False
+Carbosulfan,Chilli,,2.0,2,False,19,False
+Carbosulfan,Dried Chilli,,20.0,20,False,19,False
+Carbosulfan,Rice,,0.2,0.2,False,19,False
+Carfentrazone Ethyl,Wheat,,0.01,0.01,False,19,False
+Carfentrazone Ethyl,Rice,,0.1,0.1*,True,19,False
+Carfentrazone Ethyl,Tea,,0.02,0.02*,True,19,False
+Carpropamid,Rice,,1.0,1,False,19,False
+Cartap Hydrochloride,Rice,,0.5,0.5,False,19,False
+Chlorantraniliprole,Bengal Gram,,0.03,0.03*,True,19,False
+Chlorantraniliprole,Black Gram,,0.03,0.03*,True,19,False
+Chlorantraniliprole,Bitter Gourd,,0.03,0.03*,True,19,False
+Chlorantraniliprole,Okra,,0.3,0.3,False,19,False
+Chlorantraniliprole,Soya bean,,0.03,0.03*,True,19,False
+Chlorantraniliprole,Pigeon pea,,0.03,0.03*,True,19,False
+Chlorantraniliprole,Tomato,,0.6,0.6,False,19,False
+Chlorantraniliprole,Chilli,,0.6,0.6,False,19,False
+Chlorantraniliprole,Dried Chilli,,6.0,6,False,19,False
+Chlorantraniliprole,Brinjal,,0.6,0.6,False,19,False
+Chlorantraniliprole,Rice,,0.4,0.4,False,20,False
+Chlorantraniliprole,Cabbage,,2.0,2,False,20,False
+Chlorantraniliprole,Sugarcane,,0.5,0.5,False,20,False
+Chlorantraniliprole,Cotton,,0.3,0.3,False,20,False
+Chlorantraniliprole,Milk and Milk products,,0.05,0.05,False,20,False
+Chlorantraniliprole,Meat and Meat products,,0.2,0.2,False,20,False
+Chlorantraniliprole,Groundnut,,0.03,0.03*,True,20,False
+Chlorantraniliprole,Groundnut Oil,,0.03,0.03*,True,20,False
+Chlorantraniliprole,Maize,,0.03,0.03*,True,20,False
+Chlorfenapyr,Chilli,,0.05,0.05,False,20,False
+Chlorfenapyr,Dried Chilli,,0.5,0.5,False,20,False
+Chlorfenapyr,Cabbage,,0.05,0.05,False,20,False
+Chlorfluazuron,Cabbage,,0.1,0.1*,True,20,False
+Chlorfluazuron,Cotton seed,,0.01,0.01*,True,20,False
+Chlorimuron ethyl,Rice,,0.01,0.01,False,20,False
+Chlorimuron ethyl,Soya bean seed,,0.01,0.01,False,20,False
+Chlorimuron ethyl,Wheat,,0.05,0.05,False,20,False
+Chlormequat Chloride (CCC),Potato,,0.1,0.1,False,20,False
+Chlormequat Chloride (CCC),Brinjal,,0.1,0.1,False,20,False
+Chlormequat Chloride (CCC),Grape,,0.05,0.05*,True,20,False
+Chlormequat Chloride (CCC),Cotton seed,,1.0,1,False,20,False
+Chlorothalonil,Groundnut,,0.1,0.1,False,20,False
+Chlorothalonil,Potato,,0.1,0.1,False,20,False
+Chlorothalonil,Milk and Milk products,,0.07,0.07,False,20,False
+Chlorothalonil,Meat and Meat products,,0.02,0.02,False,20,False
+Chlorpropham,Potato,,30.0,30,False,20,False
+Chlorpyriphos,Tea,,2.0,2,False,20,False
+Chlorpyriphos,Wheat,Food grains,0.5,"Wheat-0.5, Rice-0.5 and Food grains 0.05",False,20,False
+Chlorpyriphos,Rice,Food grains,0.5,"Wheat-0.5, Rice-0.5 and Food grains 0.05",False,20,False
+Chlorpyriphos,Food grains,Food grains,0.05,"Wheat-0.5, Rice-0.5 and Food grains 0.05",False,20,False
+Chlorpyriphos,Milled food grains,,0.01,0.01,False,20,False
+Chlorpyriphos,Stawberry,Fruits,0.03,"Stawberry-0.03, Plum- 0.5, Pomefruit-1.0 and other Fruits 0.5",False,20,False
+Chlorpyriphos,Plum,Fruits,0.5,"Stawberry-0.03, Plum- 0.5, Pomefruit-1.0 and other Fruits 0.5",False,20,False
+Chlorpyriphos,Pomefruit,Fruits,1.0,"Stawberry-0.03, Plum- 0.5, Pomefruit-1.0 and other Fruits 0.5",False,20,False
+Chlorpyriphos,other Fruits,Fruits,0.5,"Stawberry-0.03, Plum- 0.5, Pomefruit-1.0 and other Fruits 0.5",False,20,False
+Chlorpyriphos,Potato,Potatoes and Onions,2.0,"Potato-2.0, Onions 0.01",False,20,False
+Chlorpyriphos,Onions,Potatoes and Onions,0.01,"Potato-2.0, Onions 0.01",False,20,False
+Chlorpyriphos,Cauliflower and Cabbage,,1.0,1,False,20,False
+Chlorpyriphos,Other vegetables,,0.2,0.2,False,20,False
+Chlorpyriphos,Meat and Poultry (carcass fat),,0.1,0.1,False,20,False
+Chlorpyriphos,Milk and Milk products,,0.02,0.02,False,20,False
+Chlorpyriphos,Cotton seed,,0.3,0.3,False,20,False
+Chlorpyriphos,Cotton seed oil (crude),,0.05,0.05,False,20,False
+Chlorpyriphos,Carbonated Water,,0.001,0.001,False,20,False
+"Chlothianidin (Chlothianidin and its metabolites Thiazolymethylguanidine (TMG), Thiazolymethylurea (TZMU), Methylnitroguanidine (MNG) TMG)",Sugarcane,,0.4,0.4,False,20,False
+"Chlothianidin (Chlothianidin and its metabolites Thiazolymethylguanidine (TMG), Thiazolymethylurea (TZMU), Methylnitroguanidine (MNG) TMG)",Cotton seed,,0.02,0.02,False,20,False
+"Chlothianidin (Chlothianidin and its metabolites Thiazolymethylguanidine (TMG), Thiazolymethylurea (TZMU), Methylnitroguanidine (MNG) TMG)",Cotton seed Oil,,0.02,0.02,False,20,False
+"Chlothianidin (Chlothianidin and its metabolites Thiazolymethylguanidine (TMG), Thiazolymethylurea (TZMU), Methylnitroguanidine (MNG) TMG)",Rice,,0.5,0.5,False,20,False
+"Chlothianidin (Chlothianidin and its metabolites Thiazolymethylguanidine (TMG), Thiazolymethylurea (TZMU), Methylnitroguanidine (MNG) TMG)",Tea,,0.7,0.7,False,20,False
+"Chlothianidin (Chlothianidin and its metabolites Thiazolymethylguanidine (TMG), Thiazolymethylurea (TZMU), Methylnitroguanidine (MNG) TMG)",Milk and Milk products,,0.02,0.02,False,20,False
+"Chlothianidin (Chlothianidin and its metabolites Thiazolymethylguanidine (TMG), Thiazolymethylurea (TZMU), Methylnitroguanidine (MNG) TMG)",Meat and Meat products,,0.02,0.02,False,21,False
+Chromafenozide,Rice,,0.03,0.03*,True,21,False
+Cinmethylene,Rice,,0.05,0.05,False,21,False
+Clodinafop-propargyl,Soya bean,,0.05,0.05*,True,21,False
+Clodinafop-propargyl,Wheat,,0.1,0.1,False,21,False
+Clomazone,Rice,,0.01,0.01,False,21,False
+Clomazone,Soya bean seed,,0.01,0.01,False,21,False
+Clomazone,Soya bean seed oil,,0.01,0.01,False,21,False
+Copper Hydroxide (Copper determined as elemental copper),Rice,,,$,False,21,False
+Copper Hydroxide (Copper determined as elemental copper),Potato,,,$,False,21,False
+Copper Hydroxide (Copper determined as elemental copper),Grapes,,,$,False,21,False
+Copper Oxychloride(Copper determined as elemental copper),Fruit,,,$,False,21,False
+Copper Oxychloride(Copper determined as elemental copper),Potato,,,$,False,21,False
+Copper Oxychloride(Copper determined as elemental copper),Other vegetables,,,$,False,21,False
+Copper Oxychloride(Copper determined as elemental copper),Areca nut,,,$,False,21,False
+Copper Oxychloride(Copper determined as elemental copper),Cardamom,,,$,False,21,False
+Copper Oxychloride(Copper determined as elemental copper),Coconut,,,$,False,21,False
+Copper Oxychloride(Copper determined as elemental copper),Coffee,,,$,False,21,False
+Copper Oxychloride(Copper determined as elemental copper),Pepper,,,$,False,21,False
+Copper Oxychloride(Copper determined as elemental copper),Paddy,,,$,False,21,False
+Copper Sulphate (Copper determined as elemental copper,Coffee,,,$,False,21,False
+Copper Sulphate (Copper determined as elemental copper,Cardamom,,,$,False,21,False
+Copper Sulphate (Copper determined as elemental copper,Citrus,,,$,False,21,False
+Copper Sulphate (Copper determined as elemental copper,Coconut,,,$,False,21,False
+Copper Sulphate (Copper determined as elemental copper,Guava,,,$,False,21,False
+Copper Sulphate (Copper determined as elemental copper,Papaya,,,$,False,21,False
+Copper Sulphate (Copper determined as elemental copper,Pea,,,$,False,21,False
+Copper Sulphate (Copper determined as elemental copper,Grapes,,,$,False,21,False
+Cuprous Oxide (Copper determined as elemental copper),Paddy,,,$,False,21,False
+Cuprous Oxide (Copper determined as elemental copper),Potato,,,$,False,21,False
+Cuprous Oxide (Copper determined as elemental copper),Areca nut,,,$,False,21,False
+Cuprous Oxide (Copper determined as elemental copper),Chilli,,,$,False,21,False
+Cuprous Oxide (Copper determined as elemental copper),Citrus,,,$,False,21,False
+Cuprous Oxide (Copper determined as elemental copper),Coffee,,,$,False,21,False
+Cuprous Oxide (Copper determined as elemental copper),Grapes,,,$,False,21,False
+Cyantranilipole,Grapes,,0.01,0.01,False,21,False
+Cyantranilipole,Pomegranate seed,,0.01,0.01,False,21,False
+Cyantranilipole,Pomegranate Juice,,0.01,0.01,False,21,False
+Cyantranilipole,Cabbage,,2.0,2,False,21,False
+Cyantranilipole,Chilli,,0.5,0.5,False,21,False
+Cyantranilipole,Dried Chilli,,5.0,5,False,21,False
+Cyantranilipole,Tomato,,0.5,0.5,False,21,False
+Cyantranilipole,Gherkin,,0.3,0.3,False,21,False
+Cyantranilipole,Okra,,0.5,0.5,False,21,False
+Cyantranilipole,Brinjal,,0.06,0.06,False,21,False
+Cyantranilipole,Cotton seed or Cotton seed Oil,,1.5,1.5,False,21,False
+Cyazofamid,Potato,,0.02,0.02*,True,21,False
+Cyazofamid,Tomato,,0.01,0.01*,True,22,False
+Cyazofamid,Grapes,,1.0,1,False,22,False
+Cyhalofop-butyl,Rice,,0.5,0.5,False,22,False
+Cymoxanil,Tomato,,0.01,0.01*,True,22,False
+Cymoxanil,Potato,,0.01,0.01,False,22,False
+Cymoxanil,Grapes,,0.1,0.1,False,22,False
+Cymoxanil,Citrus,,0.05,0.05*,True,22,False
+Cymoxanil,Gherkin,,0.05,0.05*,True,22,False
+Cymoxanil,Cucumber,,0.1,0.1,False,22,False
+Cypermethrin (sum of isomers) (Fat soluble residue),Rice,,2.0,2,False,22,False
+Cypermethrin (sum of isomers) (Fat soluble residue),Cottonseed Oil,,0.01,0.01,False,22,False
+Cypermethrin (sum of isomers) (Fat soluble residue),Wheat grains,,2.0,2,False,22,False
+Cypermethrin (sum of isomers) (Fat soluble residue),Milled wheat grains,,0.01,0.01,False,22,False
+Cypermethrin (sum of isomers) (Fat soluble residue),Brinjal,,0.2,0.2,False,22,False
+Cypermethrin (sum of isomers) (Fat soluble residue),Cabbage,,2.0,2,False,22,False
+Cypermethrin (sum of isomers) (Fat soluble residue),Okra,,0.5,0.5,False,22,False
+Cypermethrin (sum of isomers) (Fat soluble residue),Oil seeds except groundnut,,0.2,0.2,False,22,False
+Cypermethrin (sum of isomers) (Fat soluble residue),Meat and Poultry,,2.0,2,False,22,False
+Cypermethrin (sum of isomers) (Fat soluble residue),Milk and Milk products,,0.05,0.05,False,22,False
+Cypermethrin (sum of isomers) (Fat soluble residue) (a) Alpha Cypermethrin,Cotton seed Oil,,0.05,0.05,False,22,False
+Deltamethrin (Decamethrin),Chilli,,0.05,0.05,False,22,False
+Deltamethrin (Decamethrin),Dried Chilli,,0.5,0.5,False,22,False
+Deltamethrin (Decamethrin),Red gram,,0.01,0.01,False,22,False
+Deltamethrin (Decamethrin),Mango,,0.01,0.01,False,22,False
+Deltamethrin (Decamethrin),Tea,,5.0,5,False,22,False
+Deltamethrin (Decamethrin),Okra,,0.05,0.05,False,22,False
+Deltamethrin (Decamethrin),Tomato,,0.3,0.3,False,22,False
+Deltamethrin (Decamethrin),Brinjal,,0.3,0.3,False,22,False
+Deltamethrin (Decamethrin),Groundnut,,0.01,0.01*,True,22,False
+Deltamethrin (Decamethrin),Cotton seed,,0.1,0.1,False,22,False
+Deltamethrin (Decamethrin),Food grains,,2.0,2.0,False,22,False
+Deltamethrin (Decamethrin),Milled Food grains,Milled food grains,0.2,Milled Food grains- 0.2 and Wheat Flour-0.3,False,22,False
+Deltamethrin (Decamethrin),Wheat Flour,Milled food grains,0.3,Milled Food grains- 0.2 and Wheat Flour-0.3,False,22,False
+Deltamethrin (Decamethrin),Rice,,2.0,2.0,False,22,False
+Deltamethrin (Decamethrin),Wheat,,2.0,2.0,False,22,False
+Deltamethrin (Decamethrin),Milk and Milk products,,0.05,0.05,False,22,False
+Deltamethrin (Decamethrin),Meat and Meat products,,0.5,0.5,False,22,False
+Diafenthiuron,Cardamom,,0.5,0.5,False,22,False
+Diafenthiuron,Brinjal,,1.0,1,False,22,False
+Diafenthiuron,Chilli,,0.05,0.05,False,22,False
+Diafenthiuron,Dried Chilli,,0.5,0.5,False,22,False
+Diafenthiuron,Cotton seed Oil,,1.0,1,False,22,False
+Diafenthiuron,Cabbage,,1.0,1,False,22,False
+Diafenthiuron,Citrus,,0.2,0.2,False,22,False
+Dichlorvos (DDVP) (content of di- chloroacetaldehyde (D.C.A.) be reported where possible),Wheat,Food grains,7.0,"Wheat-7.0, Rice-7.0 and other Food grains-1",False,22,False
+Dichlorvos (DDVP) (content of di- chloroacetaldehyde (D.C.A.) be reported where possible),Rice,Food grains,7.0,"Wheat-7.0, Rice-7.0 and other Food grains-1",False,22,False
+Dichlorvos (DDVP) (content of di- chloroacetaldehyde (D.C.A.) be reported where possible),other Food grains,Food grains,1.0,"Wheat-7.0, Rice-7.0 and other Food grains-1",False,22,False
+Dichlorvos (DDVP) (content of di- chloroacetaldehyde (D.C.A.) be reported where possible),Milled food grains,,0.25,0.25,False,22,False
+Dichlorvos (DDVP) (content of di- chloroacetaldehyde (D.C.A.) be reported where possible),Vegetables,,0.15,0.15,False,22,False
+Dichlorvos (DDVP) (content of di- chloroacetaldehyde (D.C.A.) be reported where possible),Fruits,,0.1,0.1,False,23,False
+Dichlorvos (DDVP) (content of di- chloroacetaldehyde (D.C.A.) be reported where possible),Milk and Milk products,,0.01,0.01,False,23,False
+Dichlorvos (DDVP) (content of di- chloroacetaldehyde (D.C.A.) be reported where possible),Groundnut seeds,,0.05,0.05,False,23,False
+Dichlorvos (DDVP) (content of di- chloroacetaldehyde (D.C.A.) be reported where possible),Groundnut Oil,,0.2,0.2,False,23,False
+Dichlorvos (DDVP) (content of di- chloroacetaldehyde (D.C.A.) be reported where possible),Mustard seed or Mustard Oil,,0.01,0.01,False,23,False
+Diclofop (sum diclofop-methyl and diclofop acid expressed as diclofop-methyl)”,Wheat,,0.1,0.1,False,23,False
+Diclosulam,Soya bean,,0.05,0.05*,True,23,False
+"Dicofol (sum of o,p' and p,p' isomers)”",Fruits and Vegetables,,5.0,5,False,23,False
+"Dicofol (sum of o,p' and p,p' isomers)”",Tea,,40.0,40,False,23,False
+"Dicofol (sum of o,p' and p,p' isomers)”",Chilli,,1.0,1,False,23,False
+"Dicofol (sum of o,p' and p,p' isomers)”",Dried Chilli,,10.0,10,False,23,False
+Difenoconazole,Chilli,,0.01,0.01,False,23,False
+Difenoconazole,Dried Chilli,,0.1,0.1,False,23,False
+Difenoconazole,Rice,,0.01,0.01,False,23,False
+Difenoconazole,Pomegranate,,0.8,0.8,False,23,False
+Difenoconazole,Milk and Milk products,,0.02,0.02,False,23,False
+Difenoconazole,Meat and Meat products,,0.2,0.2,False,23,False
+Difenoconazole,Apple,,0.01,0.01,False,23,False
+Difenoconazole,Grapes,,3.0,3,False,23,False
+Difenoconazole,Maize,,0.01,0.01*,True,23,False
+Difenoconazole,Wheat,,0.02,0.02,False,23,False
+Difenoconazole,Tomato,,0.2,0.2,False,23,False
+Diflubenzuron,Cotton seed,,0.2,0.2,False,23,False
+Dimethoate,Mustard,,0.01,0.01,False,23,False
+Dimethoate,Fruits and Vegetables,,2.0,2,False,23,False
+Dimethoate,Chilli,,0.5,0.5,False,23,False
+Dimethoate,Dried Chilli,,5.0,5,False,23,False
+Dimethoate,Milk and Milk products,,0.05,0.05,False,23,False
+Dimethoate,Meat and Meat products,,0.05,0.05,False,23,False
+Dimethomorph,Grapes,,2.0,2,False,23,False
+Dimethomorph,Potato,,0.05,0.05,False,23,False
+Dimethomorph,Cucumber,,0.2,0.2,False,23,False
+Dimethomorph,Tomato,,0.2,0.2,False,23,False
+Dinocap,Mango,,0.1,0.1,False,23,False
+Dinotefuran,Rice,,8.0,8,False,23,False
+Dinotefuran,Cotton seed Oil,,0.05,0.05*,True,23,False
+Dinotefuran,Milk and Milk products,,0.1,0.1,False,23,False
+Dithianon,Apple,,0.1,0.1,False,23,False
+Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates),Chilli,,1.0,1,False,23,False
+Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates),Dry chilli,,10.0,10,False,23,False
+Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates),Wheat,Food grains,1.0,Wheat-1.0 and other Food Grains-0.2,False,23,False
+Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates),other Food Grains,Food grains,0.2,Wheat-1.0 and other Food Grains-0.2,False,23,False
+Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates),Milled food grains,,0.05,0.05,False,23,False
+Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates),Potato,,0.2,0.2,False,23,False
+Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) (b) Ethylene bis- dithiocarbamates,Cherries,,1.0,1,False,23,False
+"Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) (b) Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate)",Other fruits,,3.0,3,False,24,False
+"Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) (b) Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate) (c) Mancozeb",Chilli,,1.0,1,False,24,False
+"Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) (b) Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate) (c) Mancozeb",Dried Chilli,,10.0,10,False,24,False
+"Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) (b) Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate) (c) Mancozeb",Cauliflower,,0.02,0.02,False,24,False
+"Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) (b) Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate) (c) Mancozeb",Groundnut,,0.1,0.1,False,24,False
+"Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) (b) Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate) (c) Mancozeb",Cumin,,10.0,10,False,24,False
+"Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) (b) Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate) (c) Mancozeb",Black pepper,,2.0,2,False,24,False
+"Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) (b) Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate) (c) Mancozeb",Mustard seed,,0.1,0.1,False,24,False
+"Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) (b) Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate) (c) Mancozeb",Gherkin,,0.1,0.1*,True,24,False
+"Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) (b) Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate) (c) Mancozeb",Onion,,4.0,4,False,24,False
+"Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) (b) Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate) (c) Mancozeb",Milk and Milk products,,0.05,0.05,False,24,False
+"Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) (b) Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate) (c) Mancozeb",Meat and Meat products,,0.1,0.1,False,24,False
+"Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) (b) Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate) (c) Mancozeb",Mango,,2.0,2,False,24,False
+"Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) (b) Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate) (c) Mancozeb",Grapes,,5.0,5,False,24,False
+"Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) (b) Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate) (c) Mancozeb",Citrus,,0.05,0.05*,True,24,False
+"Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) (b) Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate) (c) Mancozeb",Cucumber,,0.4,0.4,False,24,False
+"Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) (b) Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate) (c) Mancozeb",Tea,,3.0,3,False,24,False
+"Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) (b) Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate) (c) Mancozeb",Rice,,0.5,0.5*,True,24,False
+"Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) (b) Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate) (c) Mancozeb (d) Metiram as CS2",Chilli,,1.0,1,False,24,False
+"Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) (b) Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate) (c) Mancozeb (d) Metiram as CS2",Dry chilli,,10.0,10,False,24,False
+"Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) (b) Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate) (c) Mancozeb (d) Metiram as CS2",Grapes,,5.0,5,False,24,False
+"Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) (b) Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate) (c) Mancozeb (d) Metiram as CS2",Potato,,0.2,0.2,False,24,False
+"Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) (b) Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate) (c) Mancozeb (d) Metiram as CS2",Tomato,,5.0,5,False,24,False
+"Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) (b) Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate) (c) Mancozeb (d) Metiram as CS2",Groundnut seed,,0.1,0.1,False,24,False
+"Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) (b) Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate) (c) Mancozeb (d) Metiram as CS2",Groundnut seed oil,,0.1,0.1,False,24,False
+"Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) (b) Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate) (c) Mancozeb (d) Metiram as CS2",Milk and Milk products,,0.05,0.05,False,24,False
+"Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) (b) Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate) (c) Mancozeb (d) Metiram as CS2",Onion,,0.05,0.05*,True,24,False
+"Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) (b) Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate) (c) Mancozeb (d) Metiram as CS2",Apple,,0.05,0.05*,True,24,False
+"Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) (b) Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate) (c) Mancozeb (d) Metiram as CS2",Cotton seed,,0.05,0.05*,True,24,False
+"Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) (b) Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate) (c) Mancozeb (d) Metiram as CS2",Cotton seed Oil,,0.05,0.05*,True,24,False
+"Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) (b) Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate) (c) Mancozeb (d) Metiram as CS2",Cumin,,10.0,10,False,24,False
+"Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) (b) Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate) (c) Mancozeb (d) Metiram as CS2",Banana,,2.0,2,False,24,False
+"Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) (b) Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate) (c) Mancozeb (d) Metiram as CS2",Black gram,,0.05,0.05*,True,24,False
+"Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) (b) Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate) (c) Mancozeb (d) Metiram as CS2",Cucumber,,2.0,2,False,24,False
+"Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) (b) Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate) (c) Mancozeb (d) Metiram as CS2",Pomegranate,,0.05,0.05*,True,24,False
+"Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) (b) Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate) (c) Mancozeb (d) Metiram as CS2",Green gram,,0.05,0.05*,True,24,False
+"Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) (b) Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate) (c) Mancozeb (d) Metiram as CS2 (e) Zineb as CS2",Turmeric,,2.0,2,False,24,False
+"Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) (b) Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate) (c) Mancozeb (d) Metiram as CS2 (e) Zineb as CS2",Tea,,0.1,0.1*,True,24,False
+Diuron,Sugarcane,,0.02,0.02,False,24,False
+Diuron,Cottonseed,,1.0,1,False,24,False
+Diuron,Banana,,0.1,0.1,False,24,False
+Diuron,Maize,,0.5,0.5,False,24,False
+Diuron,Citrus (Sweet Orange),,1.0,1,False,24,False
+Diuron,Grapes,,1.0,1,False,24,False
+Dodine,Apple,,5.0,5,False,24,False
+Edifenphos,Rice,,0.02,0.02,False,25,False
+Edifenphos,Rice bran,,1.0,1,False,25,False
+Edifenphos,Eggs,,0.01,0.01(shell free basis),False,25,False
+Edifenphos,Meat and poultry,,0.02,0.02 (carcass fat basis),False,25,False
+Edifenphos,Milk and Milk products,,0.01,0.01( F),False,25,False
+Emamectin Benzoate,Cotton seed,,0.02,0.02,False,25,False
+Emamectin Benzoate,Cotton seed oil,,0.02,0.02,False,25,False
+Emamectin Benzoate,Okra,,0.05,0.05,False,25,False
+Emamectin Benzoate,Groundnut oil,,0.05,0.05,False,25,False
+Emamectin Benzoate,Milk and Milk products,,0.01,0.01*,True,25,False
+Emamectin Benzoate,Tea,,0.01,0.01*,True,25,False
+Epoxyconazole,Ground nut oil,,0.05,0.05*,True,25,False
+Epoxyconazole,Groundnut cake,,0.05,0.05*,True,25,False
+Epoxyconazole,Maize,,0.01,0.01*,True,25,False
+Epoxyconazole,Cumin,,0.01,0.01*,True,25,False
+Epoxyconazole,coffee,,0.05,0.05*,True,25,False
+Epoxyconazole,wheat,,0.01,0.01*,True,25,False
+Epoxyconazole,Soya bean,,0.05,0.05*,True,25,False
+Epoxyconazole,Soya bean Oil,,0.05,0.05*,True,25,False
+Epoxyconazole,Rice,,0.05,0.05*,True,25,False
+Ethephon,Pomegranate,,0.05,0.05,False,25,False
+Ethephon,Pine apple,,2.0,2,False,25,False
+Ethephon,Coffee,,0.1,0.1,False,25,False
+Ethephon,Tomato,,2.0,2,False,25,False
+Ethephon,Mango,,2.0,2,False,25,False
+Ethion(Residues to be determined as ethion and its oxygen analogue and expressed as ethion),Gram,,0.01,0.01,False,25,False
+Ethion(Residues to be determined as ethion and its oxygen analogue and expressed as ethion),Pigeon Pea,,0.01,0.01,False,25,False
+Ethion(Residues to be determined as ethion and its oxygen analogue and expressed as ethion),Soya bean Seed,,0.01,0.01,False,25,False
+Ethion(Residues to be determined as ethion and its oxygen analogue and expressed as ethion),Tea,,5.0,5,False,25,False
+Ethion(Residues to be determined as ethion and its oxygen analogue and expressed as ethion),Cucumber and Squash,,0.5,0.5,False,25,False
+Ethion(Residues to be determined as ethion and its oxygen analogue and expressed as ethion),Other Vegetables,,1.0,1,False,25,False
+Ethion(Residues to be determined as ethion and its oxygen analogue and expressed as ethion),Cottonseed,,0.5,0.5,False,25,False
+Ethion(Residues to be determined as ethion and its oxygen analogue and expressed as ethion),Milk and Milk products,,0.5,0.5 (F),False,25,False
+Ethion(Residues to be determined as ethion and its oxygen analogue and expressed as ethion),Meat and Poultry,,0.2,0.2 (carcass fat basis),False,25,False
+Ethion(Residues to be determined as ethion and its oxygen analogue and expressed as ethion),Eggs,,0.2,0.2 (shell free basis),False,25,False
+Ethion(Residues to be determined as ethion and its oxygen analogue and expressed as ethion),Dry fruits,,0.1,0.1 (shell free basis),False,25,False
+Ethion(Residues to be determined as ethion and its oxygen analogue and expressed as ethion),Food grains,,0.03,0.03,False,25,False
+Ethion(Residues to be determined as ethion and its oxygen analogue and expressed as ethion),Milled food grains,,0.01,0.01,False,25,False
+Ethion(Residues to be determined as ethion and its oxygen analogue and expressed as ethion),Peaches,,1.0,1,False,25,False
+Ethion(Residues to be determined as ethion and its oxygen analogue and expressed as ethion),Other fruits,,2.0,2,False,25,False
+Ethofenprox (Etofenprox),Rice,,0.01,0.01,False,25,False
+Ethofenprox (Etofenprox),Milk and Milk products,,0.02,0.02,False,25,False
+Ethofenprox (Etofenprox),Meat and Meat products,,0.5,0.5,False,25,False
+Ethoxysulfuron,Rice,,0.01,0.01,False,25,False
+Etoxazole,Brinjal,,0.2,0.2,False,25,False
+Etoxazole,Tea,,15.0,15,False,25,False
+Famoxadone,Grapes,,2.0,2,False,25,False
+Famoxadone,Potato,,0.05,0.05,False,25,False
+Famoxadone,Tomato,,2.0,2,False,26,False
+Famoxadone,Gherkin,,0.3,0.3,False,26,False
+Fenamidone,Potato,,0.02,0.02,False,26,False
+Fenamidone,Grapes,,0.6,0.6,False,26,False
+Fenamidone,Gherkin,,0.2,0.2,False,26,False
+Fenamidone,Tomato,,1.5,1.5,False,26,False
+Fenarimol,Apple,,5.0,5,False,26,False
+Fenazaquin,Apple,,0.2,0.2,False,26,False
+Fenazaquin,Chilli,,0.5,0.5,False,26,False
+Fenazaquin,Dried Chilli,,5.0,5,False,26,False
+Fenazaquin,Okra,,0.01,0.01,False,26,False
+Fenazaquin,Brinjal,,0.01,0.01,False,26,False
+Fenazaquin,Tomato,,0.01,0.01,False,26,False
+Fenazaquin,Tea,,3.0,3,False,26,False
+Fenobucarb (BPMC),Rice,,0.01,0.01,False,26,False
+Fenoxaprop-p-ethyl,Cotton seed,,0.02,0.02,False,26,False
+Fenoxaprop-p-ethyl,Black gram,,0.01,0.01,False,26,False
+Fenoxaprop-p-ethyl,Rice,,0.02,0.02*,True,26,False
+Fenoxaprop-p-ethyl,Wheat,,0.02,0.02,False,26,False
+Fenoxaprop-p-ethyl,Soya bean seed,,0.02,0.02,False,26,False
+Fenoxaprop-p-ethyl,Onion,,0.05,0.05*,True,26,False
+Fenoxaprop-p-ethyl,Groundnut,,0.01,0.01*,True,26,False
+Fenpropathrin,Brinjal,,0.2,0.2,False,26,False
+Fenpropathrin,Okra,,0.5,0.5,False,26,False
+Fenpropathrin,Chilli,,0.2,0.2,False,26,False
+Fenpropathrin,Tea,,2.0,2,False,26,False
+Fenpropathrin,Green tea,,2.0,2,False,26,False
+Fenpropathrin,Rice,,0.03,0.03*,True,26,False
+Fenpropathrin,Cottonseed oil,,3.0,3,False,26,False
+Fenpropathrin,Milk and Milk products,,0.1,0.1,False,26,False
+Fenpropathrin,Meat and Meat products,,0.02,0.02,False,26,False
+Fenpyroximate,Chilli,,1.0,1,False,26,False
+Fenpyroximate,Dried Chilli,,10.0,10,False,26,False
+Fenpyroximate,Green Tea,,2.0,2,False,26,False
+Fenpyroximate,Coconut Water,,0.02,0.02,False,26,False
+Fenpyroximate,Tea,,2.0,2,False,26,False
+Fenvalerate (Fat soluble residue),Cauliflower,,2.0,2,False,26,False
+Fenvalerate (Fat soluble residue),Brinjal,,2.0,2,False,26,False
+Fenvalerate (Fat soluble residue),Okra,,2.0,2,False,26,False
+Fenvalerate (Fat soluble residue),Cotton seed,,0.2,0.2,False,26,False
+Fenvalerate (Fat soluble residue),Cottonseed Oil,,0.1,0.1,False,26,False
+Fenvalerate (Fat soluble residue),Meat and Poultry,,1.0,1.0 (carcass fat basis),False,26,False
+Fenvalerate (Fat soluble residue),Milk and Milk products,,0.01,0.01 (F),False,26,False
+Fipronil,Cotton seed Oil,,0.01,0.01,False,26,False
+Fipronil,Rice,,0.01,0.01,False,26,False
+Fipronil,Chilli,,0.01,0.01,False,26,False
+Fipronil,Dried Chilli,,0.1,0.1,False,26,False
+Fipronil,Sugarcane,,0.01,0.01,False,26,False
+Fipronil,Cabbage,,0.02,0.02,False,27,False
+Fipronil,Grapes,,0.01,0.01*,True,27,False
+Fipronil,Milk and Milk products,,0.02,0.02,False,27,False
+Fipronil,Meat and Meat products,,0.01,0.01,False,27,False
+Fipronil,Wheat,,0.01,0.01*,True,27,False
+Fipronil,Onion,,0.04,0.04,False,27,False
+Flonicamid,Rice,,0.05,0.05*,True,27,False
+Flonicamid,Cotton seed Oil,,0.02,0.02*,True,27,False
+Fluazifop-p-butyl,Soya bean,,0.05,0.05,False,27,False
+Fluazifop-p-butyl,Cotton seed Oil,,0.01,0.01*,True,27,False
+Fluazifop-p-butyl,Groundnut,,0.01,0.01*,True,27,False
+Fluazifop-p-butyl,Groundnut oil,,0.01,0.01*,True,27,False
+Flubendiamide,Brinjal,,0.1,0.1,False,27,False
+Flubendiamide,Bengal Gram,,1.0,1.0,False,27,False
+Flubendiamide,Cotton seed Oil,,1.5,1.5,False,27,False
+Flubendiamide,Rice,,0.1,0.1,False,27,False
+Flubendiamide,Cabbage,,4.0,4,False,27,False
+Flubendiamide,Tomato,,2.0,2,False,27,False
+Flubendiamide,Pigeon pea,,1.0,1.0,False,27,False
+Flubendiamide,Black Gram,,1.0,1.0,False,27,False
+Flubendiamide,Chilli,,0.02,0.02,False,27,False
+Flubendiamide,Dried Chilli,,0.2,0.2,False,27,False
+Flubendiamide,Milk and Milk products,,0.1,0.1,False,27,False
+Flubendiamide,Tea,,50.0,50,False,27,False
+Flubendiamide,Soya bean,,0.07,0.07,False,27,False
+Flubendiamide,Soya bean Oil,,0.07,0.07,False,27,False
+Flubendiamide,Soya bean cake,,0.07,0.07,False,27,False
+Fluchloralin,Cotton seed,,0.05,0.05,False,27,False
+Fluchloralin,Soya bean,,0.05,0.05,False,27,False
+Flufenacet,Rice,,0.05,0.05,False,27,False
+Flusilazole,Rice,,0.01,0.01,False,27,False
+Flusilazole,Chilli,,0.01,0.01,False,27,False
+Flusilazole,Dried Chilli,,0.1,0.1,False,27,False
+Flusilazole,Milk and Milk products,,0.05,0.05,False,27,False
+Flusilazole,Meat and Meat products,,1.0,1,False,27,False
+Flusilazole,Groundnut,,0.05,0.05*,True,27,False
+Flusilazole,Apple,,0.05,0.05,False,27,False
+Flusilazole,Grapes,,0.05,0.05,False,27,False
+Fluvalinate,Cotton seed Oil,,0.05,0.05,False,27,False
+Fluvalinate,Tea,,0.01,0.01,False,27,False
+Forchlorfenuron,Grapes,,0.01,0.01,False,27,False
+Fosetyl-Al,Grapes,,10.0,10,False,27,False
+Fosetyl-Al,Cardamom,,0.2,0.2,False,27,False
+Glufosinate Ammonium,Cotton seed Oil,,0.05,0.05*,True,27,False
+Glufosinate Ammonium,Tea,,0.01,0.01,False,27,False
+Glufosinate Ammonium,Milk and Milk products,,0.02,0.02,False,27,False
+Glyphosate,Tea,,1.0,1,False,27,False
+Glyphosate,Rice,,0.01,0.01,False,27,False
+Glyphosate,Meat and Meat products,,0.05,0.05,False,28,False
+Halosulfuron methyl,Sugarcane,,0.03,0.03*,True,28,False
+Halosulfuron methyl,Maize,,0.01,0.01*,True,28,False
+Halosulfuron methyl,Bottle Gourd,,0.01,0.01*,True,28,False
+Hexaconazole,Mango,,0.02,0.02,False,28,False
+Hexaconazole,Rice,,0.02,0.02,False,28,False
+Hexaconazole,Ground nut seed,,0.02,0.02,False,28,False
+Hexaconazole,Tea,,0.02,0.02,False,28,False
+Hexaconazole,Grapes,,0.1,0.1,False,28,False
+Hexaconazole,Chilli,,0.5,0.5,False,28,False
+Hexaconazole,Dried Chilli,,5.0,5,False,28,False
+Hexaconazole,Potato,,0.02,0.02,False,28,False
+Hexaconazole,Soya bean,,0.02,0.02,False,28,False
+Hexaconazole,Apple,,0.1,0.1,False,28,False
+Hexaconazole,Blackgram,,0.01,0.01*,True,28,False
+Hexazinone,Sugarcane,,0.02,0.02,False,28,False
+Hexythiazox,Tea,,15.0,15,False,28,False
+Hexythiazox,Chilli,,0.01,0.01,False,28,False
+Hexythiazox,Dried Chilli,,0.1,0.1,False,28,False
+Hexythiazox,Apple,,0.3,0.3,False,28,False
+Hydrogen Cyanamide,Grapes,,0.01,0.01,False,28,False
+Hydrogen Cyanamide,Sugarcane,,0.03,0.03*,True,28,False
+Iodosulfuron Methyl Sodium,Wheat,,0.01,0.01,False,28,False
+Imazethapyr,Soyabean,,0.03,0.03,False,28,False
+Imazethapyr,Soyabean oil,,0.1,0.1,False,28,False
+Imazethapyr,Groundnut oil,,0.1,0.1,False,28,False
+Imidacloprid,Citrus (Acid Lime),,1.0,1,False,28,False
+Imidacloprid,Groundnut Seed,,1.0,1,False,28,False
+Imidacloprid,Mango,,0.2,0.2,False,28,False
+Imidacloprid,Sugarcane,,0.1,0.1,False,28,False
+Imidacloprid,Okra,,2.0,2,False,28,False
+Imidacloprid,Sunflower Seed,,0.5,0.5,False,28,False
+Imidacloprid,Chilli,,0.3,0.3,False,28,False
+Imidacloprid,Dried Chilli,,3.0,3,False,28,False
+Imidacloprid,Grapes,,1.0,1,False,28,False
+Imidacloprid,Tomato,,1.0,1,False,28,False
+Imidacloprid,Cucumber,,1.0,1,False,28,False
+Imidacloprid,Cotton seed Oil,,0.05,0.05,False,28,False
+Imidacloprid,Rice,,0.05,0.05,False,28,False
+Imidacloprid,Brinjal,,0.2,0.2,False,28,False
+Imidacloprid,Milk and Milk products,,0.1,0.1,False,28,False
+Imidacloprid,Meat and Meat products,,0.1,0.1,False,28,False
+Imidacloprid,Soya bean,,3.0,3.0,False,28,False
+Imidacloprid,Soya bean Oil,,0.01,0.01*,True,28,False
+Indoxacarb,Tomato,,0.5,0.5,False,28,False
+Indoxacarb,Chilli,,0.01,0.01,False,28,False
+Indoxacarb,Dried Chilli,,0.1,0.1,False,28,False
+Indoxacarb,Pigeon pea,,0.1,0.1,False,28,False
+Indoxacarb,Chick Pea,,0.2,0.2,False,29,False
+Indoxacarb,Rice,,0.05,0.05,False,29,False
+Indoxacarb,Soya bean,,0.5,0.5,False,29,False
+Indoxacarb,Cottonseed,,1.0,1,False,29,False
+Indoxacarb,Cottonseed Oil,,0.1,0.1,False,29,False
+Indoxacarb,Cabbage,,3.0,3,False,29,False
+Indoxacarb,Milk and Milk products,,0.1,0.1,False,29,False
+Indoxacarb,Meat and Meat products,,2.0,2,False,29,False
+Iprobenfos (Kitazin),Rice,,0.2,0.2,False,29,False
+Iprodione,Rape seed,,0.5,0.5,False,29,False
+Iprodione,Mustard seed,,0.5,0.5,False,29,False
+Iprodione,Rice,,10.0,10,False,29,False
+Iprodione,Tomato,,5.0,5,False,29,False
+Iprodione,Grapes,,10.0,10,False,29,False
+Isoprothiolane,Rice,,0.1,0.1,False,29,False
+Isoproturon,Wheat,,0.1,0.1,False,29,False
+Kasugamycin,Rice,,0.05,0.05,False,29,False
+Kasugamycin,Tomato,,0.05,0.05,False,29,False
+Kresoxim Methyl,Milk and Milk products,,0.01,0.01,False,29,False
+Kresoxim Methyl,Meat and Meat products,,0.05,0.05,False,29,False
+Kresoxim Methyl,Maize,,0.02,0.02*,True,29,False
+Kresoxim Methyl,Wheat,,0.05,0.05*,True,29,False
+Kresoxim Methyl,Chilli,,0.15,0.15,False,29,False
+Kresoxim Methyl,Dried Chilli,,1.5,1.5,False,29,False
+Kresoxim Methyl,Potato,,0.02,0.02*,True,29,False
+Kresoxim Methyl,Soya bean,,0.02,0.02*,True,29,False
+Kresoxim Methyl,Soya bean Oil,,0.02,0.02*,True,29,False
+Kresoxim Methyl,Soya bean Cake,,0.02,0.02*,True,29,False
+Kresoxim Methyl,Cotton seed Oil,,0.02,0.02*,True,29,False
+Lambda cyhalothrin,Brinjal,,0.2,0.2,False,29,False
+Lambda cyhalothrin,Tomato,,0.1,0.1,False,29,False
+Lambda cyhalothrin,Rice,,1.0,1,False,29,False
+Lambda cyhalothrin,Okra,,2.0,2,False,29,False
+Lambda cyhalothrin,Red Gram,,0.05,0.05,False,29,False
+Lambda cyhalothrin,Bengal Gram,,0.05,0.05,False,29,False
+Lambda cyhalothrin,Chilli,,0.05,0.05,False,29,False
+Lambda cyhalothrin,Dried Chilli,,0.5,0.5,False,29,False
+Lambda cyhalothrin,Groundnut seed,,0.01,0.01,False,29,False
+Lambda cyhalothrin,Onion,,0.01,0.01,False,29,False
+Lambda cyhalothrin,Soya bean,,0.01,0.01,False,29,False
+Lambda cyhalothrin,Mango,,0.2,0.2,False,29,False
+Lambda cyhalothrin,Grapes,,0.05,0.05,False,29,False
+Lambda cyhalothrin,Cotton seed Oil,,0.05,0.05,False,29,False
+Lambda cyhalothrin,Tea,,0.05,0.05*,True,29,False
+Lambda cyhalothrin,Maize,,0.01,0.01*,True,29,False
+Linuron,Pea,,0.05,0.05,False,29,False
+Lufenuron,Cauliflower,,0.1,0.1,False,29,False
+Lufenuron,Cotton seed,,0.01,0.01,False,29,False
+Lufenuron,Black Gram,,0.02,0.02*,True,30,False
+Lufenuron,Chilli,,0.05,0.05,False,30,False
+Lufenuron,Dried Chilli,,0.5,0.5,False,30,False
+Lufenuron,Cabbage,,0.3,0.3,False,30,False
+Lufenuron,Pigeon pea,,0.01,0.01,False,30,False
+Malathion (Malathion to be determined and expressed as combined residues of malathion and malaoxon),Wheat,Food grains,10.0,"Wheat-10.0, Maize-0.05 and other food grains-4",False,30,False
+Malathion (Malathion to be determined and expressed as combined residues of malathion and malaoxon),Maize,Food grains,0.05,"Wheat-10.0, Maize-0.05 and other food grains-4",False,30,False
+Malathion (Malathion to be determined and expressed as combined residues of malathion and malaoxon),other food grains,Food grains,4.0,"Wheat-10.0, Maize-0.05 and other food grains-4",False,30,False
+Malathion (Malathion to be determined and expressed as combined residues of malathion and malaoxon),Milled food grains,,1.0,1,False,30,False
+Malathion (Malathion to be determined and expressed as combined residues of malathion and malaoxon),Fruits,,4.0,4,False,30,False
+Malathion (Malathion to be determined and expressed as combined residues of malathion and malaoxon),Vegetables,,3.0,3,False,30,False
+Malathion (Malathion to be determined and expressed as combined residues of malathion and malaoxon),Dried fruits,,8.0,8,False,30,False
+Malathion (Malathion to be determined and expressed as combined residues of malathion and malaoxon),Carbonated Water,,0.01,0.01,False,30,False
+Mandipropamid,Grapes,,2.0,2,False,30,False
+Mandipropamid,Tomato,,0.3,0.3,False,30,False
+Mandipropamid,Potato,,0.05,0.05*,True,30,False
+Mepiquat Chloride,Potato,,0.1,0.1,False,30,False
+Mepiquat Chloride,Cotton seed,,0.5,0.5,False,30,False
+Mepiquat Chloride,Cotton seed Oil,,0.5,0.5,False,30,False
+Mesosulfuron Methyl,Wheat,,0.01,0.01,False,30,False
+Metaflumizone,Cabbage,,0.05,0.05,False,30,False
+Metalaxyl,Pearl Millet (Bajra),,0.05,0.05,False,30,False
+Metalaxyl,Maize,,0.05,0.05,False,30,False
+Metalaxyl,Sorghum,,0.05,0.05,False,30,False
+Metalaxyl-M,Potato,,0.05,0.05*,True,30,False
+Metalaxyl-M,Grapes,,1.0,1,False,30,False
+Metalaxyl-M,Black pepper,,0.5,0.5,False,30,False
+Metalaxyl-M,Mustard Seed,,0.01,0.01,False,30,False
+Metalaxyl-M,Chilli,,0.02,0.02,False,30,False
+Metalaxyl-M,Dried Chilli,,0.2,0.2,False,30,False
+Metalaxyl-M,Tomato,,0.5,0.5,False,30,False
+Methabenzthiazuron,Wheat,,0.5,0.5,False,30,False
+Methomyl,Tomato,,1.0,1,False,30,False
+Methomyl,Pigeon pea seeds,,0.05,0.05,False,30,False
+Methomyl,Chilli,,0.05,0.05,False,30,False
+Methomyl,Dried Chilli,,0.5,0.5,False,30,False
+Methomyl,Groundnut seed,,0.05,0.05,False,30,False
+Methomyl,Grapes,,0.3,0.3,False,30,False
+Methomyl,Soya bean,,0.2,0.2,False,30,False
+Methomyl,Milk and Milk products,,0.02,0.02,False,30,False
+Methomyl,Meat and Meat products,,0.02,0.02,False,30,False
+Methyl Chlorophenoxy Acetic Acid (MCPA),Rice,,0.05,0.05,False,30,False
+Methyl Chlorophenoxy Acetic Acid (MCPA),Wheat,,0.2,0.2,False,30,False
+Methyl Chlorophenoxy Acetic Acid (MCPA),Milk and Milk products,,0.04,0.04,False,30,False
+Methyl Parathion (combined residues of methyl parathion and its oxygen analogue to be determined and expressed as methyl parathion),Rice,,0.01,0.01,False,30,False
+Methyl Parathion (combined residues of methyl parathion and its oxygen analogue to be determined and expressed as methyl parathion),Black Gram,,0.01,0.01,False,30,False
+Methyl Parathion (combined residues of methyl parathion and its oxygen analogue to be determined and expressed as methyl parathion),Cotton seed oil,,0.01,0.01,False,30,False
+Methyl Parathion (combined residues of methyl parathion and its oxygen analogue to be determined and expressed as methyl parathion),Mustard seed or Mustard oil,,0.01,0.01,False,30,False
+Metolachlor,Soya bean Oil,,0.05,0.05,False,31,False
+Metolachlor,Milk and Milk products,,0.01,0.01*,True,31,False
+Metribuzin,Tomato,,0.05,0.05*,True,31,False
+Metribuzin,Sugarcane,,0.01,0.01*,True,31,False
+Metribuzin,Potato,,0.05,0.05*,True,31,False
+Metribuzin,Soya bean Oil,,0.1,0.1,False,31,False
+Metribuzin,Wheat,,0.03,0.03,False,31,False
+Metsulfuron Methyl,Rice,,0.01,0.01,False,31,False
+Metsulfuron Methyl,Wheat,,0.1,0.1,False,31,False
+Metsulfuron Methyl,Sugarcane,,0.02,0.02,False,31,False
+Milbemectin,Chilli,,0.01,0.01,False,31,False
+Milbemectin,Dried Chilli,,0.1,0.1,False,31,False
+Monocrotophos,Food grains,,0.03,0.03,False,31,False
+Monocrotophos,Milled food grains,,0.01,0.01,False,31,False
+Monocrotophos,Citrus fruits,,0.2,0.2,False,31,False
+Monocrotophos,Other fruits,,1.0,1,False,31,False
+Monocrotophos,Cotton seed,,0.1,0.1,False,31,False
+Monocrotophos,Cotton seed Oil (raw),,0.05,0.05,False,31,False
+Monocrotophos,Meat and Poultry,,0.02,0.02,False,31,False
+Monocrotophos,Milk and Milk products,,0.02,0.02,False,31,False
+Monocrotophos,Eggs,,0.02,0.02 (shell free basis),False,31,False
+Monocrotophos,Coffee (Raw beans),,0.1,0.1,False,31,False
+Monocrotophos,Chilli,,0.2,0.2,False,31,False
+Monocrotophos,Dried Chilli,,2.0,2,False,31,False
+Monocrotophos,Cardamom,,0.5,0.5,False,31,False
+Myclobutanil,Apple,,0.01,0.01,False,31,False
+Myclobutanil,Chilli,,0.2,0.2,False,31,False
+Myclobutanil,Dried Chilli,,2.0,2,False,31,False
+Myclobutanil,Groundnut seed,,0.1,0.1,False,31,False
+Myclobutanil,Grapes,,1.0,1,False,31,False
+Novaluron,Chilli,,0.01,0.01,False,31,False
+Novaluron,Dried Chilli,,0.1,0.1,False,31,False
+Novaluron,Chickpea,,0.01,0.01,False,31,False
+Novaluron,Cotton seed,,0.5,0.5,False,31,False
+Novaluron,Cotton seed Oil,,0.01,0.01,False,31,False
+Novaluron,Tomato,,0.01,0.01,False,31,False
+Novaluron,Cabbage,,0.7,0.7,False,31,False
+Orthosulfamuron,Paddy,,0.1,0.1,False,31,False
+Oxadiargyl,Mustard Seed,,0.05,0.05,False,31,False
+Oxadiargyl,Onion,,0.1,0.1,False,31,False
+Oxadiargyl,Cumin,,0.01,0.01,False,31,False
+Oxadiargyl,Rice,,0.1,0.1,False,31,False
+Oxadiargyl,Sunflower seed,,0.05,0.05*,True,31,False
+Oxadiargyl,Sunflower Oil,,0.05,0.05*,True,31,False
+Oxadiazon,Rice,,0.03,0.03,False,31,False
+Oxydemeton-Methyl,Cotton seed oil,,0.01,0.01,False,31,False
+Oxydemeton-Methyl,Chilli,,2.0,2,False,31,False
+Oxydemeton-Methyl,Dried chilli,,20.0,20,False,31,False
+Oxydemeton-Methyl,Mustard oil,,0.01,0.01,False,32,False
+Oxydemeton-Methyl,Wheat,Food grains,0.02,"Wheat-0.02, Rye-0.02 and other Food grains- 0.02",False,32,False
+Oxydemeton-Methyl,Rye,Food grains,0.02,"Wheat-0.02, Rye-0.02 and other Food grains- 0.02",False,32,False
+Oxydemeton-Methyl,other Food grains,Food grains,0.02,"Wheat-0.02, Rye-0.02 and other Food grains- 0.02",False,32,False
+Oxydemeton-Methyl,Milk and Milk products,,0.01,0.01,False,32,False
+Oxydemeton-Methyl,Meat and Meat products,,0.05,0.05,False,32,False
+Oxyfluorfen,Rice,,0.05,0.05,False,32,False
+Oxyfluorfen,Groundnut Oil,,0.05,0.05,False,32,False
+Oxyfluorfen,Mentha,,0.01,0.01,False,32,False
+Oxyfluorfen,Tea,,0.2,0.2,False,32,False
+Oxyfluorfen,Potato,,0.01,0.01,False,32,False
+Oxyfluorfen,Onion,,0.05,0.05,False,32,False
+Paclobutrazol,Mango,,0.01,0.01,False,32,False
+Paraquat dichloride (Determined as Paraquatcations),Sorghum,Food grains,0.03,Sorghum-0.03 and other food grains- 0.1,False,32,False
+Paraquat dichloride (Determined as Paraquatcations),other food grains,Food grains,0.1,Sorghum-0.03 and other food grains- 0.1,False,32,False
+Paraquat dichloride (Determined as Paraquatcations),Milled food grains,,0.03,0.03,False,32,False
+Paraquat dichloride (Determined as Paraquatcations),Potato,,0.2,0.2,False,32,False
+Paraquat dichloride (Determined as Paraquatcations),Other vegetables,,0.05,0.05,False,32,False
+Paraquat dichloride (Determined as Paraquatcations),Cotton seed,,2.0,2,False,32,False
+Paraquat dichloride (Determined as Paraquatcations),Cotton seed oil (edible refined),,0.05,0.05,False,32,False
+Paraquat dichloride (Determined as Paraquatcations),Milk and Milk products (whole),,0.01,0.01,False,32,False
+Paraquat dichloride (Determined as Paraquatcations),Fruits,,0.05,0.05,False,32,False
+Paraquat dichloride (Determined as Paraquatcations),Tea,,0.2,0.2,False,32,False
+Penconazole,Grapes,,0.4,0.4,False,32,False
+Penconazole,Black gram seed,,0.02,0.02,False,32,False
+Penconazole,Mango,,0.05,0.05,False,32,False
+Penconazole,Apple,,0.1,0.1,False,32,False
+Penconazole,Milk and Milk products,,0.01,0.01,False,32,False
+Penconazole,Meat and Meat products,,0.05,0.05,False,32,False
+Pencycuron,Rice,,0.01,0.01,False,32,False
+Pendimethalin,Wheat,,0.05,0.05,False,32,False
+Pendimethalin,Rice,,0.05,0.05,False,32,False
+Pendimethalin,Soyabean Oil,,0.05,0.05,False,32,False
+Pendimethalin,Cotton seed Oil,,0.05,0.05,False,32,False
+Pendimethalin,Chilli,,0.05,0.05*,True,32,False
+Pendimethalin,Dried Chilli,,0.5,0.5,False,32,False
+Pendimethalin,Onion,,0.4,0.4,False,32,False
+Pendimethalin,Red gram,,0.05,0.05*,True,32,False
+Penoxuslum,Rice,,0.1,0.1*,True,32,False
+Permethrin,Cucumber,,0.5,0.5,False,32,False
+Permethrin,Cotton seed,,0.5,0.5,False,32,False
+Permethrin,Soya bean,,0.05,0.05,False,32,False
+Permethrin,Sunflower Seed,,1.0,1,False,32,False
+Phenthoate,Food grains,,0.05,0.05,False,32,False
+Phenthoate,Milled food grains,,0.01,0.01,False,32,False
+Phenthoate,Oilseeds,,0.03,0.03,False,32,False
+Phenthoate,Edible oils,,0.01,0.01,False,33,False
+Phenthoate,Eggs,,0.05,0.05 (shell free basis),False,33,False
+Phenthoate,Meat and Poultry,,0.05,0.05 (carcass fat basis),False,33,False
+Phenthoate,Milk and Milk products,,0.01,0.01 (F),False,33,False
+"Phorate (sum of Phorate, its oxygen analogue and their sulphoxides and sulphones, expressed as phorate)",Food Grains,,0.05,0.05,False,33,False
+"Phorate (sum of Phorate, its oxygen analogue and their sulphoxides and sulphones, expressed as phorate)",Milled food grains,,0.01,0.01,False,33,False
+"Phorate (sum of Phorate, its oxygen analogue and their sulphoxides and sulphones, expressed as phorate)",Tomato,,0.1,0.1,False,33,False
+"Phorate (sum of Phorate, its oxygen analogue and their sulphoxides and sulphones, expressed as phorate)",Fruits,,0.05,0.05,False,33,False
+"Phorate (sum of Phorate, its oxygen analogue and their sulphoxides and sulphones, expressed as phorate)",Oil seeds,,0.05,0.05,False,33,False
+"Phorate (sum of Phorate, its oxygen analogue and their sulphoxides and sulphones, expressed as phorate)",Sugarcane,,0.05,0.05,False,33,False
+"Phorate (sum of Phorate, its oxygen analogue and their sulphoxides and sulphones, expressed as phorate)",Eggs,,0.05,0.05 (shell free basis),False,33,False
+"Phorate (sum of Phorate, its oxygen analogue and their sulphoxides and sulphones, expressed as phorate)",Meat & Poultry,,0.02,0.02* (carcass fat basis),True,33,False
+"Phorate (sum of Phorate, its oxygen analogue and their sulphoxides and sulphones, expressed as phorate)",Milk and Milk products,,0.05,0.05 (F),False,33,False
+"Phorate (sum of Phorate, its oxygen analogue and their sulphoxides and sulphones, expressed as phorate)",Green gram,,0.01,0.01*,True,33,False
+"Phorate (sum of Phorate, its oxygen analogue and their sulphoxides and sulphones, expressed as phorate)",Cotton seed Oil,,0.05,0.05,False,33,False
+Phosalone,Pears,,2.0,2,False,33,False
+Phosalone,Citrus fruits,,1.0,1,False,33,False
+Phosalone,Apple,Other fruits,5.0,"Apple-5.0, Pome fruit- 2.0 and other fruits- 2.0",False,33,False
+Phosalone,Pome fruit,Other fruits,2.0,"Apple-5.0, Pome fruit- 2.0 and other fruits- 2.0",False,33,False
+Phosalone,other fruits,Other fruits,2.0,"Apple-5.0, Pome fruit- 2.0 and other fruits- 2.0",False,33,False
+Phosalone,Potato,,0.1,0.1,False,33,False
+Phosalone,Other vegetables,,1.0,1,False,33,False
+Phosalone,Rapeseed or Mustard Oil (crude),,0.05,0.05,False,33,False
+Picoxystrobin,Rice,,0.05,0.05*,True,33,False
+Picoxystrobin,Grapes,,0.05,0.05*,True,33,False
+Picoxystrobin,Chilli,,0.05,0.05*,True,33,False
+Picoxystrobin,Dried Chilli,,0.5,0.5,False,33,False
+Picoxystrobin,Soya bean,,0.05,0.05*,True,33,False
+Picoxystrobin,Soya bean Oil,,0.05,0.05*,True,33,False
+Picoxystrobin,Cumin,,0.05,0.05*,True,33,False
+Picoxystrobin,Wheat,,0.05,0.05*,True,33,False
+Pinoxaden,Wheat,,0.7,0.7,False,33,False
+Pretilachlor,Rice,,0.05,0.05,False,33,False
+Pirimiphos-methyl,Rice,,0.5,0.5,False,33,False
+Pirimiphos-methyl,Food grains except Rice,,7.0,7,False,33,False
+Pirimiphos-methyl,Milled food grains except rice,,1.0,1,False,33,False
+Pirimiphos-methyl,Eggs,,0.05,0.05 (shell free basis),False,33,False
+Pirimiphos-methyl,Meat & Poultry,,0.05,0.05 (carcass fat basis),False,33,False
+Pirimiphos-methyl,Milk and Milk products,,0.05,0.05 (F),False,33,False
+Profenofos,Cotton seed oil,,3.0,3,False,33,False
+Profenofos,Soya bean,,0.01,0.01*,True,33,False
+Profenofos,Meat and Meat products,,0.05,0.05,False,33,False
+Prohexadione calcium,Apple,,0.01,0.01*,True,33,False
+Propaquizafop,Black gram,,0.01,0.01,False,33,False
+Propaquizafop,Soya bean,,0.01,0.01,False,33,False
+Propaquizafop,Onion,,0.01,0.01*,True,33,False
+Propargite,Brinjal,,2.0,2,False,33,False
+Propargite,Chilli,,2.0,2,False,34,False
+Propargite,Dried Chilli,,20.0,20,False,34,False
+Propargite,Apple,,3.0,3,False,34,False
+Propargite,Tea,,10.0,10,False,34,False
+Propiconazole,Tea,,0.1,0.1,False,34,False
+Propiconazole,Groundnut seed,,0.1,0.1,False,34,False
+Propiconazole,Rice,,0.05,0.05,False,34,False
+Propiconazole,Soya bean seed,,0.07,0.07,False,34,False
+Propiconazole,Wheat,,0.05,0.05,False,34,False
+Propiconazole,Milk and Milk products,,0.01,0.01,False,34,False
+Propiconazole,Meat and Meat products,,0.01,0.01,False,34,False
+Propineb,Rice,,0.05,0.05,False,34,False
+Propineb,Tomato,,1.0,1,False,34,False
+Propineb,Apple,,1.0,1,False,34,False
+Propineb,Pomegranate,,0.5,0.5,False,34,False
+Propineb,Potato,,0.5,0.5,False,34,False
+Propineb,Chilli,,2.0,2,False,34,False
+Propineb,Dried Chilli,,20.0,20,False,34,False
+Propineb,Grapes,,0.5,0.5,False,34,False
+Pyraclostrobin,Grapes,,2.0,2,False,34,False
+Pyraclostrobin,Potato,,0.05,0.05*,True,34,False
+Pyraclostrobin,Tomato,,0.3,0.3,False,34,False
+Pyraclostrobin,Chilli,,0.05,0.05*,True,34,False
+Pyraclostrobin,Dry chilli,,0.5,0.5,False,34,False
+Pyraclostrobin,Soya bean,,0.05,0.05,False,34,False
+Pyraclostrobin,Cotton,,0.02,0.02*,True,34,False
+Pyraclostrobin,Milk and Milk products,,0.03,0.03,False,34,False
+Pyraclostrobin,Onion,,1.5,1.5,False,34,False
+Pyraclostrobin,Groundnut oil,,0.05,0.05*,True,34,False
+Pyraclostrobin,Ground nut cake,,0.05,0.05*,True,34,False
+Pyraclostrobin,Apple,,0.5,0.5,False,34,False
+Pyraclostrobin,Corn,,0.02,0.02*,True,34,False
+Pyraclostrobin,Cumin,,0.02,0.02*,True,34,False
+Pyraclostrobin,Banana,,0.02,0.02*,True,34,False
+Pyraclostrobin,Black gram,,0.02,0.02*,True,34,False
+Pyraclostrobin,Cucumber,,0.2,0.2,False,34,False
+Pyraclostrobin,coffee,,0.05,0.05*,True,34,False
+Pyraclostrobin,Wheat,,0.01,0.01*,True,34,False
+Pyraclostrobin,Pomegranate,,0.02,0.02*,True,34,False
+Pyraclostrobin,Green gram,,0.02,0.02*,True,34,False
+Pyraclostrobin,Rice,,0.02,0.02*,True,34,False
+Pyrazosulfuron ethyl,Rice,,0.01,0.01,False,34,False
+Pyridalyl,Cotton seed Oil,,0.02,0.02,False,34,False
+Pyridalyl,Cabbage,,0.02,0.02,False,34,False
+Pyridalyl,Okra,,0.02,0.02,False,34,False
+Pyridalyl,Chilli,,0.02,0.02,False,34,False
+Pyridalyl,Dried Chilli,,0.2,0.2,False,34,False
+Pyriproxyfen,Cotton seed,,0.05,0.05,False,34,False
+Pyriproxyfen,Cotton seed Oil,,0.03,0.03*,True,35,False
+Pyriproxyfen,Brinjal,,0.02,0.02,False,35,False
+Pyriproxyfen,Okra,,0.03,0.03,False,35,False
+Pyriproxyfen,Chilli,,0.02,0.02,False,35,False
+Pyriproxyfen,Dried Chilli,,0.2,0.2,False,35,False
+Pyrithiolac Sodium,Cotton seed Oil,,0.02,0.02,False,35,False
+Pymetrozine,Rice,,0.01,0.01*,True,35,False
+Quinalphos,Cauliflower,,0.1,0.1,False,35,False
+Quinalphos,Citrus,,0.05,0.05,False,35,False
+Quinalphos,Bengal Gram,,0.05,0.05,False,35,False
+Quinalphos,Cotton seed Oil,,0.05,0.05,False,35,False
+Quinalphos,Mustard seed oil,,0.1,0.1,False,35,False
+Quinalphos,Soya bean,,0.05,0.05,False,35,False
+Quinalphos,Groundnut oil,,0.3,0.3,False,35,False
+Quinalphos,Rice,,0.01,0.01,False,35,False
+Quinalphos,Pigeon pea,,0.01,0.01,False,35,False
+Quinalphos,Cardamom,,0.01,0.01,False,35,False
+Quinalphos,Tea,,0.01,0.01,False,35,False
+Quinalphos,Fish,,0.01,0.01,False,35,False
+Quinalphos,Chilli,,0.2,0.2,False,35,False
+Quinalphos,Dried Chilli,,2.0,2,False,35,False
+Quizalofop ethyl,Cotton seed,,0.1,0.1,False,35,False
+Quizalofop ethyl,Soya bean seed,,0.05,0.05,False,35,False
+Quizalofop ethyl,Onion,,0.01,0.01*,True,35,False
+Quizalofop ethyl,Groundnut,,0.1,0.1,False,35,False
+Quizalofop ethyl,Black Gram,,0.01,0.01*,True,35,False
+Quizalofop-P-tefuryl,Soya bean Seed,,0.02,0.02,False,35,False
+Quizalofop-P-tefuryl,Cotton seed or Cotton seed oil,,0.05,0.05*,True,35,False
+Sodium Aceflourofen,Soya bean,,0.05,0.05*,True,35,False
+Spinosad,Cotton seed oil,,0.02,0.02,False,35,False
+Spinosad,Cabbage,,2.0,2,False,35,False
+Spinosad,Cauliflower,,0.02,0.02,False,35,False
+Spinosad,Red gram,,0.01,0.01,False,35,False
+Spinosad,Chilli,,0.01,0.01,False,35,False
+Spinosad,Dried Chilli,,0.1,0.1,False,35,False
+Spinosad,Meat and Meat products,,2.0,2,False,35,False
+Spiromesifen,Tomato,,0.7,0.7,False,35,False
+Spiromesifen,Cottonseed,,0.7,0.7,False,35,False
+Spiromesifen,Apple,,0.01,0.01,False,35,False
+Spiromesifen,Brinjal,,0.5,0.5,False,35,False
+Spiromesifen,Chilli,,0.1,0.1,False,35,False
+Spiromesifen,Dried Chilli,,1.0,1,False,35,False
+Spiromesifen,Tea,,70.0,70,False,35,False
+Spiromesifen,Green Tea,,70.0,70,False,35,False
+Spiromesifen,Okra,,0.03,0.03,False,35,False
+Sulfosulfuron,Wheat,,0.02,0.02,False,35,False
+Tebuconazole,Rice,,1.5,1.5,False,35,False
+Tebuconazole,Groundnut seed,,0.15,0.15,False,36,False
+Tebuconazole,Groundnut oil,,0.05,0.05,False,36,False
+Tebuconazole,Wheat,,0.15,0.15,False,36,False
+Tebuconazole,Milk and Milk products,,0.01,0.01,False,36,False
+Tebuconazole,Tomato,,2.0,2,False,36,False
+Tebuconazole,Meat and Meat products,,0.05,0.05,False,36,False
+Tebuconazole,Onion,,0.15,0.15,False,36,False
+Tebuconazole,Soya bean,,0.15,0.15,False,36,False
+Tebuconazole,Mango,,0.2,0.2,False,36,False
+Tebuconazole,Grapes,,6.0,6,False,36,False
+Tebuconazole,Chilli,,0.4,0.4,False,36,False
+Tebuconazole,Dry Chilli,,4.0,4,False,36,False
+Tebuconazole,Cotton seed Oil,,2.0,2,False,36,False
+Tebuconazole,Apple,,1.0,1,False,36,False
+Tebuconazole,Banana,,1.5,1.5,False,36,False
+Tebuconazole,Black Gram,,0.01,0.01*,True,36,False
+Tebuconazole,Maize,,0.05,0.05*,True,36,False
+Tebuconazole,Cabbage,,1.0,1.0,False,36,False
+Thiacloprid,Cotton seed,,0.05,0.05,False,36,False
+Thiacloprid,Cotton seed Oil,,0.05,0.05,False,36,False
+Thiacloprid,Rice,,0.02,0.02,False,36,False
+Thiacloprid,Brinjal,,0.7,0.7,False,36,False
+Thiacloprid,Tea,,5.0,5,False,36,False
+Thiacloprid,Soya bean seed,,0.03,0.03*,True,36,False
+Thiacloprid,Apple,,0.7,0.7,False,36,False
+Thiacloprid,Milk and Milk products,,0.05,0.05,False,36,False
+Thiacloprid,Meat and Meat products,,0.1,0.1,False,36,False
+Thiacloprid,Chilli,,0.02,0.02,False,36,False
+Thiacloprid,Dried Chilli,,0.2,0.2,False,36,False
+Thifluzamide,Rice,,0.05,0.05,False,36,False
+Thiodicarb,Cabbage,,0.02,0.02,False,36,False
+Thiodicarb,Brinjal,,0.05,0.05,False,36,False
+Thiodicarb,Red Gram,,0.05,0.05,False,36,False
+Thiodicarb,Black Gram,,0.03,0.03,False,36,False
+Thiodicarb,Chilli,,0.01,0.01,False,36,False
+Thiodicarb,Dried Chilli,,0.1,0.1,False,36,False
+Thiodicarb,Cotton seed oil,,0.02,0.02,False,36,False
+Thiodicarb,Meat and Meat products,,0.02,0.02,False,36,False
+Thiamethoxam,Rice,,0.02,0.02,False,36,False
+Thiamethoxam,Okra,,0.5,0.5,False,36,False
+Thiamethoxam,Cotton seed Oil,,0.01,0.01,False,36,False
+Thiamethoxam,Brinjal,,0.3,0.3,False,36,False
+Thiamethoxam,Tomato,,0.7,0.70,False,36,False
+Thiamethoxam,Wheat,,0.05,0.05,False,36,False
+Thiamethoxam,Tea,,20.0,20,False,36,False
+Thiamethoxam,Mango,,0.2,0.20,False,36,False
+Thiamethoxam,Potato,,0.3,0.30,False,36,False
+Thiamethoxam,Mustard seed,,0.01,0.01,False,36,False
+Thiamethoxam,Cumin,,0.01,0.01,False,37,False
+Thiamethoxam,Acid Lime,,0.5,0.5,False,37,False
+Thiamethoxam,Milk and Milk products,,0.05,0.05,False,37,False
+Thiamethoxam,Meat and Meat products,,0.02,0.02,False,37,False
+Thiamethoxam,Groundnut,,0.05,0.05*,True,37,False
+Thiamethoxam,Groundnut Oil,,0.05,0.05*,True,37,False
+Thiamethoxam,Sugarcane,,0.05,0.05*,True,37,False
+Thiamethoxam,Maize,,0.05,0.05*,True,37,False
+Thiamethoxam,Soya bean,,0.05,0.05*,True,37,False
+Thiamethoxam,Soya bean Oil,,0.05,0.05*,True,37,False
+Thiamethoxam,Chilli,,0.5,0.5,False,37,False
+Thiamethoxam,Dried Chilli,,5.0,5,False,37,False
+Thiometon(Residues determined as thiometon its sulfoxide and sulphone expressed as thiometon),Food grains,,0.03,0.03,False,37,False
+Thiometon(Residues determined as thiometon its sulfoxide and sulphone expressed as thiometon),Milled food grains,,0.01,0.01,False,37,False
+Thiometon(Residues determined as thiometon its sulfoxide and sulphone expressed as thiometon),Fruits,,0.5,0.5,False,37,False
+Thiometon(Residues determined as thiometon its sulfoxide and sulphone expressed as thiometon),"Potato, Carrots and Sugar beets",,0.05,0.05,False,37,False
+Thiometon(Residues determined as thiometon its sulfoxide and sulphone expressed as thiometon),Other vegetables,,0.5,0.5,False,37,False
+Thiophanate-Methyl,Apple,,5.0,5,False,37,False
+Thiophanate-Methyl,Papaya,,7.0,7,False,37,False
+Thiophanate-Methyl,Milk and Milk products,,0.05,0.05,False,37,False
+Thiophanate-Methyl,Wheat,,0.03,0.03*,True,37,False
+Thiophanate-Methyl,Bottle gourd,,0.4,0.4,False,37,False
+Thiophanate-Methyl,Pigeon pea,,0.03,0.03*,True,37,False
+Thiophanate-Methyl,Cucumber,,0.2,0.2,False,37,False
+Thiophanate-Methyl,Grapes,,3.0,3,False,37,False
+Tolfenpyrad,Cabbage,,0.01,0.01*,True,37,False
+Tolfenpyrad,Okra,,0.7,0.7,False,37,False
+Trichlorfon,Food grains,,0.05,0.05,False,37,False
+Trichlorfon,Milled food grains,,0.01,0.01,False,37,False
+Trichlorfon,Sugar beet,,0.05,0.05,False,37,False
+Trichlorfon,Fruits and Vegetables,,0.1,0.1,False,37,False
+Trichlorfon,Oil seeds,,0.1,0.1,False,37,False
+Trichlorfon,Edible oil (Refined),,0.05,0.05,False,37,False
+Trichlorfon,Meat and Poultry,,0.1,0.1,False,37,False
+Trichlorfon,Milk and Milk products,,0.05,0.05,False,37,False
+Triacontanol,Milk and Milk products,,0.01,0.01,False,37,False
+Triadimefon,Wheat,,0.5,0.5,False,37,False
+Triadimefon,Pea,,0.1,0.1,False,37,False
+Triadimefon,Grapes,,2.0,2,False,37,False
+Triadimefon,Milk and Milk products,,0.01,0.01*,True,37,False
+Triadimefon,Meat and Meat products,,0.02,0.02*,True,37,False
+Triadimefon,Chilli,,0.4,0.4,False,37,False
+Triadimefon,Dried Chilli,,4.0,4,False,37,False
+Triadimefon,Coffee,,0.5,0.5,False,37,False
+Triadimefon,Mango,,0.03,0.03*,True,37,False
+Triadimefon,Soya bean,,0.02,0.02*,True,37,False
+Trifloxystrobin,Tomato,,1.0,1,False,37,False
+Trifloxystrobin,Wheat,,0.2,0.2,False,38,False
+Trifloxystrobin,Mango,,0.4,0.4,False,38,False
+Trifloxystrobin,Grapes,,3.0,3,False,38,False
+Trifloxystrobin,Chilly,,0.0,0. 4,False,38,False
+Trifloxystrobin,Dry Chilly,,4.0,4,False,38,False
+Trifloxystrobin,Cotton seed Oil,,0.02,0.02,False,38,False
+Trifloxystrobin,Apple,,0.7,0.7,False,38,False
+Trifloxystrobin,Banana,,0.1,0.1,False,38,False
+Trifloxystrobin,Maize,,0.1,0.1,False,38,False
+Trifloxystrobin,Cabbage,,0.5,0.5,False,38,False
+Triallate,Wheat,,0.05,0.05,False,38,False
+Triasulfuron,Wheat,,0.01,0.01*,True,38,False
+Triazophos,Chilli,,0.2,0.2,False,38,False
+Triazophos,Dried Chilli,,2.0,2,False,38,False
+Triazophos,Rice,,0.6,0.6,False,38,False
+Triazophos,Cotton seed oil,,1.0,1,False,38,False
+Triazophos,Soya bean oil,,0.05,0.05,False,38,False
+Tricyclazole,Rice,,3.0,3,False,38,False
+Tricyclazole,Chilli,,0.3,0.3,False,38,False
+Tricyclazole,Dried Chilli,,3.0,3,False,38,False
+Tridemorph,Wheat,,0.1,0.1,False,38,False
+Tridemorph,Grapes,,0.5,0.5,False,38,False
+Tridemorph,Mango,,0.05,0.05,False,38,False
+Trifluralin,Wheat,,0.05,0.05,False,38,False
+Validamycin,Rice,,0.01,0.01,False,38,False
+Fluopicolide,Grapes,,2.0,2.0,False,38,False
+Tembotrione,Maize,,0.02,0.02*,True,38,False
+Propanil,Rice,,0.05,0.05*,True,38,False
+Fluopyram and its metabolites,Grapes,,2.0,2,False,38,False
+Topramezone,Corn,,0.05,0.05*,True,38,False
+Thiocyclam Hydrogen Oxalate,Rice,,0.01,0.01*,True,38,False
+"2,4-D Amine Salt",Tea,,0.05,0.05*,True,38,False
+Ametyrn,Sugarcane,,0.05,0.05*,True,38,False
+Fomesafen,Soya bean,,0.02,0.02*,True,38,False
+Fomesafen,Soya bean oil,,0.02,0.02*,True,38,False
+Fomesafen,Ground nut,,0.02,0.02*,True,38,False
+Fomesafen,Ground nut oil,,0.02,0.02*,True,38,False
+Imazamox,Ground nut,,0.01,0.01*,True,38,False
+Imazamox,Ground nut oil,,0.01,0.01*,True,38,False
+Spinetoram and its metabolites (Spinosyn-J and Spinosyn-L),Chilli,,0.05,0.05,False,38,False
+Spinetoram and its metabolites (Spinosyn-J and Spinosyn-L),Dry Chilli,,0.0,0. 5,False,38,False
+Spinetoram and its metabolites (Spinosyn-J and Spinosyn-L),Cottonseed Oil,,0.02,0.02,False,38,False
+Spinetoram and its metabolites (Spinosyn-J and Spinosyn-L),Soya bean,,0.02,0.02,False,38,False
+Spinetoram and its metabolites (Spinosyn-J and Spinosyn-L),Soya bean Oil,,0.02,0.02,False,38,False
+Sodium Para Nitro Phenolate,Tomato,,0.3,0.3,False,38,False
+Sodium Para Nitro Phenolate,Cottonseed,,0.5,0.5*,True,38,False
+Sodium Para Nitro Phenolate,Cottonseed oil,,0.5,0.5*,True,38,False
+Bentazone,Soya bean,,0.05,0.05*,True,38,False
+Bentazone,Soya bean oil,,0.05,0.05*,True,39,False
+Bentazone,Rice,,0.05,0.05*,True,39,False
+Cyflumetofen,Tea,,0.05,0.05*,True,39,False
+Boscalid,Grapes,,5.0,5,False,39,False
+Flucetosulfuron,Rice,,0.02,0.02*,True,39,False
+Haloxyfop-R Methyl,Soya bean,,2.0,2,False,39,False
+Haloxyfop-R Methyl,Soya bean Oil,,0.02,0.02*,True,39,False
+Haloxyfop-R Methyl,Soya bean deoiled Cake,,0.02,0.02*,True,39,False
+Sulfentrazone and its metabolite Desmethylsulfentrazone and 3- Hydroxymethylsulfentrazone,Soya bean,,0.2,0.2,False,39,False
+Sulfentrazone and its metabolite Desmethylsulfentrazone and 3- Hydroxymethylsulfentrazone,Soya bean Oil,,0.2,0.2,False,39,False
+Sulfentrazone and its metabolite Desmethylsulfentrazone and 3- Hydroxymethylsulfentrazone,Soya bean deoiled Cake,,0.2,0.2,False,39,False
+Spirotetramat,Okra,,1.0,1.0,False,39,False
+Spirotetramat,Brinjal,,1.0,1.0,False,39,False
+Spirotetramat,Chilli,,2.0,2,False,39,False
+Spirotetramat,Dry Chilli,,20.0,20,False,39,False
+Metrafenone,Grapes,,5.0,5,False,39,False
+Fluxapyroxad,Grapes,,3.0,3.0,False,39,False
+Fluxapyroxad,Apple,,0.9,0.9,False,39,False
+Fluxapyroxad,Rice,,5.0,5,False,39,False
+Tetraconazole,Watermelon,,0.01,0.01*,True,39,False
+Abamectin,Grapes,,0.05,0.05*,True,39,False
+Abamectin,Chilli,,0.05,0.05*,True,39,False
+Abamectin,Dry Chilli,,0.5,0.5,False,39,False
+Flupyradifurone and its metabolites Difluroacetic Acid and Difluroethylamino-furanone,Okra,,0.8,0.8,False,39,False
+Sulfoxaflor,Cotton seed and Cotton seed Oil,,0.4,0.4,False,39,False
+Sulfoxaflor,Rice,,0.01,0.01*,True,39,False
