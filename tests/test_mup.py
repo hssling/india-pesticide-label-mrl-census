@@ -157,3 +157,25 @@ def test_waiting_period_column_is_found_on_each_page():
     r = run[run["pdf_page"] == 24]
     dm = r[r["product_raw"].str.startswith("Dimethoate 30 % EC")].drop_duplicates("crop_raw").set_index("crop_raw")["waiting_period_raw"]
     assert dm["Cotton"] == "24" and dm["Brinjal"] == "-"
+
+
+@need
+def test_waiting_period_header_comes_only_from_header_rows():
+    run = parse_mup(SRC / "mup_insecticide.pdf", "insecticide", pages=list(range(36, 41)))
+    r = run[run["pdf_page"] == 40]
+    mal = r[r["product_raw"].str.startswith("Malathion 50")].drop_duplicates("crop_raw").set_index("crop_raw")
+    assert not mal["waiting_period_raw"].str.contains("500").any()
+    mf = r[r["product_raw"].str.startswith("Metaflumizone")].drop_duplicates("crop_raw").set_index("crop_raw")
+    assert mf.loc["Cabbage", "waiting_period_raw"] == "03"
+
+
+@need
+def test_notes_column_is_not_taken_as_waiting_period():
+    r = parse_mup(SRC / "mup_pgr.pdf", "pgr", pages=[4])
+    assert not r["waiting_period_raw"].str.contains("lit|water|ml", case=False).any()
+    assert not (r["crop_raw"] == "").any()
+
+
+def test_waiting_period_joins_only_a_split_leading_digit():
+    from lmc.mup import wp_days
+    assert [wp_days(x) for x in ["0 7", "77 77", "10 9", "78 78"]] == [7, 77, 10, 78]

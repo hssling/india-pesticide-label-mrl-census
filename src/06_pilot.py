@@ -63,14 +63,14 @@ print(f"rows read by both: {len(both)}; values agree: {(both['kind'] == 'match')
 # classifier on brinjal only (the pilot result disclosed in the plan)
 pc = prepare_claims(claims)
 pm = prepare_mrls(rd(O / "mrl_as_at_2026-09-30.csv"))
-reg = set(prepare_claims(claims)["pesticide_key"])
+from lmc.names import group_members, mrl_keys  # noqa: E402
+reg = {k_ for n in rd(D / "registered_pesticides.csv")["name_raw"] for k_ in mrl_keys(n)}   # CIB&RC registered list
 ban = rd(D / "banned_pesticides.csv")
-from lmc.names import mrl_keys  # noqa: E402
 ban = pd.DataFrame([(k_, c_) for n, c_ in zip(ban["name_raw"], ban["category"]) for k_ in mrl_keys(n)],
                    columns=["pesticide_key", "category"])
 bc = pc[pc["crop_key"] == "brinjal"]
 groups = {g for gs in bc["groups"] for g in gs.split(";") if g}
-cls = classify(bc, pm[pm["crop_key"].isin({"brinjal"} | groups)], reg, ban)   # group MRLs can cover brinjal
+cls = classify(bc, pm[pm["crop_key"].isin({"brinjal"} | groups)], reg, ban, members=group_members())
 cls = cls[cls["crop_key"] == "brinjal"]
 cls.to_csv(O / "pilot_brinjal.csv", index=False)
 print("brinjal pairs by category:", cls.groupby(["category", "mrl_basis"]).size().to_dict())

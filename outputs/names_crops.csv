@@ -132,7 +132,7 @@ Coconut,fssai_mrl_food;label_claim:bio_insecticide;label_claim:fungicide;label_c
 Coconut Water,fssai_mrl_food,1,MRL Fenpyroximate 0.02 (group: )
 Coconut/ Bamboo,label_claim:insecticide,2,Bromadiolone 00.25 % CB | pest Indian house rat | p8
 Coffee,fssai_mrl_food;label_claim:fungicide;label_claim:herbicide;label_claim:insecticide,17,Oxydemeton-methyl 25 % EC | pest Green bug | p42
-Coffee (Arabica),label_claim:pgr,2,Ethephon 39 % SL | pest  | p4
+Coffee (Arabica),label_claim:pgr,1,Ethephon 39 % SL | pest  | p4
 Coffee (Raw beans),fssai_mrl_food,1,MRL Monocrotophos 0.1 (group: )
 Coffee (Robusta),label_claim:pgr,1,Ethephon 39 % SL | pest  | p4
 Corn,fssai_mrl_food;label_claim:fungicide,6,Pyraclostrobin 20% WG | pest Turcicum leaf blight | p26
@@ -217,7 +217,7 @@ Ginger (Soil drench),label_claim:fungicide,1,Metalaxyl M 3.3%+ Chlorothalonil 33
 Godown fumigation,label_claim:insecticide,2,"Ethylene dichloride + Carbon tetrachloride (3:1) | pest Rice weevil, Lesser grain | p26"
 "Godowns, Residential Premises, Public halls",label_claim:insecticide,1,"Barium Carbonate 1% P | pest Rats, Mice, Field Rodents | p5"
 Gram,fssai_mrl_food;label_claim:bio_insecticide;label_claim:insecticide,10,Bromadiolone 00.005 % RB | pest  | p8
-Grape,fssai_mrl_food;label_claim:fungicide;label_claim:herbicide;label_claim:pgr,60,Amisulbrom 20% SC | pest Downy mildew (Plasmopara viticola) | p2
+Grape,fssai_mrl_food;label_claim:fungicide;label_claim:herbicide;label_claim:pgr,59,Amisulbrom 20% SC | pest Downy mildew (Plasmopara viticola) | p2
 Grape (Seedless),label_claim:pgr,1,Gibberellic Acid Technical (90% w/w) | pest Two blanket spray at Ist full bloom & 2nd at post bloom stag | p5
 Grape fruit,label_claim:pgr,1,Gibberellic Acid Technical (90% w/w) | pest a) At full bloom (for fruit set)-single spray b) Ist week of | p5
 Grapes,fssai_mrl_food;label_claim:bio_fungicide;label_claim:fungicide;label_claim:herbicide;label_claim:insecticide;label_claim:pgr,131,Abamectin 01.90 % EC | pest Mites | p2
@@ -274,7 +274,7 @@ Maize [pre-plant (minimum tillage) before sowing],label_claim:herbicide,1,"Paraq
 Maize cob (kernels),fssai_mrl_food,1,MRL Carbaryl 1 (group: )
 Mandarin,label_claim:fungicide,1,"Carbendazim 12%+ Mancozeb 63% WP | pest Twig blight, Sooty mould, Anthracnose fruit rot and Anthracn | p56"
 Mandarins,label_claim:insecticide,1,Carbofuran 03 % CG | pest Soft greens scale | p11
-Mango,fssai_mrl_food;label_claim:fungicide;label_claim:insecticide;label_claim:pgr,70,Buprofezin 25 % SC | pest Hoppers | p10
+Mango,fssai_mrl_food;label_claim:fungicide;label_claim:insecticide;label_claim:pgr,66,Buprofezin 25 % SC | pest Hoppers | p10
 Meat & Poultry,fssai_mrl_food,4,MRL Carbendazim 0.1(Carcass fat basis) (group: )
 Meat and Meat products,fssai_mrl_food,29,MRL Acephate (expressed as mixture of Metham 0.05 (group: )
 Meat and Poultry,fssai_mrl_food,8,"MRL 2,4-Dichlorophenoxy Acetic Acid 0.2 (group: )"
@@ -382,7 +382,7 @@ Polluted water,label_claim:insecticide:non_food_section,1,Novaluron 10 % EC | pe
 Polluted/ Peri-domestic breeding habitat,label_claim:insecticide:non_food_section,1,Pyriproxyfen 00.50 % GR | pest 20 (0.02ppm) | p91
 Pome fruit,fssai_mrl_food,1,"MRL Phosalone Apple-5.0, Pome fruit- 2.0 and other fruits- 2.0 (group: Other fruits)"
 Pomefruit,fssai_mrl_food,1,"MRL Chlorpyriphos Stawberry-0.03, Plum- 0.5, Pomefruit-1.0 and other Fruits 0.5 (group: Fruits)"
-Pomegranate,fssai_mrl_food;label_claim:fungicide;label_claim:insecticide;label_claim:pgr,37,Broflanilide 20% SC | pest Thrips & Fruit borer | p8
+Pomegranate,fssai_mrl_food;label_claim:fungicide;label_claim:insecticide;label_claim:pgr,36,Broflanilide 20% SC | pest Thrips & Fruit borer | p8
 Pomegranate Juice,fssai_mrl_food,1,MRL Cyantranilipole 0.01 (group: )
 Pomegranate seed,fssai_mrl_food,1,MRL Cyantranilipole 0.01 (group: )
 Porous surfaces – Mosquitoes House flies & Cockroaches,label_claim:insecticide:non_food_section,1,Lambda-cyhalothrin 02.43 % CS | pest  | p102
@@ -557,7 +557,7 @@ other Food Grains,fssai_mrl_food,1,MRL Dithiocarbamates(the residue tolerance l 
 other Food grains,fssai_mrl_food,2,"MRL Dichlorvos (DDVP) (content of di- chloro Wheat-7.0, Rice-7.0 and other Food grains-1 (group: Food grains)"
 other Fruits,fssai_mrl_food,1,"MRL Chlorpyriphos Stawberry-0.03, Plum- 0.5, Pomefruit-1.0 and other Fruits 0.5 (group: Fruits)"
 other food grains,fssai_mrl_food,5,"MRL 2,4-Dichlorophenoxy Acetic Acid Maize-0.05, Wheat-2 and Rice-0.1and other food grains- 0.01 (group: Food grains)"
-other fruits,fssai_mrl_food,1,"MRL Phosalone Apple-5.0, Pome fruit- 2.0 and other fruits- 2.0 (group: Other fruits)"
+other fruits,fssai_mrl_food,2,"MRL Captan Cherries-25, Grapes-25 and Melons-10, other fruits & other vegetables 15 (group: Fruit and Vegetables)"
 other vegetables,fssai_mrl_food,1,"MRL Captan Cherries-25, Grapes-25 and Melons-10, other fruits & other vegetables 15 (group: Fruit and Vegetables)"
 species,label_claim:bio_insecticide:non_food_section,1,"Bacillus thuringiensis var. israelensis, Strain Designation- ABIL, Accession No. NAMICC-B01318 (CFU Count- 4.8 x 108) Serotyp H-14, 5% WP Potency 7000 ITU/mg | pest Highly Polluted water- (Underground tanks, Container, Drums  | p18"
 to prevent attack from mosquitoes,label_claim:insecticide:non_food_section,1,Lambda-cyhalothrin 02.43 % CS | pest  | p102

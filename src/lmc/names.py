@@ -70,3 +70,29 @@ def crop_keys(name: str) -> list[str]:
 def norm_crop(name: str) -> tuple[str, str] | None:
     r = crop_row(name)
     return (crop_keys(name)[0], r["stratum"]) if r and crop_keys(name) else None
+
+
+@lru_cache(maxsize=None)
+def _key_groups() -> dict[str, tuple[str, ...]]:
+    """FSSAI groups of each crop key, taken from the map rows that name that crop alone (a row naming several crops
+    carries the union of their groups, which must not pass to each of them)."""
+    df = pd.read_csv(REPO_ROOT / "data" / "crop_map.csv", dtype=str, keep_default_na=False)
+    out: dict[str, set[str]] = {}
+    for r in df.to_dict("records"):
+        keys = [k.strip() for k in r["crop_key"].split(";") if k.strip()]
+        if len(keys) == 1 and r["stratum"] in ("field_crop", "stored_product"):
+            out.setdefault(keys[0], set()).update(g for g in r["groups"].split(";") if g)
+    return {k: tuple(sorted(v)) for k, v in out.items()}
+
+
+def groups_for_key(key: str) -> str:
+    return ";".join(_key_groups().get(key, ()))
+
+
+def group_members() -> dict[str, set[str]]:
+    """group key -> crop keys whose single-crop map rows list that group."""
+    out: dict[str, set[str]] = {}
+    for k, gs in _key_groups().items():
+        for g in gs:
+            out.setdefault(g, set()).add(k)
+    return out

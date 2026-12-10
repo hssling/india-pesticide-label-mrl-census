@@ -82,3 +82,24 @@ def test_lettered_sub_entries_are_separate_pesticides_with_parent():
     eb = t[t["pesticide_raw"].str.startswith("Ethylene bis- dithiocarbamates")]
     assert "Cherries" in set(eb["food_raw"]) and eb["pesticide_parent_raw"].str.startswith("Dithiocarbamates").all()
     assert not t["pesticide_raw"].str.contains(r"\(b\)|\(c\)").any()
+
+
+def test_ampersand_names_share_the_trailing_value():
+    got = expand_compound("Fruits", "Cherries-25, Grapes-25 and Melons-10, other fruits & other vegetables 15")
+    assert got == [("Cherries", 25.0), ("Grapes", 25.0), ("Melons", 10.0), ("other fruits", 15.0),
+                   ("other vegetables", 15.0)]
+
+
+def test_spaced_decimal_point_is_read():
+    assert expand_compound("Chilly", "0. 4") == [("Chilly", 0.4)]
+
+
+@need
+def test_sub_entry_name_wrapped_across_pages_takes_its_full_form():
+    t = parse_mrl_table(SRC / "fssai_ctr_compendium_2022.pdf")
+    eb = t[t["pesticide_raw"].str.startswith("Ethylene bis- dithiocarbamates")]
+    assert eb["pesticide_raw"].nunique() == 1
+    assert "mancozeb, maneb or zineb" in eb["pesticide_raw"].iloc[0]
+    assert "Cherries" in set(eb["food_raw"])
+    v = t[(t["pesticide_raw"].str.startswith("Trifloxystrobin")) & (t["mrl_raw"] == "0. 4")]
+    assert (v["mrl_mg_kg"] == 0.4).all() and len(v) >= 1

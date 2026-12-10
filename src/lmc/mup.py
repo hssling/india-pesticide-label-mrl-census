@@ -81,7 +81,8 @@ def _wp_centre(pdf: Path, pages: list[int]) -> float | None:
 
 def wp_days(raw: str) -> int | None:
     """Waiting period in days when printed as days ('20', '07-14', '07 days', '0 7'); None otherwise ('-', text)."""
-    m = WP.fullmatch(re.sub(r"(?<=\d)\s+(?=\d)", "", raw.strip()))
+    raw = re.sub(r"^(\d)\s+(?=\d\b)", r"\1", raw.strip())    # '0 7' -> '07' (one split leading digit only)
+    m = WP.fullmatch(raw) or re.fullmatch(r"(\d+)\s+\d+", raw)   # '77 77' -> 77 (first number)
     return int(m.group(1)) if m else None
 
 
@@ -107,16 +108,20 @@ def split_commodities(crop_raw: str) -> list[str]:
 def parse_mup(pdf: Path, pclass: str, pages: list[int] | None = None) -> pd.DataFrame:
     n = len(fitz.open(pdf))
     pages = pages or list(range(1, n + 1))
-    out, product, section, crop = [], "", "", ""
+    out, product, section, crop, blocked = [], "", "", "", []
     # a product heading may sit on an earlier page than its first use rows: prime the state from up to 3 pages back
     primer = list(range(max(1, pages[0] - 3), pages[0]))
     for pg in primer + pages:
         emit = pg not in primer
         page = _page_rows(pdf, pg)
         # waiting-period column: the header on this page if printed, else the page's right-most populated column
-        hdr = [(x0 + x1) / 2 for row in page for t, x0, x1 in row if "waiting" in t.lower() and x0 >= 0]
-        right = max((x0 for row in page for t, x0, x1 in row if t and x0 >= 0), default=None)
-        wp_x = hdr[0] if hdr else (right + 5 if right is not None else None)
+        # the column header on this page (header rows only); else the right-most column holding waiting-period-like
+        # values ('-', days, 'NA'), never a notes column; else none (recorded as missing)
+        hdr = [(x0 + x1) / 2 for row in page if _is_header(row) for t, x0, x1 in row
+               if "waiting" in t.lower() and x0 >= 0]
+        wpish = [x0 for row in page if not _is_header(row) for t, x0, x1 in row[1:]
+                 if x0 >= 0 and re.fullmatch(r"-+|\d{1,3}(?:\s*[-–]\s*\d{1,3})?(?:\s*days?)?|N\.?\s?A\.?|Nil", t.strip(), re.I)]
+        wp_x = hdr[0] if hdr else (max(wpish) + 5 if wpish else None)
         for cells in page:
             filled = [i for i, c in enumerate(cells) if c[0]]
             if not filled:
@@ -129,10 +134,12 @@ def parse_mup(pdf: Path, pclass: str, pages: list[int] | None = None) -> pd.Data
             if len(filled) == 1 and filled[0] > 0:
                 only = cells[filled[0]][0]
                 if product_like(only):                          # heading set in the second column
-                    product, crop = only, ""
+                    product, crop, blocked = only, "", []
                 continue                                        # otherwise a wrapped line of another cell
             if first and product_like(first) and filled != [0]:
                 product, crop = first, ""                       # heading with a note cell beside it
+                # the note cell labels a column of this table (e.g. 'Method of preparation'): not a waiting period
+                blocked = [(c[1], c[2]) for c in cells[1:] if c[0] and c[1] >= 0]
                 continue
             if filled == [0] and not re.search(r"[A-Za-z]", first):
                 continue                                        # stray punctuation cell
@@ -150,11 +157,13 @@ def parse_mup(pdf: Path, pclass: str, pages: list[int] | None = None) -> pd.Data
                                                        and not re.search(r"\d", first)):
                     section = first
                 else:
-                    product, crop = first, ""
+                    product, crop, blocked = first, "", []
                 continue
             if not product:
                 continue
             wp_cell = next((c for c in cells if wp_x is not None and c[1] <= wp_x <= c[2]), ("", -1.0, -1.0))
+            if any(a <= (wp_cell[1] + wp_cell[2]) / 2 <= b for a, b in blocked):
+                wp_cell = ("", -1.0, -1.0)
             raw = wp_cell[0]
             pest = next((c[0] for c in cells[1:3] if c[0]), "")
             if not first and not pest and not raw:

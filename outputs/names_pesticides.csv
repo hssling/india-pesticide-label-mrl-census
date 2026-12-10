@@ -119,7 +119,7 @@ Calcium Arsenate,cib_refused,0,
 Calcium Cyanide,cib_banned,0,
 Captafol,cib_restricted,0,
 Captafol 80% Powder,cib_banned_formulation,0,
-Captan,cib_registered;fssai_mrl;label_claim:fungicide,45,Captan 50% WG | crop Chilli | p3
+Captan,cib_registered;fssai_mrl;label_claim:fungicide,46,Captan 50% WG | crop Chilli | p3
 Carbaryl,cib_banned;fssai_mrl,17,parent: Carbaryl | food Sesamum | p18
 Carbendazim,cib_registered;fssai_mrl;label_claim:fungicide;label_claim:insecticide,91,Lambda-Cyhalothrin 5% + Clothianidin 5% + Carbendazim 37% SC | crop Chilli | p78
 Carbofuran,cib_registered;cib_restricted;label_claim:insecticide,37,Carbofuran 03 % CG | crop Barley | p10
@@ -253,7 +253,7 @@ Epoxiconazole,cib_registered;label_claim:fungicide,10,Azoxystrobin 14 % + Epoxic
 Epoxyconazole,fssai_mrl,9,parent: Epoxyconazole | food Ground nut oil | p25
 Ethaboxam,label_claim:fungicide,2,Ethaboxam 40% SC | crop Potato | p12
 Ethalfluralin,cib_registered;label_claim:herbicide,3,Ethalfluralin 35.65% w/w EC (36% EC) | crop Cotton | p14
-Ethephon,cib_registered;fssai_mrl;label_claim:pgr,23,Ethephon 10% Paste | crop Rubber | p4
+Ethephon,cib_registered;fssai_mrl;label_claim:pgr,16,Ethephon 10% Paste | crop Rubber | p4
 Ethion,cib_registered;label_claim:insecticide,10,Ethion 50 % EC | crop Tea | p26
 Ethion(Residues to be determined as ethion and its oxygen analogue and expressed as ethion),fssai_mrl,15,parent: Ethion(Residues to be determined as ethion and its oxygen analogue and expressed as ethion) | food Gram | p25
 Ethiprole,cib_registered;label_claim:insecticide,3,Ethiprole 40% + Imidacloprid 40 % WG | crop Rice (Paddy) | p72
@@ -264,8 +264,7 @@ Ethyl Mercury Chloride,cib_banned,0,
 Ethyl Parathion,cib_banned,0,
 Ethylene Dibromide,cib_banned,0,
 Ethylene Dichloride and Carbon Tetrachloride mixture,cib_registered,0,
-Ethylene bis- dithiocarbamates,fssai_mrl,1,parent: Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) | food Cherries | p23
-"Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate)",fssai_mrl,1,parent: Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) | food Other fruits | p24
+"Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate)",fssai_mrl,2,parent: Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates) | food Cherries | p23
 Ethylene dichloride,label_claim:insecticide,3,Ethylene dichloride + Carbon tetrachloride (3:1) | crop Stored whole cereals Millets Pulses | p26
 Etoxazole,cib_registered;fssai_mrl;label_claim:insecticide,7,Etoxazole 10 % SC | crop Brinjal | p27
 FIPRONIL,label_claim:insecticide,4,FIPRONIL 12.5% + LAMBDA-CYHALOTHRIN 5% ZC | crop Cotton | p73

@@ -4,7 +4,7 @@ from lmc import REPO_ROOT
 
 PLAN = REPO_ROOT / "docs" / "ANALYSIS_PLAN.md"
 FROZEN = ["src/lmc/census.py", "src/lmc/mup.py", "src/lmc/mrl.py", "src/lmc/lists.py", "src/lmc/names.py",
-          "data/pesticide_synonyms.csv", "data/crop_map.csv", "data/mrl_amendments.csv"]
+          "data/pesticide_synonyms.csv", "data/crop_map.csv", "data/mrl_amendments.csv", "data/directions_mrl.csv"]
 
 
 def sha_lf(path):

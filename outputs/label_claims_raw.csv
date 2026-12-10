@@ -641,18 +641,18 @@ mup_insecticide-00638,insecticide,Agricultural Use,Lufenuron 05.40 % EC,Lufenuro
 mup_insecticide-00639,insecticide,Agricultural Use,Lufenuron 05.40 % EC,Lufenuron,Black gram,Pod borer,10,10,39
 mup_insecticide-00640,insecticide,Agricultural Use,Lufenuron 05.40 % EC,Lufenuron,Chilli,Fruit borer,05,5,39
 mup_insecticide-00641,insecticide,Agricultural Use,Malathion 05 % DP,Malathion,Paddy (Rice),Rice Hispa,-,,40
-mup_insecticide-00642,insecticide,Agricultural Use,Malathion 50.00% EC,Malathion,Paddy (Rice),Rice Hispa,500- 1000,500,40
-mup_insecticide-00643,insecticide,Agricultural Use,Malathion 50.00% EC,Malathion,Cabbage,Mustard aphid,500 – 1000,500,40
-mup_insecticide-00644,insecticide,Agricultural Use,Metaflumizone 22 % SC,Metaflumizone,Cabbage,Diamond back moth,500,500,40
+mup_insecticide-00642,insecticide,Agricultural Use,Malathion 50.00% EC,Malathion,Paddy (Rice),Rice Hispa,-,,40
+mup_insecticide-00643,insecticide,Agricultural Use,Malathion 50.00% EC,Malathion,Cabbage,Mustard aphid,-,,40
+mup_insecticide-00644,insecticide,Agricultural Use,Metaflumizone 22 % SC,Metaflumizone,Cabbage,Diamond back moth,03,3,40
 mup_insecticide-00645,insecticide,Agricultural Use,Metaldehyde 2.5% DP,Metaldehyde,"Citrus, Rubber, Paddy (Rice), Tea, Vegetables","Snails, Slugs, Giant, African snails",Available in ready to use 2.5% Dust,,40
-mup_insecticide-00646,insecticide,Agricultural Use,Methoxyfenozide 21.8 % w/w SC,Methoxyfenozide,Groundnut,Leaf eating caterpillar (Spodopotera litura),500,500,40
-mup_insecticide-00647,insecticide,Agricultural Use,Methoxyfenozide 21.8 % w/w SC,Methoxyfenozide,Groundnut,Groundnut leaf minor (Aproaerema modicella),500,500,40
-mup_insecticide-00648,insecticide,Agricultural Use,Methoxyfenozide 21.8 % w/w SC,Methoxyfenozide,Groundnut,Pod borer (Helicoverpa armigera),500,500,40
-mup_insecticide-00649,insecticide,Agricultural Use,Methoxyfenozide 21.8 % w/w SC,Methoxyfenozide,Sugarcane,Early shoot borer (Chilo infuscatellus),500,500,40
-mup_insecticide-00650,insecticide,Agricultural Use,Methyl Bromide 98 % w/w,Methyl Bromide,"Stored Whole Cereals and Seed, Millet, Pulses","Rice Weevil, Lesser Grain Bore, Khapra Beetle, Rust Red Flour Beetle, Saw Drug Store Beetle",6-8 hours waiting Period 24 hrs.,,40
-mup_insecticide-00651,insecticide,Agricultural Use,Methyl Bromide 98 % w/w,Methyl Bromide,Milled Products: Flour,"Khapra Beetle, Rust Red Flour Beetle, Lesser grain borer",12-24 hrs waiting Period 72 hrs,,40
-mup_insecticide-00652,insecticide,Agricultural Use,Methyl Bromide 98 % w/w,Methyl Bromide,"Dry Fruits, Nuts Spices & Oil Seeds",Rust Red Flour Beetle,24 hrs waiting Period 72 hrs,,40
-mup_insecticide-00653,insecticide,Agricultural Use,Milbemectin 01 % EC,Milbemectin,Rose,"Two spotted, Spider mite",1000,1000,40
+mup_insecticide-00646,insecticide,Agricultural Use,Methoxyfenozide 21.8 % w/w SC,Methoxyfenozide,Groundnut,Leaf eating caterpillar (Spodopotera litura),26,26,40
+mup_insecticide-00647,insecticide,Agricultural Use,Methoxyfenozide 21.8 % w/w SC,Methoxyfenozide,Groundnut,Groundnut leaf minor (Aproaerema modicella),,,40
+mup_insecticide-00648,insecticide,Agricultural Use,Methoxyfenozide 21.8 % w/w SC,Methoxyfenozide,Groundnut,Pod borer (Helicoverpa armigera),,,40
+mup_insecticide-00649,insecticide,Agricultural Use,Methoxyfenozide 21.8 % w/w SC,Methoxyfenozide,Sugarcane,Early shoot borer (Chilo infuscatellus),161,161,40
+mup_insecticide-00650,insecticide,Agricultural Use,Methyl Bromide 98 % w/w,Methyl Bromide,"Stored Whole Cereals and Seed, Millet, Pulses","Rice Weevil, Lesser Grain Bore, Khapra Beetle, Rust Red Flour Beetle, Saw Drug Store Beetle",As when residues not to exceed 25 ppm,,40
+mup_insecticide-00651,insecticide,Agricultural Use,Methyl Bromide 98 % w/w,Methyl Bromide,Milled Products: Flour,"Khapra Beetle, Rust Red Flour Beetle, Lesser grain borer",As when residues not to exceed 25 ppm,,40
+mup_insecticide-00652,insecticide,Agricultural Use,Methyl Bromide 98 % w/w,Methyl Bromide,"Dry Fruits, Nuts Spices & Oil Seeds",Rust Red Flour Beetle,As when residues not to exceed 25 ppm,,40
+mup_insecticide-00653,insecticide,Agricultural Use,Milbemectin 01 % EC,Milbemectin,Rose,"Two spotted, Spider mite",05,5,40
 mup_insecticide-00654,insecticide,Agricultural Use,Milbemectin 01 % EC,Milbemectin,Chilli,"Yellow , White mite",07,7,41
 mup_insecticide-00655,insecticide,Agricultural Use,Monocrotophos 15 % SG,Monocrotophos,Cotton,"Aphids, Jassids, Thrips, Whiteflies",58,58,41
 mup_insecticide-00656,insecticide,Agricultural Use,Nitenpyram 25% w/w SP,Nitenpyram,Cotton,Jassids and Whiteflies,92,92,41
@@ -852,25 +852,25 @@ mup_insecticide-00849,insecticide,Agricultural Use,Thiamethoxam 30 % FS,Thiameth
 mup_insecticide-00850,insecticide,Agricultural Use,Thiamethoxam 30 % FS,Thiamethoxam,Wheat,Termites,This is used as seed dresser,,50
 mup_insecticide-00851,insecticide,Agricultural Use,Thiamethoxam 30 % FS,Thiamethoxam,Soybean,Shoot fly,This is used as seed dresser,,50
 mup_insecticide-00852,insecticide,Agricultural Use,Thiamethoxam 30 % FS,Thiamethoxam,Chilli,Thrips,This is used as seed dresser,,50
-mup_insecticide-00853,insecticide,Agricultural Use,Thiamethoxam 30 % FS,Thiamethoxam,Okra (Bhindi),Jassids,This is used as seed dresser,,51
-mup_insecticide-00854,insecticide,Agricultural Use,Thiamethoxam 30 % FS,Thiamethoxam,Maize,Stem Fly,This is used as seed dresser,,51
-mup_insecticide-00855,insecticide,Agricultural Use,Thiamethoxam 30 % FS,Thiamethoxam,Sunflower,"Jassids, Thrips",This is used as seed dresser,,51
-mup_insecticide-00856,insecticide,Agricultural Use,Thiamethoxam 30 % FS,Thiamethoxam,Maize,Aphids,10-12 ml/kg seed,,51
-mup_insecticide-00857,insecticide,Agricultural Use,Thiamethoxam 30 % FS,Thiamethoxam,Maize,Shoofly,10-12 ml/kg seed,,51
-mup_insecticide-00858,insecticide,Agricultural Use,Thiamethoxam 30 % FS,Thiamethoxam,Cotton,Aphids Jassids White fly and Thrips,10-15 ml/kg seed,,51
-mup_insecticide-00859,insecticide,Agricultural Use,Thiamethoxam 30 % FS,Thiamethoxam,Soybean,Jassids,6-8 ml/kg seed,,51
-mup_insecticide-00860,insecticide,Agricultural Use,Thiamethoxam 30 % FS,Thiamethoxam,Soybean,Stem fly Girdle beetle Whitefly,6-8 ml/kg seed,,51
-mup_insecticide-00861,insecticide,Agricultural Use,Thiamethoxam 30 % FS,Thiamethoxam,Groundnut,Jassids,6-8 ml/kg seed,,51
-mup_insecticide-00862,insecticide,Agricultural Use,Thiamethoxam 30 % FS,Thiamethoxam,Groundnut,Aphids and Thrips,6-8 ml/kg seed,,51
-mup_insecticide-00863,insecticide,Agricultural Use,Thiamethoxam 30 % WS (Seed treatment),Thiamethoxam,Maize,Aphids,10-12 ml/kg seed,,51
-mup_insecticide-00864,insecticide,Agricultural Use,Thiamethoxam 30 % WS (Seed treatment),Thiamethoxam,Maize,Shoot fly,10-12 ml/kg seed,,51
-mup_insecticide-00865,insecticide,Agricultural Use,Thiamethoxam 30 % WS (Seed treatment),Thiamethoxam,Cotton,"Aphids, Jassids, Whitefly & Thrips",10-15 ml/kg seed,,51
-mup_insecticide-00866,insecticide,Agricultural Use,Thiamethoxam 30 % WS (Seed treatment),Thiamethoxam,Soybean,Jassids,6-8 ml/kg seed,,51
-mup_insecticide-00867,insecticide,Agricultural Use,Thiamethoxam 30 % WS (Seed treatment),Thiamethoxam,Soybean,"Stem fly Girdle beetle, Whitefly",6-8 ml/kg seed,,51
-mup_insecticide-00868,insecticide,Agricultural Use,Thiamethoxam 30 % WS (Seed treatment),Thiamethoxam,Groundnut,Jassids,6-8 ml/kg seed,,51
-mup_insecticide-00869,insecticide,Agricultural Use,Thiamethoxam 30 % WS (Seed treatment),Thiamethoxam,Groundnut,Aphids and Thrips,6-8 ml/kg seed,,51
-mup_insecticide-00870,insecticide,Agricultural Use,Thiamethoxam 70 % WS,Thiamethoxam,Cotton,"Aphid, Thrips, Whitefly, Jassids",Use as seed dresser at the time of sowing,,51
-mup_insecticide-00871,insecticide,Agricultural Use,Thiamethoxam 70 % WS,Thiamethoxam,Okra (Bhindi),"Aphids, Jassids",Use as seed dresser at the time of sowing,,51
+mup_insecticide-00853,insecticide,Agricultural Use,Thiamethoxam 30 % FS,Thiamethoxam,Okra (Bhindi),Jassids,5.7,,51
+mup_insecticide-00854,insecticide,Agricultural Use,Thiamethoxam 30 % FS,Thiamethoxam,Maize,Stem Fly,8,8,51
+mup_insecticide-00855,insecticide,Agricultural Use,Thiamethoxam 30 % FS,Thiamethoxam,Sunflower,"Jassids, Thrips",10,10,51
+mup_insecticide-00856,insecticide,Agricultural Use,Thiamethoxam 30 % FS,Thiamethoxam,Maize,Aphids,6 ml/kg seed,,51
+mup_insecticide-00857,insecticide,Agricultural Use,Thiamethoxam 30 % FS,Thiamethoxam,Maize,Shoofly,8 ml/kg seed,,51
+mup_insecticide-00858,insecticide,Agricultural Use,Thiamethoxam 30 % FS,Thiamethoxam,Cotton,Aphids Jassids White fly and Thrips,8-10 ml/kg seed,,51
+mup_insecticide-00859,insecticide,Agricultural Use,Thiamethoxam 30 % FS,Thiamethoxam,Soybean,Jassids,4 ml/kg seed,,51
+mup_insecticide-00860,insecticide,Agricultural Use,Thiamethoxam 30 % FS,Thiamethoxam,Soybean,Stem fly Girdle beetle Whitefly,6 ml/kg seed,,51
+mup_insecticide-00861,insecticide,Agricultural Use,Thiamethoxam 30 % FS,Thiamethoxam,Groundnut,Jassids,3 ml/kg seed,,51
+mup_insecticide-00862,insecticide,Agricultural Use,Thiamethoxam 30 % FS,Thiamethoxam,Groundnut,Aphids and Thrips,5 ml/kg seed,,51
+mup_insecticide-00863,insecticide,Agricultural Use,Thiamethoxam 30 % WS (Seed treatment),Thiamethoxam,Maize,Aphids,6 ml/kg seed,,51
+mup_insecticide-00864,insecticide,Agricultural Use,Thiamethoxam 30 % WS (Seed treatment),Thiamethoxam,Maize,Shoot fly,8 ml/kg seed,,51
+mup_insecticide-00865,insecticide,Agricultural Use,Thiamethoxam 30 % WS (Seed treatment),Thiamethoxam,Cotton,"Aphids, Jassids, Whitefly & Thrips",8-10 ml/kg seed,,51
+mup_insecticide-00866,insecticide,Agricultural Use,Thiamethoxam 30 % WS (Seed treatment),Thiamethoxam,Soybean,Jassids,4 ml/kg seed,,51
+mup_insecticide-00867,insecticide,Agricultural Use,Thiamethoxam 30 % WS (Seed treatment),Thiamethoxam,Soybean,"Stem fly Girdle beetle, Whitefly",6 ml/kg seed,,51
+mup_insecticide-00868,insecticide,Agricultural Use,Thiamethoxam 30 % WS (Seed treatment),Thiamethoxam,Groundnut,Jassids,3 ml/kg seed,,51
+mup_insecticide-00869,insecticide,Agricultural Use,Thiamethoxam 30 % WS (Seed treatment),Thiamethoxam,Groundnut,Aphids and Thrips,5 ml/kg seed,,51
+mup_insecticide-00870,insecticide,Agricultural Use,Thiamethoxam 70 % WS,Thiamethoxam,Cotton,"Aphid, Thrips, Whitefly, Jassids",430,430,51
+mup_insecticide-00871,insecticide,Agricultural Use,Thiamethoxam 70 % WS,Thiamethoxam,Okra (Bhindi),"Aphids, Jassids",286,286,51
 mup_insecticide-00872,insecticide,Agricultural Use,Thiamethoxam 70 % WS,Thiamethoxam,Tomato,"Aphids, Thrips",Use as seed dresser at the time of sowing,,52
 mup_insecticide-00873,insecticide,Agricultural Use,Thiamethoxam 70 % WS,Thiamethoxam,Sunflower,"Jassids, Thrips",Use as seed dresser at the time of sowing,,52
 mup_insecticide-00874,insecticide,Agricultural Use,Thiamethoxam 70 % WS,Thiamethoxam,Wheat,"Termite, Aphids",Use as seed dresser at the time of sowing,,52
@@ -879,7 +879,7 @@ mup_insecticide-00876,insecticide,Agricultural Use,Thiamethoxam 70 % WS,Thiameth
 mup_insecticide-00877,insecticide,Agricultural Use,Thiamethoxam 75 % w/w SG,Thiamethoxam,Groundnut,Termite,57,57,52
 mup_insecticide-00878,insecticide,Agricultural Use,Thiamethoxam 75 % w/w SG,Thiamethoxam,Sugarcane,"Termite, Early shoot borer",230,230,52
 mup_insecticide-00879,insecticide,Agricultural Use,Thiamethoxam 75 % w/w SG,Thiamethoxam,Rice (Paddy),"Green leaf hopper, Brown plant hopper",60,60,52
-mup_insecticide-00880,insecticide,Agricultural Use,Thiamethoxam 75 % w/w SG,Thiamethoxam,Cotton,Jassids & Thrips,10 9,109,52
+mup_insecticide-00880,insecticide,Agricultural Use,Thiamethoxam 75 % w/w SG,Thiamethoxam,Cotton,Jassids & Thrips,10 9,10,52
 mup_insecticide-00881,insecticide,Agricultural Use,Thiamethoxam 25 % WG,Thiamethoxam,Rice (Paddy),"Stem borer, Gall midge, Leaf folder, White backed plant hopper, Brown plant hopper, Green leaf hopper, Thrips",14,14,52
 mup_insecticide-00882,insecticide,Agricultural Use,Thiamethoxam 25 % WG,Thiamethoxam,Cotton,"Jassid, Aphid, Thrips",21,21,52
 mup_insecticide-00883,insecticide,Agricultural Use,Thiamethoxam 25 % WG,Thiamethoxam,Cotton,Whitefly,21,21,52
@@ -890,7 +890,7 @@ mup_insecticide-00887,insecticide,Agricultural Use,Thiamethoxam 25 % WG,Thiameth
 mup_insecticide-00888,insecticide,Agricultural Use,Thiamethoxam 25 % WG,Thiamethoxam,Tomato Foliar application,Whitefly,05,5,52
 mup_insecticide-00889,insecticide,Agricultural Use,Thiamethoxam 25 % WG,Thiamethoxam,Brinjal Foliar application,Whitefly,03,3,52
 mup_insecticide-00890,insecticide,Agricultural Use,Thiamethoxam 25 % WG,Thiamethoxam,Tea,Mosquito bug,07,7,53
-mup_insecticide-00891,insecticide,Agricultural Use,Thiamethoxam 25 % WG,Thiamethoxam,Potato,Aphids: Foliar Application Soil drench,77 77,7777,53
+mup_insecticide-00891,insecticide,Agricultural Use,Thiamethoxam 25 % WG,Thiamethoxam,Potato,Aphids: Foliar Application Soil drench,77 77,77,53
 mup_insecticide-00892,insecticide,Agricultural Use,Thiamethoxam 25 % WG,Thiamethoxam,Citrus,Psylla,20,20,53
 mup_insecticide-00893,insecticide,Agricultural Use,Thiamethoxam 25 % WG,Thiamethoxam,Rice-Nursery (Soil Drenching),"Green leaf hopper, Thrips, Whorl Maggot",86,86,53
 mup_insecticide-00894,insecticide,Agricultural Use,Thiamethoxam 25 % WG,Thiamethoxam,Tomato Soil drench,White flies,05,5,53
@@ -1288,11 +1288,11 @@ mup_insecticide-01285,insecticide,PUBLIC HEALTH USE,Pyriproxyfen 00.50 % GR,Pyri
 mup_insecticide-01286,insecticide,PUBLIC HEALTH USE,Pyriproxyfen 00.50 % GR,Pyriproxyfen,Clean water/Domestic containers,10 (0.01ppm),08 weeks,,91
 mup_insecticide-01287,insecticide,PUBLIC HEALTH USE,Pyriproxyfen 00.50 % GR,Pyriproxyfen,Polluted/ Peri-domestic breeding habitat,20 (0.02ppm),08 weeks,,91
 mup_insecticide-01288,insecticide,PUBLIC HEALTH USE,Pirimiphos methyl 50 % EC,Pirimiphos methyl,Mosquito breeding surface,Mosquito larvae,-,,92
-mup_insecticide-01289,insecticide,PUBLIC HEALTH USE,Spinosad 20.62% w/w EC,Spinosad,"Polluted water stagnant, drains cement lined “U” shaped drains, slow running / stagnant drains and waste water drains",Culex quinquefasciatus,Weekly,,92
-mup_insecticide-01290,insecticide,PUBLIC HEALTH USE,Spinosad 20.62% w/w EC,Spinosad,"Clean water containers, plastic barrels, cement tanks, barrels, earthen pots, plastic overhead tanks, and plastic containers",Aedes aegypti,Weekly,,92
-mup_insecticide-01291,insecticide,PUBLIC HEALTH USE,SPINOSAD 7.48% w/w TABLET,SPINOSAD,"Domestic clean / potable waters, Clean water containers, plastic barrels, cement tanks, barrels, earthen pots, plastic overhead tanks and plastic containers",Aedes aegypti,6 Weeks,,92
-mup_insecticide-01292,insecticide,PUBLIC HEALTH USE,Spinosad 2.50% w/w GR,Spinosad,"Polluted water stagnant, drains cement lined “U” shaped drains, slow running / stagnant drains and waste water drains",Culex quinquefasciatus,2 weeks,,92
-mup_insecticide-01293,insecticide,PUBLIC HEALTH USE,Spinosad 2.50% w/w GR,Spinosad,"Clean water containers, plastic barrels, cement tanks, barrels, earthen pots, plastic overhead tanks, and plastic containers",Aedes aegypti,4 weeks,,92
+mup_insecticide-01289,insecticide,PUBLIC HEALTH USE,Spinosad 20.62% w/w EC,Spinosad,"Polluted water stagnant, drains cement lined “U” shaped drains, slow running / stagnant drains and waste water drains",Culex quinquefasciatus,0.121 ml / m2,,92
+mup_insecticide-01290,insecticide,PUBLIC HEALTH USE,Spinosad 20.62% w/w EC,Spinosad,"Clean water containers, plastic barrels, cement tanks, barrels, earthen pots, plastic overhead tanks, and plastic containers",Aedes aegypti,0.133 ml /100 L,,92
+mup_insecticide-01291,insecticide,PUBLIC HEALTH USE,SPINOSAD 7.48% w/w TABLET,SPINOSAD,"Domestic clean / potable waters, Clean water containers, plastic barrels, cement tanks, barrels, earthen pots, plastic overhead tanks and plastic containers",Aedes aegypti,1 tab /200 L or 1/2 tab /100 L,,92
+mup_insecticide-01292,insecticide,PUBLIC HEALTH USE,Spinosad 2.50% w/w GR,Spinosad,"Polluted water stagnant, drains cement lined “U” shaped drains, slow running / stagnant drains and waste water drains",Culex quinquefasciatus,6 g /m2 or 60 Kg/Ha,,92
+mup_insecticide-01293,insecticide,PUBLIC HEALTH USE,Spinosad 2.50% w/w GR,Spinosad,"Clean water containers, plastic barrels, cement tanks, barrels, earthen pots, plastic overhead tanks, and plastic containers",Aedes aegypti,0.296 g /100 L,,92
 mup_insecticide-01294,insecticide,PUBLIC HEALTH USE,Temephos 1% granules,Temephos,Mosquito,"Highly polluted (Drains, Cesspits)",20-50 Kg/Ha,,93
 mup_insecticide-01295,insecticide,PUBLIC HEALTH USE,Temephos 1% granules,Temephos,Mosquito,"Moderately Polluted (Tidal waters, Marshes, Swamps, Etc)",10-20 Kg/Ha,,93
 mup_insecticide-01296,insecticide,PUBLIC HEALTH USE,Temephos 1% granules,Temephos,Mosquito,"Clean (Standing water, Shallow Ponds, Lakes, Woodland pools)",5-10 Kg/Ha,,93
@@ -1301,32 +1301,32 @@ mup_insecticide-01298,insecticide,PUBLIC HEALTH USE,Temephos 50 % EC,Temephos,"M
 mup_insecticide-01299,insecticide,HOUSEHOLD INSECTICIDES,Alphacypermethrin 0.1 % w/w (RTU),Alphacypermethrin,"Cockroaches, Adult mosquitoes, Adult houseflies",,25 - 50,25,93
 mup_insecticide-01300,insecticide,HOUSEHOLD INSECTICIDES,Alphacypermethrin 00.50 % Chalk,Alphacypermethrin,Ready to use household insecticides,,To control cockroaches,,93
 mup_insecticide-01301,insecticide,HOUSEHOLD INSECTICIDES,Allethrin 00.50 % Coil,Allethrin,Ready to use household insecticides,,Used to control of house hold flying insect like houseflies and mosquitoes,,93
-mup_insecticide-01302,insecticide,HOUSEHOLD INSECTICIDES,Allethrin 00.50 % Mosquito Coil,Allethrin,Ready to use household insecticides,,To control of adult mosquitoes,,94
-mup_insecticide-01303,insecticide,HOUSEHOLD INSECTICIDES,Allethrin 00.20 % Coil Adult Mosquitoes,Allethrin,Ready to use household insecticide,,To control of mosquito,,94
-mup_insecticide-01304,insecticide,HOUSEHOLD INSECTICIDES,Allethrin 00.50 % Coil Adult Mosquitoes,Allethrin,Ready to use household insecticide,,To control of mosquito,,94
-mup_insecticide-01305,insecticide,HOUSEHOLD INSECTICIDES,Allethrin 04 % Mat Adult Mosquitoes,Allethrin,Ready to use household insecticide,,To control of mosquito,,94
-mup_insecticide-01306,insecticide,HOUSEHOLD INSECTICIDES,Allethrin 05 % Aerosol,Allethrin,Ready to use household insecticide,,To control of mosquito,,94
-mup_insecticide-01307,insecticide,HOUSEHOLD INSECTICIDES,Allethrin 03.60 % LV,Allethrin,Ready to use household insecticide,,To control of mosquito,,94
-mup_insecticide-01308,insecticide,HOUSEHOLD INSECTICIDES,Bifenthrin 00.05 % Mosquito coil (8 hours Min.),Bifenthrin,Ready to use household insecticide,,Used to control adult mosquitoes,,94
-mup_insecticide-01309,insecticide,HOUSEHOLD INSECTICIDES,Bifenthrin 2.5% + Acetamiprid 2.1% w/w ME,Bifenthrin + Acetamiprid,"American Cockroach (Periplaneta americana) , German Cockroach (Blattella germanica), Housefly (Musa domestica), Bed bug (Cimex hemipterus) in house hold (houses, commercial establishments, etc.,)",0.115 g a.i per liter of water,1 liter,,94
-mup_insecticide-01310,insecticide,HOUSEHOLD INSECTICIDES,Clothianidin 50% WDG,Clothianidin,"Cockroach (Periplanata americana, Blatella germanica)",60,Dillute 120 mg of Clothianidin 50% WDG in 75 ml of water per m2 area.,,94
-mup_insecticide-01311,insecticide,HOUSEHOLD INSECTICIDES,Cyfluthrin 10 % WP,Cyfluthrin,"Adult mosquitoes, Cockroaches, House flies & Mosquitoes in house",,100 gm of Cyfluthrin 10% WP to be diluted in 8 liters of potable water 40 gm of Cyfluthrin 10% WP to be diluted in 10% litres water.,,95
-mup_insecticide-01312,insecticide,HOUSEHOLD INSECTICIDES,Cyfluthrin 10 % WP,Cyfluthrin,"Adult mosquitoes, Cockroaches, House flies & Mosquitoes in house",,100 gm of Cyfluthrin 10% WP to be diluted in 8 liters of potable water 40 gm of Cyfluthrin 10%WP to be diluted in 10% litres water.,,95
-mup_insecticide-01313,insecticide,HOUSEHOLD INSECTICIDES,Cyfluthrin 10 % WP,Cyfluthrin,For house hold use Cockroach Housefly Mosquitoes,,Dilute 250-400 gm of Cyfluthrin 10% WP in 10 litres of water to cover 500 m2 areas.,,95
+mup_insecticide-01302,insecticide,HOUSEHOLD INSECTICIDES,Allethrin 00.50 % Mosquito Coil,Allethrin,Ready to use household insecticides,,Ready to use household insecticides,,94
+mup_insecticide-01303,insecticide,HOUSEHOLD INSECTICIDES,Allethrin 00.20 % Coil Adult Mosquitoes,Allethrin,Ready to use household insecticide,,Ready to use household insecticide,,94
+mup_insecticide-01304,insecticide,HOUSEHOLD INSECTICIDES,Allethrin 00.50 % Coil Adult Mosquitoes,Allethrin,Ready to use household insecticide,,Ready to use household insecticide,,94
+mup_insecticide-01305,insecticide,HOUSEHOLD INSECTICIDES,Allethrin 04 % Mat Adult Mosquitoes,Allethrin,Ready to use household insecticide,,Ready to use household insecticide,,94
+mup_insecticide-01306,insecticide,HOUSEHOLD INSECTICIDES,Allethrin 05 % Aerosol,Allethrin,Ready to use household insecticide,,Ready to use household insecticide,,94
+mup_insecticide-01307,insecticide,HOUSEHOLD INSECTICIDES,Allethrin 03.60 % LV,Allethrin,Ready to use household insecticide,,Ready to use household insecticide,,94
+mup_insecticide-01308,insecticide,HOUSEHOLD INSECTICIDES,Bifenthrin 00.05 % Mosquito coil (8 hours Min.),Bifenthrin,Ready to use household insecticide,,Ready to use household insecticide,,94
+mup_insecticide-01309,insecticide,HOUSEHOLD INSECTICIDES,Bifenthrin 2.5% + Acetamiprid 2.1% w/w ME,Bifenthrin + Acetamiprid,"American Cockroach (Periplaneta americana) , German Cockroach (Blattella germanica), Housefly (Musa domestica), Bed bug (Cimex hemipterus) in house hold (houses, commercial establishments, etc.,)",0.115 g a.i per liter of water,2.5 (Dilute 2.5 ml of formulation with 1000 ml water; Spray @ 50 ml / m2 or 1000 ml/ 20 m2 surface area.),,94
+mup_insecticide-01310,insecticide,HOUSEHOLD INSECTICIDES,Clothianidin 50% WDG,Clothianidin,"Cockroach (Periplanata americana, Blatella germanica)",60,120,120,94
+mup_insecticide-01311,insecticide,HOUSEHOLD INSECTICIDES,Cyfluthrin 10 % WP,Cyfluthrin,"Adult mosquitoes, Cockroaches, House flies & Mosquitoes in house",,0.250 for each spray,,95
+mup_insecticide-01312,insecticide,HOUSEHOLD INSECTICIDES,Cyfluthrin 10 % WP,Cyfluthrin,"Adult mosquitoes, Cockroaches, House flies & Mosquitoes in house",,0.200 for each spray,,95
+mup_insecticide-01313,insecticide,HOUSEHOLD INSECTICIDES,Cyfluthrin 10 % WP,Cyfluthrin,For house hold use Cockroach Housefly Mosquitoes,,250 - 400,250,95
 mup_insecticide-01314,insecticide,HOUSEHOLD INSECTICIDES,Chlorpyriphos 02 % w/w EC,Chlorpyriphos,Ready to use household insecticides,,Used for protecting wood from the attack of termites & borers.,,95
 mup_insecticide-01315,insecticide,HOUSEHOLD INSECTICIDES,Cyphenothrin 5 % EC,Cyphenothrin,Pest,Dosage (Per square meters),Dosage (Per square meters),,95
-mup_insecticide-01316,insecticide,HOUSEHOLD INSECTICIDES,Cyphenothrin 5 % EC,Cyphenothrin,Cockroaches,5.0,Dissolve 500ml of formulated material in 10 ltr water to cover500 sq m area.,,95
-mup_insecticide-01317,insecticide,HOUSEHOLD INSECTICIDES,Cyphenothrin 5 % EC,Cyphenothrin,"Housefly, Adult mosquitoes",0.2,Dissolve 4 ml of formulated material in 20 ltr water to cover 1000 sq m area.,,95
-mup_insecticide-01318,insecticide,HOUSEHOLD INSECTICIDES,Thermal fogging Indoor,Thermal fogging Indoor,"Anopheles stephensi, Culex quinquefasciatus and Aedes aegypti",0.5,Dissolve 5 ml of formulation in kerosene/water to cover 500 sq m area.,,95
-mup_insecticide-01319,insecticide,HOUSEHOLD INSECTICIDES,Outdoor,Outdoor,"Anopheles stephensi, Culex quinquefasciatus and Aedes aegypti",3.5,Dissolve 70 ml of formulation in kerosene/water to cover 1 hectare area.,,96
-mup_insecticide-01320,insecticide,HOUSEHOLD INSECTICIDES,Cyphenothrin 07.20 % VP w/w (For use by pest control operator only),Cyphenothrin,American Cockroaches & German Cockroaches,,To control of American Cockroaches & German Cockroaches (In house),,96
-mup_insecticide-01321,insecticide,HOUSEHOLD INSECTICIDES,Cypermethrin 03 % Smoke Generator,Cypermethrin,Ready to use household insecticide.,,"To control Cockroaches in house, hotels & warehouse.",,96
-mup_insecticide-01322,insecticide,HOUSEHOLD INSECTICIDES,Cypermethrin 01.00% Dust,Cypermethrin,Ready to use household insecticide.,,To control Cockroaches in house.,,96
-mup_insecticide-01323,insecticide,HOUSEHOLD INSECTICIDES,Cypermethrin 01 % Chalk,Cypermethrin,Ready to use household insecticide.,,To control Cockroaches in house.,,96
-mup_insecticide-01324,insecticide,HOUSEHOLD INSECTICIDES,Cyfluthrin 05 % EW,Cyfluthrin,Ready to use,"Cockroaches, House flies, mosquitoes, in- house. Bed net impregnation",50 ml diluted solution/m2,,96
-mup_insecticide-01325,insecticide,HOUSEHOLD INSECTICIDES,Cyfluthrin 00.025 % + Transfluthrin 00.04 % Aerosol,Cyfluthrin + Transfluthrin,Ready to use,,"Used for controlling /repelling Mosquitoes, Houseflies & cockroaches in homes.",,96
-mup_insecticide-01326,insecticide,HOUSEHOLD INSECTICIDES,Transfluthrin 1 % w/w + Cypermethrin 0.2 % w/w Spray,Transfluthrin + Cypermethrin,Ready to use house hold,,"Mosquitoes (Culex quinquefasciatus, Aedes aegypti), Houseflies (Musca domestica), Cockroaches (Periplaneta americana, Blatella germenica) and Ants(Red ants)",,96
-mup_insecticide-01327,insecticide,HOUSEHOLD INSECTICIDES,Deltamethrin 1.0% SB (Anti- Insect Enamel) (Insecticidal Paint formulation),Deltamethrin,"Recommended for the control of Cockroaches, Houseflies, Mosquitoes and Ants in houses.",,1 litre of insect control paint is sufficient for an area of 90 to 110 sq feet,,96
+mup_insecticide-01316,insecticide,HOUSEHOLD INSECTICIDES,Cyphenothrin 5 % EC,Cyphenothrin,Cockroaches,5.0,1.0,,95
+mup_insecticide-01317,insecticide,HOUSEHOLD INSECTICIDES,Cyphenothrin 5 % EC,Cyphenothrin,"Housefly, Adult mosquitoes",0.2,0.004,,95
+mup_insecticide-01318,insecticide,HOUSEHOLD INSECTICIDES,Thermal fogging Indoor,Thermal fogging Indoor,"Anopheles stephensi, Culex quinquefasciatus and Aedes aegypti",0.5,0.01,,95
+mup_insecticide-01319,insecticide,HOUSEHOLD INSECTICIDES,Outdoor,Outdoor,"Anopheles stephensi, Culex quinquefasciatus and Aedes aegypti",3.5,70,70,96
+mup_insecticide-01320,insecticide,HOUSEHOLD INSECTICIDES,Cyphenothrin 07.20 % VP w/w (For use by pest control operator only),Cyphenothrin,American Cockroaches & German Cockroaches,,American Cockroaches & German Cockroaches,,96
+mup_insecticide-01321,insecticide,HOUSEHOLD INSECTICIDES,Cypermethrin 03 % Smoke Generator,Cypermethrin,Ready to use household insecticide.,,Ready to use household insecticide.,,96
+mup_insecticide-01322,insecticide,HOUSEHOLD INSECTICIDES,Cypermethrin 01.00% Dust,Cypermethrin,Ready to use household insecticide.,,Ready to use household insecticide.,,96
+mup_insecticide-01323,insecticide,HOUSEHOLD INSECTICIDES,Cypermethrin 01 % Chalk,Cypermethrin,Ready to use household insecticide.,,Ready to use household insecticide.,,96
+mup_insecticide-01324,insecticide,HOUSEHOLD INSECTICIDES,Cyfluthrin 05 % EW,Cyfluthrin,Ready to use,"Cockroaches, House flies, mosquitoes, in- house. Bed net impregnation",8.0 ml,,96
+mup_insecticide-01325,insecticide,HOUSEHOLD INSECTICIDES,Cyfluthrin 00.025 % + Transfluthrin 00.04 % Aerosol,Cyfluthrin + Transfluthrin,Ready to use,,Ready to use,,96
+mup_insecticide-01326,insecticide,HOUSEHOLD INSECTICIDES,Transfluthrin 1 % w/w + Cypermethrin 0.2 % w/w Spray,Transfluthrin + Cypermethrin,Ready to use house hold,,Ready to use house hold,,96
+mup_insecticide-01327,insecticide,HOUSEHOLD INSECTICIDES,Deltamethrin 1.0% SB (Anti- Insect Enamel) (Insecticidal Paint formulation),Deltamethrin,"Recommended for the control of Cockroaches, Houseflies, Mosquitoes and Ants in houses.",,"Recommended for the control of Cockroaches, Houseflies, Mosquitoes and Ants in houses.",,96
 mup_insecticide-01328,insecticide,HOUSEHOLD INSECTICIDES,Deltamethrin 02.50 % Flow,Deltamethrin,Adult Mosquitoes,"For impregnation of polyester , nylon and cotton bed net",-,,97
 mup_insecticide-01329,insecticide,HOUSEHOLD INSECTICIDES,Deltamethrin 02.50 % WP,Deltamethrin,"Lesser grain borer Rice moth, Saw toothed grain beetle, Red flour beetle, Khapra beetle, Almond moth",Grain and seeds in stacks,-,,97
 mup_insecticide-01330,insecticide,HOUSEHOLD INSECTICIDES,Deltamethrin 02.50 % WP,Deltamethrin,Rice weevil,Grain and seeds in stacks,-,,97
@@ -1344,41 +1344,41 @@ mup_insecticide-01341,insecticide,HOUSEHOLD INSECTICIDES,Deltamethrin 02.50 % + 
 mup_insecticide-01342,insecticide,HOUSEHOLD INSECTICIDES,Deltamethrin 00.02 % + Allethrin 00.13 % w/w,Deltamethrin + Allethrin,Ready to use,,"To control cockroaches, mosquitoes and flies",,98
 mup_insecticide-01343,insecticide,HOUSEHOLD INSECTICIDES,Deltamethrin 00.50 % w/w Chalk,Deltamethrin,Ready to use household insecticide,,"To control Cockroaches, ants and bedbugs",,98
 mup_insecticide-01344,insecticide,HOUSEHOLD INSECTICIDES,D-Trans Allethrin 00.10 % + Permethrin 00.03 % + Imiprothrin 00.02 % Aerosol w/w (all Insect Killer Aerosol),D-Trans Allethrin + Permethrin + Imiprothrin,Ready to use,,"To control cockroaches, mosquitoes and house flies",,98
-mup_insecticide-01345,insecticide,HOUSEHOLD INSECTICIDES,Deltamethrin 01 % RTU,Deltamethrin,Ready to use household insecticide,,To control Cockroaches in house. One litre of insect control of paints sufficient for an area of 22 sq. meters. Two coats of insect control paint are recommended giving 18 hours of drying between the coats.,,99
-mup_insecticide-01346,insecticide,HOUSEHOLD INSECTICIDES,D-Trans Allethrin 02% Mosquito Mat,D-Trans Allethrin,Ready to use household insecticide.,,To control Adult Mosquitoes in house.,,99
-mup_insecticide-01347,insecticide,HOUSEHOLD INSECTICIDES,D-Trans Allethrin 00.10 % w/w Mosquito Coil,D-Trans Allethrin,Ready to use household insecticide.,,To control and repel of Adult Mosquitoes in the house.,,99
-mup_insecticide-01348,insecticide,HOUSEHOLD INSECTICIDES,D-Allethrin 21.97 % w/w Mosquito Mat.,D-Allethrin,Used to control Adult Mosquitoes,,"Open Area like Park, Garden and Farm Houses etc. only.",,99
-mup_insecticide-01349,insecticide,HOUSEHOLD INSECTICIDES,Benzoate 00.10 % w/w Gel,Benzoate,American Cockroach (Periplaneta americana),0.001 g a.i./m2,"Place “Ready to Use Gel Bait” (RB) for use as spot or cracks and crevices treatment in residential institutional, commercial and industrial areas e.g. application at or near harborage or aggregation areas, such as corners, areas where cockroaches forage or crack and crevices, holes, hidden surfaces, any other places where cockroaches are typically known to hide etc. for the control of cockroaches.",,99
-mup_insecticide-01350,insecticide,HOUSEHOLD INSECTICIDES,Benzoate 00.10 % w/w Gel,Benzoate,German Cockroach (Blattella germanica),0.001 g a.i./m2,"Place “Ready to Use Gel Bait” (RB) for use as spot or cracks and crevices treatment in residential institutional, commercial and industrial areas e.g. application at or near harborage or aggregation areas, such as corners, areas where cockroaches forage or crack and crevices, holes, hidden surfaces, any other places where cockroaches are typically known to hide etc. for the control of cockroaches.",,99
-mup_insecticide-01351,insecticide,HOUSEHOLD INSECTICIDES,Fenitrothion 20 % OL,Fenitrothion,Bedbug (Cimex spp.),2,Take 10 ml of BILFOL 20 and dilute in 200 ml of kerosene. Apply spot spray thoroughly in all bed bug infested areas like charpoy furniture etc. taking care that the spray is the directed into cracks and crevices where bedbugs are hiding. 200 ml of spray wash will approx cover 10 m2 it can also be applied with a brush where ever bedbugs occur.,,100
+mup_insecticide-01345,insecticide,HOUSEHOLD INSECTICIDES,Deltamethrin 01 % RTU,Deltamethrin,Ready to use household insecticide,,,,99
+mup_insecticide-01346,insecticide,HOUSEHOLD INSECTICIDES,D-Trans Allethrin 02% Mosquito Mat,D-Trans Allethrin,Ready to use household insecticide.,,,,99
+mup_insecticide-01347,insecticide,HOUSEHOLD INSECTICIDES,D-Trans Allethrin 00.10 % w/w Mosquito Coil,D-Trans Allethrin,Ready to use household insecticide.,,,,99
+mup_insecticide-01348,insecticide,HOUSEHOLD INSECTICIDES,D-Allethrin 21.97 % w/w Mosquito Mat.,D-Allethrin,Used to control Adult Mosquitoes,,,,99
+mup_insecticide-01349,insecticide,HOUSEHOLD INSECTICIDES,Benzoate 00.10 % w/w Gel,Benzoate,American Cockroach (Periplaneta americana),0.001 g a.i./m2,,,99
+mup_insecticide-01350,insecticide,HOUSEHOLD INSECTICIDES,Benzoate 00.10 % w/w Gel,Benzoate,German Cockroach (Blattella germanica),0.001 g a.i./m2,,,99
+mup_insecticide-01351,insecticide,HOUSEHOLD INSECTICIDES,Fenitrothion 20 % OL,Fenitrothion,Bedbug (Cimex spp.),2,10,10,100
 mup_insecticide-01352,insecticide,HOUSEHOLD INSECTICIDES,Fipronil 00.03 % & 0.5 % Gel,Fipronil,Ready to use household insecticide,,Used to control of German & American Cockroaches.,,100
-mup_insecticide-01353,insecticide,HOUSEHOLD INSECTICIDES,Fipronil 00.05 % GEL,Fipronil,House hold,Common name of the pest,Dosage/m 2,,100
-mup_insecticide-01354,insecticide,HOUSEHOLD INSECTICIDES,Fipronil 00.05 % GEL,Fipronil,House hold,"American Cockroach (Periplanata mericana), German cockroach (Blattella germanica)","0.03 g (in a bait gun), 3-4 spot/m2",,100
-mup_insecticide-01355,insecticide,HOUSEHOLD INSECTICIDES,Fipronil 00.05 % GEL,Fipronil,House hold,German cockroach (Blattella germanica),(100 mg spot= approx 5 mm diameter) Low Density – 1 spot /M2 High Density – 2 spots / M2,,100
-mup_insecticide-01356,insecticide,HOUSEHOLD INSECTICIDES,Fipronil 00.05 % GEL,Fipronil,House hold,American Cockroach (Periplanata americana),Low Density – 2 spots /M2 High Density – 3 spots / M2,,100
+mup_insecticide-01353,insecticide,HOUSEHOLD INSECTICIDES,Fipronil 00.05 % GEL,Fipronil,House hold,Common name of the pest,Common name of the pest,,100
+mup_insecticide-01354,insecticide,HOUSEHOLD INSECTICIDES,Fipronil 00.05 % GEL,Fipronil,House hold,"American Cockroach (Periplanata mericana), German cockroach (Blattella germanica)","American Cockroach (Periplanata mericana), German cockroach (Blattella germanica)",,100
+mup_insecticide-01355,insecticide,HOUSEHOLD INSECTICIDES,Fipronil 00.05 % GEL,Fipronil,House hold,German cockroach (Blattella germanica),German cockroach (Blattella germanica),,100
+mup_insecticide-01356,insecticide,HOUSEHOLD INSECTICIDES,Fipronil 00.05 % GEL,Fipronil,House hold,American Cockroach (Periplanata americana),American Cockroach (Periplanata americana),,100
 mup_insecticide-01357,insecticide,HOUSEHOLD INSECTICIDES,Imiprothrin 00.10 % + Cyphenothrin 00.13 % w/w,Imiprothrin + Cyphenothrin,Ready to use,,Used for controlling cockroaches in homes.,,100
 mup_insecticide-01358,insecticide,HOUSEHOLD INSECTICIDES,Imiprothrin 00.70 % + Cypermethrin 00.20 % w/w Aerosol,Imiprothrin + Cypermethrin,Ready to use household insecticides,,Used against Cockroaches.,,100
 mup_insecticide-01359,insecticide,HOUSEHOLD INSECTICIDES,Imiprothrin 00.05 % + Cypermethrin 01 % CL,Imiprothrin + Cypermethrin,Ready to use,,Used for controlling cockroaches in houses.,,100
-mup_insecticide-01360,insecticide,HOUSEHOLD INSECTICIDES,Imidacloprid 00.03 % w/w Gel,Imidacloprid,Species,,Recommended Dose,,101
-mup_insecticide-01361,insecticide,HOUSEHOLD INSECTICIDES,Imidacloprid 00.03 % w/w Gel,Imidacloprid,"Pharaoh ant (Monomorium pharaonis), Small black ant (Monomorium indicum), Crazy ant (Paratrechina longicomis), Ghost ant (Tapinoma melanocephalum)",,Low infestation level (one spot of 200 mg/m2 of infested area). Moderate to high infestation level (one spot of 300 mg/m2 of infested area).,,101
-mup_insecticide-01362,insecticide,HOUSEHOLD INSECTICIDES,Imidacloprid 02.15 % w/w Gel,Imidacloprid,Ready to use household insecticide,,Used to control of German & American Cockroaches,,101
-mup_insecticide-01363,insecticide,HOUSEHOLD INSECTICIDES,Imidacloprid 21 % + Beta-cyfluthrin 10.50 % w/w SC,Imidacloprid + Beta-cyfluthrin,"American Cockroaches, German Cockroaches","Private Houses, Factories, Offices, Market places, Restaurants, Hotels, Shops, Ships, Hospital etc.",Dilute 04 ml of Imidacloprid 21.0% w/w + Beta- cyfluthrin 10.5% w/w SC with 01 L of water. Apply 50 ml of this solution to spray per square meter area or apply 01 L of this solution to cover 20 square meter area.,,101
+mup_insecticide-01360,insecticide,HOUSEHOLD INSECTICIDES,Imidacloprid 00.03 % w/w Gel,Imidacloprid,Species,,,,101
+mup_insecticide-01361,insecticide,HOUSEHOLD INSECTICIDES,Imidacloprid 00.03 % w/w Gel,Imidacloprid,"Pharaoh ant (Monomorium pharaonis), Small black ant (Monomorium indicum), Crazy ant (Paratrechina longicomis), Ghost ant (Tapinoma melanocephalum)",,,,101
+mup_insecticide-01362,insecticide,HOUSEHOLD INSECTICIDES,Imidacloprid 02.15 % w/w Gel,Imidacloprid,Ready to use household insecticide,,,,101
+mup_insecticide-01363,insecticide,HOUSEHOLD INSECTICIDES,Imidacloprid 21 % + Beta-cyfluthrin 10.50 % w/w SC,Imidacloprid + Beta-cyfluthrin,"American Cockroaches, German Cockroaches","Private Houses, Factories, Offices, Market places, Restaurants, Hotels, Shops, Ships, Hospital etc.",,,101
 mup_insecticide-01364,insecticide,HOUSEHOLD INSECTICIDES,Imidacloprid 21 % + Beta-cyfluthrin 10.50 % w/w SC,Imidacloprid + Beta-cyfluthrin,Bed Bug,"Hospitals, Houses, Commercial establishments, Hotels, Dormitories, Old age Homes, Hostels, etc.",,,101
 mup_insecticide-01365,insecticide,HOUSEHOLD INSECTICIDES,Imidacloprid 21 % + Beta-cyfluthrin 10.50 % w/w SC,Imidacloprid + Beta-cyfluthrin,Housefly,"Houses, Factories, Offices, Market places, Restaurants, Hotels, Shops, Ships, Hospital, Poultry, Diaries, Cattle sheds etc",,,101
-mup_insecticide-01366,insecticide,HOUSEHOLD INSECTICIDES,Imidacloprid 21 % + Beta-cyfluthrin 10.50 % w/w SC,Imidacloprid + Beta-cyfluthrin,"Adult Mosquitoes (Aedes sp., Anopheles sp. and Culex sp.)","Houses, factories, offices, market places, restaurants, hotels, shops, ships, hospitals etc.",Dilute 3 to 4 ml of Imidacloprid 21% w/w + Betacyfluthrin 10.5% w/w SC with 1 liter of water. Apply 50 ml of this solution to spray per sq.m. area. Or apply 1 liter of this solution to cover 20 sq.m. area,,101
-mup_insecticide-01367,insecticide,HOUSEHOLD INSECTICIDES,Lambda-cyhalothrin 00.50 % Chalk,Lambda-cyhalothrin,Ready to use household insecticides,,Used to control Cockroaches.,,101
-mup_insecticide-01368,insecticide,HOUSEHOLD INSECTICIDES,Lambda-cyhalothrin 02.43 % CS,Lambda-cyhalothrin,Impregnation of bed nets,10.0,1000 (depending on the type of the,,101
-mup_insecticide-01369,insecticide,HOUSEHOLD INSECTICIDES,Lambda-cyhalothrin 02.43 % CS,Lambda-cyhalothrin,to prevent attack from mosquitoes,,net),,102
-mup_insecticide-01370,insecticide,HOUSEHOLD INSECTICIDES,Lambda-cyhalothrin 02.43 % CS,Lambda-cyhalothrin,"Adult mosquitoes, Adult house flies, Cockroaches",20 - 30 mg/m2,10-15 ml/litres of water to cover 50 m2 area,,102
-mup_insecticide-01371,insecticide,HOUSEHOLD INSECTICIDES,Lambda-cyhalothrin 02.43 % CS,Lambda-cyhalothrin,"Non-porous surfaces – Mosquitoes, House flies & Cockroaches",,Mix 20 ml of product in 1 liter of water & spray the solution uniformly @ 25 ml/m2 on non porous & @ 50 ml/m2 on porous surfaces.,,102
-mup_insecticide-01372,insecticide,HOUSEHOLD INSECTICIDES,Lambda-cyhalothrin 02.43 % CS,Lambda-cyhalothrin,Porous surfaces – Mosquitoes House flies & Cockroaches,,Mix 20 ml of product in 1 liter of water & spray the solution uniformly @ 25 ml/m2 on non porous & @ 50 ml/m2 on porous surfaces.,,102
-mup_insecticide-01373,insecticide,HOUSEHOLD INSECTICIDES,Lambda-cyhalothrin 02.43 % CS,Lambda-cyhalothrin,Cockroaches,50,Dissolve 500 ml of formulated material in 10 litre water to cover 500 square meter area.,,102
-mup_insecticide-01374,insecticide,HOUSEHOLD INSECTICIDES,Lambda-cyhalothrin 02.43 % CS,Lambda-cyhalothrin,"Housefly, Adult mosquitoes",0.2,Dissolve 4 ml of formulated material in 20 litre water to cover 1000 square meter area.,,102
-mup_insecticide-01375,insecticide,HOUSEHOLD INSECTICIDES,Indoor,Indoor,"Anopheles stephensi, Culex quinquefasciatus, Aedes aegypti",0.5,Dissolve 5 ml of formulated material in kerosene to cover 500 square meter area.,,102
-mup_insecticide-01376,insecticide,HOUSEHOLD INSECTICIDES,Outdoor,Outdoor,"Anopheles stephensi, Culex quinquefasciatus, Aedes aegypti",3.5,Dissolve 70 ml Formulation in kerosene to cover 1 hectare area.,,102
-mup_insecticide-01377,insecticide,HOUSEHOLD INSECTICIDES,Outdoor,Outdoor,Houseflies (Musca domestica) Mosquito (Anopheles spp.),0.375 – 0.5 g a. i. per Litre water (15 – 20 mg. a. i. per square meter),"For use as indoor or outdoor as a surface crack and crevice or spot spray treatment in residential, institutional, commercial and industrial areas/establishment s etc.",,103
-mup_insecticide-01378,insecticide,HOUSEHOLD INSECTICIDES,German Cockroaches (Blattella germanica),German Cockroaches,"Anopheles stephensi, Culex quinquefasciatus, Aedes aegypti",0.5,Dissolve 5 ml of formulated material in kerosene to cover 500 square meter area.,,103
-mup_insecticide-01379,insecticide,HOUSEHOLD INSECTICIDES,Outdoor,Outdoor,"Anopheles stephensi, Culex quinquefasciatus, Aedes aegypti",3.5,Dissolve 70 ml Formulation in kerosene to cover 1 hectare area.,,103
+mup_insecticide-01366,insecticide,HOUSEHOLD INSECTICIDES,Imidacloprid 21 % + Beta-cyfluthrin 10.50 % w/w SC,Imidacloprid + Beta-cyfluthrin,"Adult Mosquitoes (Aedes sp., Anopheles sp. and Culex sp.)","Houses, factories, offices, market places, restaurants, hotels, shops, ships, hospitals etc.",,,101
+mup_insecticide-01367,insecticide,HOUSEHOLD INSECTICIDES,Lambda-cyhalothrin 00.50 % Chalk,Lambda-cyhalothrin,Ready to use household insecticides,,,,101
+mup_insecticide-01368,insecticide,HOUSEHOLD INSECTICIDES,Lambda-cyhalothrin 02.43 % CS,Lambda-cyhalothrin,Impregnation of bed nets,10.0,,,101
+mup_insecticide-01369,insecticide,HOUSEHOLD INSECTICIDES,Lambda-cyhalothrin 02.43 % CS,Lambda-cyhalothrin,to prevent attack from mosquitoes,,,,102
+mup_insecticide-01370,insecticide,HOUSEHOLD INSECTICIDES,Lambda-cyhalothrin 02.43 % CS,Lambda-cyhalothrin,"Adult mosquitoes, Adult house flies, Cockroaches",20 - 30 mg/m2,20 - 30 mg/m2,,102
+mup_insecticide-01371,insecticide,HOUSEHOLD INSECTICIDES,Lambda-cyhalothrin 02.43 % CS,Lambda-cyhalothrin,"Non-porous surfaces – Mosquitoes, House flies & Cockroaches",,12.50,,102
+mup_insecticide-01372,insecticide,HOUSEHOLD INSECTICIDES,Lambda-cyhalothrin 02.43 % CS,Lambda-cyhalothrin,Porous surfaces – Mosquitoes House flies & Cockroaches,,25,25,102
+mup_insecticide-01373,insecticide,HOUSEHOLD INSECTICIDES,Lambda-cyhalothrin 02.43 % CS,Lambda-cyhalothrin,Cockroaches,50,1,1,102
+mup_insecticide-01374,insecticide,HOUSEHOLD INSECTICIDES,Lambda-cyhalothrin 02.43 % CS,Lambda-cyhalothrin,"Housefly, Adult mosquitoes",0.2,0.004,,102
+mup_insecticide-01375,insecticide,HOUSEHOLD INSECTICIDES,Indoor,Indoor,"Anopheles stephensi, Culex quinquefasciatus, Aedes aegypti",0.5,0.01,,102
+mup_insecticide-01376,insecticide,HOUSEHOLD INSECTICIDES,Outdoor,Outdoor,"Anopheles stephensi, Culex quinquefasciatus, Aedes aegypti",3.5,70,70,102
+mup_insecticide-01377,insecticide,HOUSEHOLD INSECTICIDES,Outdoor,Outdoor,Houseflies (Musca domestica) Mosquito (Anopheles spp.),0.375 – 0.5 g a. i. per Litre water (15 – 20 mg. a. i. per square meter),0.375 – 0.5 g a. i. per Litre water (15 – 20 mg. a. i. per square meter),,103
+mup_insecticide-01378,insecticide,HOUSEHOLD INSECTICIDES,German Cockroaches (Blattella germanica),German Cockroaches,"Anopheles stephensi, Culex quinquefasciatus, Aedes aegypti",0.5,0.01,,103
+mup_insecticide-01379,insecticide,HOUSEHOLD INSECTICIDES,Outdoor,Outdoor,"Anopheles stephensi, Culex quinquefasciatus, Aedes aegypti",3.5,70,70,103
 mup_insecticide-01380,insecticide,HOUSEHOLD INSECTICIDES,Malathion 02 % House Hold Spray,Malathion,Ready to use,,"To control of Bed, Bugs, Flies, Ants, Gnats, Mosquitoes, Moths and Cockroaches in houses.",,103
 mup_insecticide-01381,insecticide,HOUSEHOLD INSECTICIDES,Metofluthrin 00.005 % (Mosquito Coil)-Min. 07 Hrs. Burning time,Metofluthrin,Ready to use household insecticide.,,To control of mosquitoes in houses.,,103
 mup_insecticide-01382,insecticide,HOUSEHOLD INSECTICIDES,Metofluthrin 00.005 % (Mosquito Coil)-Min.12 Hrs.,Metofluthrin,Ready to use household insecticide.,,To control of mosquitoes in houses.,,103
@@ -1405,22 +1405,22 @@ mup_insecticide-01402,insecticide,HOUSEHOLD INSECTICIDES,Prallethrin 00.50 % w/w
 mup_insecticide-01403,insecticide,HOUSEHOLD INSECTICIDES,Prallethrin 01.20 % Mat,Prallethrin,Ready to use household insecticide.,Used to control of adult mosquitoes.,Used to control of adult mosquitoes.,,105
 mup_insecticide-01404,insecticide,HOUSEHOLD INSECTICIDES,Prallethrin 00.04 % w/w Mosquito Coil,Prallethrin,Ready to use household insecticide.,Used to control of adult mosquitoes.,Used to control of adult mosquitoes.,,105
 mup_insecticide-01405,insecticide,HOUSEHOLD INSECTICIDES,Prallethrin 19 % w/w VP,Prallethrin,Ready to use household insecticide.,Used to control of adult mosquitoes.,Used to control of adult mosquitoes.,,105
-mup_insecticide-01406,insecticide,HOUSEHOLD INSECTICIDES,Prallethrin 02.40 % w/w Liquid Vaporizer,Prallethrin,Ready to use household insecticide.,Used to control of Mosquitoes.,Used to control of Mosquitoes.,,106
-mup_insecticide-01407,insecticide,HOUSEHOLD INSECTICIDES,Prallethrin 02.40 % w/w Liquid Vaporizer,Prallethrin,Renofluthrin 0.025% w/w Mosquito Coil,"Used to control adult mosquitoes of Aedes aegypti, Anopheles stephensi & Culex quinquefasciatus.","Used to control adult mosquitoes of Aedes aegypti, Anopheles stephensi & Culex quinquefasciatus.",,106
-mup_insecticide-01408,insecticide,HOUSEHOLD INSECTICIDES,Prallethrin 02.40 % w/w Liquid Vaporizer,Prallethrin,Renofluthrin 1.0% W/W Incense Stick,"For the control of mosquito species Anopheles stephensi, Aedes aegypti, and Culex quinquqfasciatus under household conditions.","For the control of mosquito species Anopheles stephensi, Aedes aegypti, and Culex quinquqfasciatus under household conditions.",,106
-mup_insecticide-01409,insecticide,HOUSEHOLD INSECTICIDES,Prallethrin 02.40 % w/w Liquid Vaporizer,Prallethrin,Renofluthrin 1.5% W/W Liquid vaporizer,"For the control of mosquito species Anopheles stephensi, Aedes aegypti, and Culex quinquqfasciatus under household conditions.","For the control of mosquito species Anopheles stephensi, Aedes aegypti, and Culex quinquqfasciatus under household conditions.",,106
-mup_insecticide-01410,insecticide,HOUSEHOLD INSECTICIDES,S-Bioallethrin 02.40 % Mosquitoes Mat,S-Bioallethrin,Ready to use household insecticide.,Used to control of adult mosquitoes.,Used to control of adult mosquitoes.,,106
-mup_insecticide-01411,insecticide,HOUSEHOLD INSECTICIDES,Thiamethoxam 00.01 % w/w Gel Bait,Thiamethoxam,Black Carpenter Ants (Camponotus spp.),0.0001 g.a.i. per spot (2-4 spots per square meter),"Locate the ant trails or location where ants are most active. Place” Ready to Use Gel Bait” (RB) for controlling ants for use as spot or cracks and crevices treatment in residential, Institutional, commercial and industrial areas e.g. application at or near harborage or aggregation areas, such as corners areas where ants forage or crack and crevices, holes, hidden surfaces any other places where ants are typically known to hide.",,106
-mup_insecticide-01412,insecticide,HOUSEHOLD INSECTICIDES,Transfluthrin 0.08 % w/w Aerosol,Transfluthrin,Ready to use household insecticide,"Used to control in household Mosquitoes (Aedes aegypti, Culex quinquefasciatus) and Housefly (Musca domestica).","Used to control in household Mosquitoes (Aedes aegypti, Culex quinquefasciatus) and Housefly (Musca domestica).",,106
-mup_insecticide-01413,insecticide,HOUSEHOLD INSECTICIDES,Transfluthrin 0.15 % w/w Mosquito Coil,Transfluthrin,Ready to use household insecticide,To control / repel mosquitoes in houses,To control / repel mosquitoes in houses,,106
-mup_insecticide-01414,insecticide,HOUSEHOLD INSECTICIDES,Transfluthrin 0.75% Mosquito Agarbatti,Transfluthrin,Ready to use household insecticide,Used to control of Adult Mosquitoes.,Used to control of Adult Mosquitoes.,,106
-mup_insecticide-01415,insecticide,HOUSEHOLD INSECTICIDES,Transfluthrin 00.88 % & 01.60 % Liquid Vaporizer,Transfluthrin,Ready to use household insecticide.,Used to control of Adult Mosquitoes and House fly.,Used to control of Adult Mosquitoes and House fly.,,107
-mup_insecticide-01416,insecticide,HOUSEHOLD INSECTICIDES,Transfluthrin 01.60 % Liquid Vaporizer (For 30 Nights (25 ml),Transfluthrin,Ready to use household insecticide.,Used to control of Adult Mosquitoes.,Used to control of Adult Mosquitoes.,,107
-mup_insecticide-01417,insecticide,HOUSEHOLD INSECTICIDES,Transfluthrin 20 % w/w MV Gel,Transfluthrin,Ready to use household insecticide.,Used to control of Mosquitoes in the house.,Used to control of Mosquitoes in the house.,,107
-mup_insecticide-01418,insecticide,HOUSEHOLD INSECTICIDES,Transfluthrin 00.03 % w/w Mosquito Coil,Transfluthrin,Ready to use household insecticide,Used for controlling/repelling of Mosquitoes in the house,Used for controlling/repelling of Mosquitoes in the house,,107
-mup_insecticide-01419,insecticide,HOUSEHOLD INSECTICIDES,Transfluthrin 01.20 % Liquid Vaporizer (For 60 Nights (45 ml) & 90 nights (67 ml.),Transfluthrin,Ready to use household insecticide,Used to control of adult mosquitoes,Used to control of adult mosquitoes,,107
-mup_insecticide-01420,insecticide,HOUSEHOLD INSECTICIDES,Transfluthrin 12 % AE,Transfluthrin,Ready to use household insecticide.,"Used to control/repel mosquitoes (Culex quinquefasciatus, Aedes aegypti) and houseflies (Musca domestica) in the houses (effective for 12 hours)","Used to control/repel mosquitoes (Culex quinquefasciatus, Aedes aegypti) and houseflies (Musca domestica) in the houses (effective for 12 hours)",,107
-mup_insecticide-01421,insecticide,HOUSEHOLD INSECTICIDES,Zinc Phosphide 01 % bait (Household Product),Zinc Phosphide,To be ready to use household insecticide,To control Rats,To control Rats,,107
+mup_insecticide-01406,insecticide,HOUSEHOLD INSECTICIDES,Prallethrin 02.40 % w/w Liquid Vaporizer,Prallethrin,Ready to use household insecticide.,Used to control of Mosquitoes.,,,106
+mup_insecticide-01407,insecticide,HOUSEHOLD INSECTICIDES,Prallethrin 02.40 % w/w Liquid Vaporizer,Prallethrin,Renofluthrin 0.025% w/w Mosquito Coil,"Used to control adult mosquitoes of Aedes aegypti, Anopheles stephensi & Culex quinquefasciatus.",,,106
+mup_insecticide-01408,insecticide,HOUSEHOLD INSECTICIDES,Prallethrin 02.40 % w/w Liquid Vaporizer,Prallethrin,Renofluthrin 1.0% W/W Incense Stick,"For the control of mosquito species Anopheles stephensi, Aedes aegypti, and Culex quinquqfasciatus under household conditions.",,,106
+mup_insecticide-01409,insecticide,HOUSEHOLD INSECTICIDES,Prallethrin 02.40 % w/w Liquid Vaporizer,Prallethrin,Renofluthrin 1.5% W/W Liquid vaporizer,"For the control of mosquito species Anopheles stephensi, Aedes aegypti, and Culex quinquqfasciatus under household conditions.",,,106
+mup_insecticide-01410,insecticide,HOUSEHOLD INSECTICIDES,S-Bioallethrin 02.40 % Mosquitoes Mat,S-Bioallethrin,Ready to use household insecticide.,Used to control of adult mosquitoes.,,,106
+mup_insecticide-01411,insecticide,HOUSEHOLD INSECTICIDES,Thiamethoxam 00.01 % w/w Gel Bait,Thiamethoxam,Black Carpenter Ants (Camponotus spp.),0.0001 g.a.i. per spot (2-4 spots per square meter),,,106
+mup_insecticide-01412,insecticide,HOUSEHOLD INSECTICIDES,Transfluthrin 0.08 % w/w Aerosol,Transfluthrin,Ready to use household insecticide,"Used to control in household Mosquitoes (Aedes aegypti, Culex quinquefasciatus) and Housefly (Musca domestica).",,,106
+mup_insecticide-01413,insecticide,HOUSEHOLD INSECTICIDES,Transfluthrin 0.15 % w/w Mosquito Coil,Transfluthrin,Ready to use household insecticide,To control / repel mosquitoes in houses,,,106
+mup_insecticide-01414,insecticide,HOUSEHOLD INSECTICIDES,Transfluthrin 0.75% Mosquito Agarbatti,Transfluthrin,Ready to use household insecticide,Used to control of Adult Mosquitoes.,,,106
+mup_insecticide-01415,insecticide,HOUSEHOLD INSECTICIDES,Transfluthrin 00.88 % & 01.60 % Liquid Vaporizer,Transfluthrin,Ready to use household insecticide.,Used to control of Adult Mosquitoes and House fly.,,,107
+mup_insecticide-01416,insecticide,HOUSEHOLD INSECTICIDES,Transfluthrin 01.60 % Liquid Vaporizer (For 30 Nights (25 ml),Transfluthrin,Ready to use household insecticide.,Used to control of Adult Mosquitoes.,,,107
+mup_insecticide-01417,insecticide,HOUSEHOLD INSECTICIDES,Transfluthrin 20 % w/w MV Gel,Transfluthrin,Ready to use household insecticide.,Used to control of Mosquitoes in the house.,,,107
+mup_insecticide-01418,insecticide,HOUSEHOLD INSECTICIDES,Transfluthrin 00.03 % w/w Mosquito Coil,Transfluthrin,Ready to use household insecticide,Used for controlling/repelling of Mosquitoes in the house,,,107
+mup_insecticide-01419,insecticide,HOUSEHOLD INSECTICIDES,Transfluthrin 01.20 % Liquid Vaporizer (For 60 Nights (45 ml) & 90 nights (67 ml.),Transfluthrin,Ready to use household insecticide,Used to control of adult mosquitoes,,,107
+mup_insecticide-01420,insecticide,HOUSEHOLD INSECTICIDES,Transfluthrin 12 % AE,Transfluthrin,Ready to use household insecticide.,"Used to control/repel mosquitoes (Culex quinquefasciatus, Aedes aegypti) and houseflies (Musca domestica) in the houses (effective for 12 hours)",,,107
+mup_insecticide-01421,insecticide,HOUSEHOLD INSECTICIDES,Zinc Phosphide 01 % bait (Household Product),Zinc Phosphide,To be ready to use household insecticide,To control Rats,,,107
 mup_insecticide-01422,insecticide,HOUSEHOLD INSECTICIDES,Zinc Phosphide 01 % bait (Household Product),Zinc Phosphide,To be ready to use household insecticide,Hoppers,Adults,,108
 mup_insecticide-01423,insecticide,HOUSEHOLD INSECTICIDES,Zinc Phosphide 01 % bait (Household Product),Zinc Phosphide,1,Chlorpyriphos 20 % & 50 % EC,240,240,108
 mup_insecticide-01424,insecticide,HOUSEHOLD INSECTICIDES,Zinc Phosphide 01 % bait (Household Product),Zinc Phosphide,2,Deltamethrin 2.8 % EC & 1.25 % ULV,12.5,,108
@@ -1807,8 +1807,8 @@ mup_fungicide-00373,fungicide,1. Fungicides single product formulations use,(Str
 mup_fungicide-00374,fungicide,1. Fungicides single product formulations use,(Streptomycin Sulphate 9% + Tetracycline Hydrochloride 1%) SP,Streptomycin Sulphate + Tetracycline Hydrochloride,Apple,Fire blight,-,,31
 mup_fungicide-00375,fungicide,1. Fungicides single product formulations use,(Streptomycin Sulphate 9% + Tetracycline Hydrochloride 1%) SP,Streptomycin Sulphate + Tetracycline Hydrochloride,Beans,Halo blight,-,,31
 mup_fungicide-00376,fungicide,1. Fungicides single product formulations use,(Streptomycin Sulphate 9% + Tetracycline Hydrochloride 1%) SP,Streptomycin Sulphate + Tetracycline Hydrochloride,Citrus,Citrus canker,-,,31
-mup_fungicide-00377,fungicide,1. Fungicides single product formulations use,(Streptomycin Sulphate 9% + Tetracycline Hydrochloride 1%) SP,Streptomycin Sulphate + Tetracycline Hydrochloride,Cotton,"Seedling blight, angular leaf spot or black arm disease",Seed treatment: seed born infection can be eliminated by soaking the seeds in 40 – 5- ppm solution for a period of 2hrs. Spray: Streptocyclin 25-40 ppm to be sprayed trice before flowering. After flowering 20 days after 2nd spray For prevention of accompanying fungal infection use copper fungicide with Streptocyclin,,32
-mup_fungicide-00378,fungicide,1. Fungicides single product formulations use,(Streptomycin Sulphate 9% + Tetracycline Hydrochloride 1%) SP,Streptomycin Sulphate + Tetracycline Hydrochloride,Potato,"Blackleg and soft rot, bacterial brown wilt or ring or The bangle Disease of potato",Seeds treatment: Prior to planting soak potato seed tubers in Streptocyclin 40 to 100 ppm solution for half an hour. Spray: Two to,,32
+mup_fungicide-00377,fungicide,1. Fungicides single product formulations use,(Streptomycin Sulphate 9% + Tetracycline Hydrochloride 1%) SP,Streptomycin Sulphate + Tetracycline Hydrochloride,Cotton,"Seedling blight, angular leaf spot or black arm disease",,,32
+mup_fungicide-00378,fungicide,1. Fungicides single product formulations use,(Streptomycin Sulphate 9% + Tetracycline Hydrochloride 1%) SP,Streptomycin Sulphate + Tetracycline Hydrochloride,Potato,"Blackleg and soft rot, bacterial brown wilt or ring or The bangle Disease of potato",-,,32
 mup_fungicide-00379,fungicide,1. Fungicides single product formulations use,(Streptomycin Sulphate 9% + Tetracycline Hydrochloride 1%) SP,Streptomycin Sulphate + Tetracycline Hydrochloride,Tobacco,Wildfire,-,,33
 mup_fungicide-00380,fungicide,1. Fungicides single product formulations use,(Streptomycin Sulphate 9% + Tetracycline Hydrochloride 1%) SP,Streptomycin Sulphate + Tetracycline Hydrochloride,Paddy (Rice),Bacterial Leaf blight,-,,33
 mup_fungicide-00381,fungicide,1. Fungicides single product formulations use,(Streptomycin Sulphate 9% + Tetracycline Hydrochloride 1%) SP,Streptomycin Sulphate + Tetracycline Hydrochloride,Tomato/Chilli es,Bacterial Leaf spot,-,,34
@@ -1853,9 +1853,9 @@ mup_fungicide-00419,fungicide,1. Fungicides single product formulations use,Sulp
 mup_fungicide-00420,fungicide,1. Fungicides single product formulations use,Tebuconazole 2% DS,Tebuconazole,Wheat,"Loose smut, Flag",,,36
 mup_fungicide-00421,fungicide,1. Fungicides single product formulations use,Tebuconazole 2% DS,Tebuconazole,Groundnut,"Collar rot, Root rot, Stem rot",,,37
 mup_fungicide-00422,fungicide,1. Fungicides single product formulations use,Tebuconazole 5.36% FS,Tebuconazole,Wheat,Loose smut,-,,37
-mup_fungicide-00423,fungicide,1. Fungicides single product formulations use,Tebuconazole 5.4% w/w FS,Tebuconazole,Groundnut,"Collar rot, Stem rot, Wilt",Seed dresser,,37
-mup_fungicide-00424,fungicide,1. Fungicides single product formulations use,Tebuconazole 5.4% w/w FS,Tebuconazole,Chickpea,"Root rot, Wilt",Seed dresser,,37
-mup_fungicide-00425,fungicide,1. Fungicides single product formulations use,Tebuconazole 5.4% w/w FS,Tebuconazole,Wheat,Loose smut & flag smut,Seed dresser,,37
+mup_fungicide-00423,fungicide,1. Fungicides single product formulations use,Tebuconazole 5.4% w/w FS,Tebuconazole,Groundnut,"Collar rot, Stem rot, Wilt",-,,37
+mup_fungicide-00424,fungicide,1. Fungicides single product formulations use,Tebuconazole 5.4% w/w FS,Tebuconazole,Chickpea,"Root rot, Wilt",-,,37
+mup_fungicide-00425,fungicide,1. Fungicides single product formulations use,Tebuconazole 5.4% w/w FS,Tebuconazole,Wheat,Loose smut & flag smut,,,37
 mup_fungicide-00426,fungicide,1. Fungicides single product formulations use,Tebuconazole 25.9%EC,Tebuconazole,Chilli,"Fruit rot, Powdery mildew",5,5,37
 mup_fungicide-00427,fungicide,1. Fungicides single product formulations use,Tebuconazole 25.9%EC,Tebuconazole,Groundnut,Tikka& rust,49,49,37
 mup_fungicide-00428,fungicide,1. Fungicides single product formulations use,Tebuconazole 25.9%EC,Tebuconazole,Rice (Paddy),"Blast, Sheath blight",10,10,37
@@ -2881,7 +2881,7 @@ mup_herbicide-00386,herbicide,,Penoxsulam 0.97% w/w + Butachlor 38.8% w/w SE,Pen
 mup_herbicide-00387,herbicide,,Penoxsulam 1% + Pendimethalin 24% w/w SE,Penoxsulam + Pendimethalin,Rice (Direct seeded Rice),Grasses: Echinochloa colona Sedges: Cyperus iria Broad leaf weeds: Ludwigia parviflora,100,100,69
 mup_herbicide-00388,herbicide,,Penoxsulam 1.02 % + Cyhalofop-butyl 5.1% OD,Penoxsulam + Cyhalofop-butyl,Rice (Direct seeded Rice),Echinochloa colona Echinochloa crusgalli Leptochloa chinesis Eleusine indica Alternanthera sessilis Caesulia axillaris Cyperus spp,60,60,69
 mup_herbicide-00389,herbicide,,Penoxsulam 1.02 % + Cyhalofop-butyl 5.1% OD,Penoxsulam + Cyhalofop-butyl,Rice (Transplanted Rice),Echinochloa colona Echinochloa crusgalli Leptochloa chinesis Caesulia axillaris Cyperus difformis Cyperus spp,60,60,69
-mup_herbicide-00390,herbicide,,Penoxsulam 2% + Oxadiazon 21 % w/w SC,Penoxsulam + Oxadiazon,Paddy (Transplanted rice),"Echinochloa colona, Echinochloa crusgalli, Leptochloa chinensis, Cyperus iria, Cyperus difformis, Sphenoclea zeylanica, Eclipta alba",78 78,7878,69
+mup_herbicide-00390,herbicide,,Penoxsulam 2% + Oxadiazon 21 % w/w SC,Penoxsulam + Oxadiazon,Paddy (Transplanted rice),"Echinochloa colona, Echinochloa crusgalli, Leptochloa chinensis, Cyperus iria, Cyperus difformis, Sphenoclea zeylanica, Eclipta alba",78 78,78,69
 mup_herbicide-00391,herbicide,,Penoxsulam 9.0 % + Pyrazosulfuron Ethyl 6.0 % WDG,Penoxsulam + Pyrazosulfuron Ethyl,Transplanted Rice,"Echinochloa colona, Echinochloa crusgalli, Panicum repens, Ammania baccifera Marsilea quadrifolia, Eclipta alba, Cyperus difformis, Cyperus iria",95,95,70
 mup_herbicide-00392,herbicide,,Penoxsulam 1.2% + Pretilachlor 30.8% w/w SE,Penoxsulam + Pretilachlor,Rice (Transplanted),"Grasses- Echinochloa colona & Leptochloa chinensis, Sedges Cyperus difformis, Broad- leaf weeds Ludwigia parviflora, Eclipta alba & Alternanthera philoxeroides",91,91,70
 mup_herbicide-00393,herbicide,,Penoxsulam 0.2% + Pretilachlor 6% + Pendimethalin 9% w/w GR,Penoxsulam + Pretilachlor + Pendimethalin,Transplanted Rice,"Echinochloa colona, Marsilea quadrifolia, Eclipta alba, Echinochloa crus-galli, Cyperus iria, Cyperus difformis, Ludwigia octovalvis, Scirpus cernuus",86 days,86,70
@@ -2945,106 +2945,99 @@ mup_pgr-00012,pgr,,Chlorpropham 50% HN,Chlorpropham,Potato,Antisprouting agent f
 mup_pgr-00013,pgr,,Chlorpropham 55.37% w/w (624 g/l) HN,Chlorpropham,Potato,Anti-sprouting agent for stocked potatoes under cold storage condition Temp= 10±2°C R.H.= 90±5%,20,20,3
 mup_pgr-00014,pgr,,Chlorpropham 300 g/l EC,Chlorpropham,Potato,Anti-sprouting agent for potatoes in heap storage conditions,Not applicable,,3
 mup_pgr-00015,pgr,,Ethephon 10% Paste,Ethephon,Rubber,,-,,4
-mup_pgr-00016,pgr,,Ethephon 39 % SL,Ethephon,Mango,,5 ml in 10 lit of,,4
-mup_pgr-00017,pgr,,Ethephon 39 % SL,Ethephon,Mango,,water,,4
-mup_pgr-00018,pgr,,Ethephon 39 % SL,Ethephon,Mango,,26 ml in 10 lit of,,4
-mup_pgr-00019,pgr,,Ethephon 39 % SL,Ethephon,Mango,,water,,4
-mup_pgr-00020,pgr,,Ethephon 39 % SL,Ethephon,Mango,,13 ml in 10 lit of,,4
-mup_pgr-00021,pgr,,Ethephon 39 % SL,Ethephon,Pineapple,,2.5 ml in 10 lit of,,4
-mup_pgr-00022,pgr,,Ethephon 39 % SL,Ethephon,Coffee (Arabica),,5 ml in 10 lit of water,,4
-mup_pgr-00023,pgr,,Ethephon 39 % SL,Ethephon,Coffee (Arabica),,water,,4
-mup_pgr-00024,pgr,,Ethephon 39 % SL,Ethephon,Coffee (Robusta),,2.5 ml in 10 lit of water,,4
-mup_pgr-00025,pgr,,Ethephon 39 % SL,Ethephon,Tomato,,65 ml in 10 lit of,,4
-mup_pgr-00026,pgr,,Ethephon 39 % SL,Ethephon,Rubber,,26 ml in 10 lit of,,4
-mup_pgr-00027,pgr,,Ethephon 39 % SL,Ethephon,Pomegranate,,135 days (2-2.5,,4
-mup_pgr-00028,pgr,,Ethephon 39 % SL,Ethephon,Pomegranate,,ml/lit water),,4
-mup_pgr-00029,pgr,,Ethephon 39 % SL,Ethephon,Grape,,2.5 ml in 1 lit of,,4
-mup_pgr-00030,pgr,,Ethephon 39 % SL,Ethephon,Grape,,water,,4
-mup_pgr-00031,pgr,,Ethephon 15% WP,Ethephon,Mango,Mango,NA,,4
-mup_pgr-00032,pgr,,Ethephon 15% WP,Ethephon,Banana,,NA,,4
-mup_pgr-00033,pgr,,Forchlorfenuron 0.1% L (w/v),Forchlorfenuron,Grapes,"Two dipping applications. 1st When size of berry is 3-4 mm diameter and 2nd When size of berry is 6- 7 mm diameter,",60 days,60,5
-mup_pgr-00034,pgr,,Forchlorfenuron 0.12% EC w/w,Forchlorfenuron,Grapes,To enhance the fruit size in seedless grapes single directed spray on berries at 4-6 mm berry size,20,20,5
-mup_pgr-00035,pgr,,Forchlorfenuron 0.12% EC w/w,Forchlorfenuron,Pigeon pea (Tur),Single directed spray at the time of 100% flowering,30 days,30,5
-mup_pgr-00036,pgr,,Gibberellic Acid Technical (90% w/w),Gibberellic Acid Technical,Grape fruit,a) At full bloom (for fruit set)-single spray b) Ist week of May (For June fruit drop) –single spray c) Ist week of October (For pre-harvest drop)-single spray,-,,5
-mup_pgr-00037,pgr,,Gibberellic Acid Technical (90% w/w),Gibberellic Acid Technical,Sweet cherry,When more than 60% buds opened fully.,-,,5
-mup_pgr-00038,pgr,,Gibberellic Acid Technical (90% w/w),Gibberellic Acid Technical,Grapes,Two directed spray Ist at full bloom & 2nd at fruit set stages.,-,,5
-mup_pgr-00039,pgr,,Gibberellic Acid Technical (90% w/w),Gibberellic Acid Technical,Grape (Seedless),Two blanket spray at Ist full bloom & 2nd at post bloom stage.,-,,5
-mup_pgr-00040,pgr,,Gibberellic Acid Technical (90% w/w),Gibberellic Acid Technical,Brinjal,a) seed treatment (dipping) b) When 4 weeks old - weekly spray,- -,,5
-mup_pgr-00041,pgr,,Gibberellic Acid 0.001% L,Gibberellic Acid,Paddy,To increase the yield and quality of the crop produce,,,5
-mup_pgr-00042,pgr,,Gibberellic Acid 0.001% L,Gibberellic Acid,Paddy,Short duration varieties 20- 25DAT Medium duration varieties 30-35 DAT Long duration varieties 40-,-,,5
-mup_pgr-00043,pgr,,Gibberellic Acid 0.001% L,Gibberellic Acid,Sugarcane (Planted crops),a) First spray 40-45 DAP b) Second spray 70-80 DAS,-,,6
-mup_pgr-00044,pgr,,Gibberellic Acid 0.001% L,Gibberellic Acid,Cotton,a) First spray 40-45 DAP b) Second spray: At the time of ball formation,-,,6
-mup_pgr-00045,pgr,,Gibberellic Acid 0.001% L,Gibberellic Acid,Groundnut,a) First spray at flowering (30-35 AS) b) Second spray at the time of flowering,-,,6
-mup_pgr-00046,pgr,,Gibberellic Acid 0.001% L,Gibberellic Acid,Banana,a) First spray 3rd month b) Second spray 5th month Third spray at the time of fruit formation,-,,6
-mup_pgr-00047,pgr,,Gibberellic Acid 0.001% L,Gibberellic Acid,Tomato / Potato / Cabbage / Cauliflower,a) First spray 45 DAS b) Second spray 65 DAS,-,,6
-mup_pgr-00048,pgr,,Gibberellic Acid 0.001% L,Gibberellic Acid,Onion,25-30 days after planting,-,,6
-mup_pgr-00049,pgr,,Gibberellic Acid 0.001% L,Gibberellic Acid,Grapes,a) First spray 30-35 days after pruning b) Second during the match head stage,-,,6
-mup_pgr-00050,pgr,,Gibberellic Acid 0.001% L,Gibberellic Acid,"Brinjal, Bhindi",a) First spray 34 DAP b) Second spray 70 DAP c)Third spray 105 DAP,-,,6
-mup_pgr-00051,pgr,,Gibberellic Acid 0.001% L,Gibberellic Acid,Tea,Five spray at monthly interval,-,,6
-mup_pgr-00052,pgr,,Gibberellic Acid 0.001% L,Gibberellic Acid,Mulberry,First spray: 15-20 days after harvest,-,,6
-mup_pgr-00053,pgr,,Gibberellic Acid 0.1% GR,Gibberellic Acid,Rice,Broadcast (Manual by hand with rubber gloves or through mechanical dispenser) at 15-20 days after transplanting,76,76,6
-mup_pgr-00054,pgr,,Gibberellic Acid 0.186% SP,Gibberellic Acid,Cotton,To improve fiber quality one spray at square formation or early flowering stage,-,,6
-mup_pgr-00055,pgr,,Gibberellic Acid 40% WSG,Gibberellic Acid,Grape,Pre-Bloom Elongation,-,,6
-mup_pgr-00056,pgr,,Gibberellic Acid 40% WSG,Gibberellic Acid,Rice,20-25 Days After Transplanting,,,6
-mup_pgr-00057,pgr,,Gibberellic Acid 40% WSG,Gibberellic Acid,Rice,At Panicle emergence,,,7
-mup_pgr-00058,pgr,,Gibberellic Acid 40% WSG,Gibberellic Acid,Wheat,20-25 Days After sowing,-,,7
-mup_pgr-00059,pgr,,Gibberellic Acid 40% WSG,Gibberellic Acid,Maize,Knee high stage (25-30 DAS),-,,7
-mup_pgr-00060,pgr,,Gibberellic acid 0.45% SL,Gibberellic acid,Apple,Time of application 1. Pink bud stage 2. Pea nut Stage 3. Walnut Stage,24 hours,,7
-mup_pgr-00061,pgr,,Gibberellic acid 20% Tablet,Gibberellic acid,Tomato,"To increase overall growth, vigor, yield and quality of the crop produce",7 days,7,7
-mup_pgr-00062,pgr,,Hydrogen Cyanamide 50% SL (Import),Hydrogen Cyanamide,Grapes,For breaking bud dormancy Single application as spray Just after pruning.,90-120 days,90,7
-mup_pgr-00063,pgr,,Hydrogen Cyanamide 50% SL (Indigenous manufacture),Hydrogen Cyanamide,Grapes,"For breaking dormancy of fruiting buds Just after pruning, single application by swabbing.",120 days,120,7
-mup_pgr-00064,pgr,,Hydrogen Cyanamide 49% AS,Hydrogen Cyanamide,Grapes,"For breaking bud dormancy One directed spray, just after pruning.",110 days,110,7
-mup_pgr-00065,pgr,,Hydrogen Cyanamide 49% AS,Hydrogen Cyanamide,Sugarcane,Dipping of setts,319 days,319,7
-mup_pgr-00066,pgr,,Hydrogen Cyanamide 49% AS,Hydrogen Cyanamide,Apple,For early initiation of bud sprouting and improving the fruit quality and enhance the yield of Apple. One-time single application four weeks prior to expected bloom,188 days,188,7
-mup_pgr-00067,pgr,,Mepiquat chloride 5% AS,Mepiquat chloride,Potato,One spray 45 DAP To restrict the excessive vegetative growth of potato and increasing its yield,60-90 days,60,7
-mup_pgr-00068,pgr,,Mepiquat chloride 5% AS,Mepiquat chloride,Cotton,Single spray at flowering,57,57,7
-mup_pgr-00069,pgr,,Mepiquat chloride 5% AS,Mepiquat chloride,Groundnut,Single spray at flowering stage to control excessive vegetative growth and to increase crop yield in groundnut,60,60,8
-mup_pgr-00070,pgr,,Mepiquat chloride 5% AS,Mepiquat chloride,Chickpea,Single spray at flowering stage to control excessive vegetative growth and to increase crop yield in chickpea,56,56,8
-mup_pgr-00071,pgr,,Mepiquat chloride 5% AS,Mepiquat chloride,Soybean,Single spray at flowering stage to control excessive vegetative growth and to increase crop yield in soybean,54,54,8
-mup_pgr-00072,pgr,,Mepiquat chloride 5% AS,Mepiquat chloride,Brinjal,Single spray at flowering stage to control excessive vegetative growth and to increase crop yield in brinjal,7,7,8
-mup_pgr-00073,pgr,,Mepiquat chloride 5% AS,Mepiquat chloride,Onion,Single spray at flowering stage to control excessive vegetative growth and to increase crop yield in onion,48 (bulb) 7 (green leaves),,8
-mup_pgr-00074,pgr,,Mepiquat chloride 5% AS,Mepiquat chloride,Rice,Sprayed at mid tillering stage. For optimum plant height with more no. of tillers per hill. To enhance panicle length for better quality grain and yield in rice.,39,39,8
-mup_pgr-00075,pgr,,Mepiquat chloride 5% AS,Mepiquat chloride,Wheat,Sprayed at vegetative growth stage/ majority of tillers. For more number of tillers and increase in panicle length. For better quality grains and improved grain and straw yield.,47,47,8
-mup_pgr-00076,pgr,,Mepiquat chloride 5% AS,Mepiquat chloride,Cumin,Sprayed at vegetative growth stage. To reduce plant height and increase the no. of branches. For better quality grains and yield.,45,45,8
-mup_pgr-00077,pgr,,Mepiquat chloride 5% AS,Mepiquat chloride,Okra,Spray at initiation of flowering. To increase,7,7,8
-mup_pgr-00078,pgr,,Nitrobenzene 20% w/w EW,Nitrobenzene,Tomato,Plant Growth Regulator,Zero days,,9
-mup_pgr-00079,pgr,,Nitrobenzene 15% GR,Nitrobenzene,Transplanted Rice,Plant growth regulator,Zero day,,9
-mup_pgr-00080,pgr,,1-Methylcyclopropene 3.3% VP (Vapour Releasing Product),1-Methylcyclopropene,Apple fruit (Under ambient and cold condition),"Applied as soon as possible after harvest, within a maximum of 7 days after harvest on fruits kept at ambient and cold temperature away from source of external ethylene.",1,1,9
-mup_pgr-00081,pgr,,1-methylcyclopropene 0.014% VP,1-methylcyclopropene,Apple,-,2 days,2,9
-mup_pgr-00082,pgr,,"Paclobutrazol 23% w/w (25% w/v) SC (Import Source:- ZENECA Agrochemicals, Fernhurst, Haslemere, Surrey, UK)",Paclobutrazol,Mango,"To reduce the inter node length of new shoots and earlier formation of terminal bud. Favourably, influence the fruit bud production, fruit colour and harvest yield 7-15 yrs old 16-25 yrs old >25 yrs old Application after the harvest of fruits (Any time from July to Oct)",-,,9
-mup_pgr-00083,pgr,,"Paclobutrazol 23% SC (W/W) / (25% W/V) (Import Source:- PGR International Pty. Ltd., 4 Dairy road, Werribee Vic. 3030 Australia)",Paclobutrazol,Mango,"To reduce the inter node length of new shoots and earlier formation of terminal bud. increase fruit bud production, and improve fruit yield texture 16-25 yrs old Application after the harvest of fruits (Any time from July to Oct)",Waiting Period - NIL as the chemical is applied 8 months before harvest of fruits,,10
-mup_pgr-00084,pgr,,Paclobutrazol 23% SC (w/w) / (25% w/v) (Indigenous manufacture),Paclobutrazol,Mango,"To reduce the inter node length of new shoots and earlier formation of terminal bud. Favourably, influence the fruit bud production, fruit colour and harvest yield 7-15 yrs old 16-25 yrs old >25 yrs old Application after the",-,,10
-mup_pgr-00085,pgr,,Paclobutrazol 23% SC (w/w) / (25% w/v) (Indigenous manufacture),Paclobutrazol,Mango,harvest of fruits (Any time from July to Oct),,,11
-mup_pgr-00086,pgr,,Paclobutrazol 23% SC (w/w) / (25% w/v) (Indigenous manufacture),Paclobutrazol,Pomegranate,To induce flowering and enhance yield,83,83,11
-mup_pgr-00087,pgr,,Paclobutrazol 23% SC (w/w) / (25% w/v) (Indigenous manufacture),Paclobutrazol,Apple,To induce flowering and enhance yield,155,155,11
-mup_pgr-00088,pgr,,Paclobutrazol 23% SC (w/w) / (25% w/v) (Indigenous manufacture),Paclobutrazol,Apple,To induce flowering and enhance yield,134,134,11
-mup_pgr-00089,pgr,,Paclobutrazol 23% SC (w/w) / (25% w/v) (Indigenous manufacture),Paclobutrazol,Cotton,"To restrict vegetative growth, prevent shedding of squares/bolls & enhance yield",42,42,12
-mup_pgr-00090,pgr,,Paclobutrazol 23% SC (w/w) / (25% w/v) (Indigenous manufacture),Paclobutrazol,Groundnut,To enhance yield by restricting vegetative growth,70,70,12
-mup_pgr-00091,pgr,,Paclobutrazol 40% SC,Paclobutrazol,Pigeon Pea,Plant growth regulator,48,48,12
-mup_pgr-00092,pgr,,Paclobutrazol 40% SC,Paclobutrazol,Soybean,Plant growth regulator,56,56,12
-mup_pgr-00093,pgr,,Prohexadione-Ca 10% WG,Prohexadione-Ca,Apple,Two split applications: 1st application: at 3-5 leaves/ shoot 2nd application 4 weeks after 1st application,94,94,12
-mup_pgr-00094,pgr,,Sodium Para –Nitrophenolate 0.3% SL,Sodium Para –Nitrophenolate,Cotton,Flower bud initiated stage and fruit set stage,16,16,12
-mup_pgr-00095,pgr,,Sodium Para –Nitrophenolate 0.3% SL,Sodium Para –Nitrophenolate,Tomato,Flowering and fruit stages,7,7,12
-mup_pgr-00096,pgr,,Triacontanol 0.05% EC,Triacontanol,Cotton,"To increase the yield Three sprays at 45, 65 and 85 days after planting",-,,12
-mup_pgr-00097,pgr,,Triacontanol 0.05% EC,Triacontanol,Rice,"Three sprays at 25, 45 and 65 days after transplanting",-,,12
-mup_pgr-00098,pgr,,Triacontanol 0.05% EC,Triacontanol,Chilli,"Three sprays at 25, 45 and 65 days after planting",-,,12
-mup_pgr-00099,pgr,,Triacontanol 0.05% EC,Triacontanol,Tomato,"Three sprays at 25, 45 and 65 days after planting",-,,12
-mup_pgr-00100,pgr,,Triacontanol 0.05% EC,Triacontanol,Groundnut,"Three sprays at 25, 45 and 65 days after planting",-,,12
-mup_pgr-00101,pgr,,Triacontanol 0.05% EC,Triacontanol,Potato,Two sprays at 30 and 45 days after planting,-,,12
-mup_pgr-00102,pgr,,Triacontanol 0.05% w/w min. GR,Triacontanol,Cotton,To increase the yield Broadcast & mix the desired quantity of granules in soil 2-3 days before sowing.,-,,12
-mup_pgr-00103,pgr,,Triacontanol 0.05% w/w min. GR,Triacontanol,Rice,Broadcast & mix the desired quantity of granules,-,,12
-mup_pgr-00104,pgr,,Triacontanol 0.05% w/w min. GR,Triacontanol,Chilli,Broadcast & mix the desired quantity of granules in soil 2-3 days before sowing.,-,,13
-mup_pgr-00105,pgr,,Triacontanol 0.05% w/w min. GR,Triacontanol,Tomato,Broadcast & mix the desired quantity of granules in soil 2-3 days before sowing.,-,,13
-mup_pgr-00106,pgr,,Triacontanol 0.05% w/w min. GR,Triacontanol,Groundnut,Broadcast & mix the desired quantity of granules in soil 2-3 days before sowing.,-,,13
-mup_pgr-00107,pgr,,Triacontanol 0.1% EW,Triacontanol,Cotton,"To increase the yield Three sprays at 45, 65 and 85 days after sowing",-,,13
-mup_pgr-00108,pgr,,Triacontanol 0.1% EW,Triacontanol,Rice,"Three sprays at 25, 45 and 65 days after transplanting",-,,13
-mup_pgr-00109,pgr,,Triacontanol 0.1% EW,Triacontanol,Chilli,"Three sprays at 25, 45 and 65 days after transplanting",-,,13
-mup_pgr-00110,pgr,,Triacontanol 0.1% EW,Triacontanol,Tomato,"Three sprays at 25, 45 and 65 days after transplanting",-,,13
-mup_pgr-00111,pgr,,Triacontanol 0.1% EW,Triacontanol,Groundnut,"Three sprays at 25, 45 and 65 days after sowing",-,,13
-mup_pgr-00112,pgr,,Triacontanol 0.1% EW,Triacontanol,Tea,"Three sprays: 1st spray on mature plants, 2nd spray one month after 1st spray, 3rd spray one month after 2nd spray",-,,13
-mup_pgr-00113,pgr,,Cyclanilide 2.10% w/w +Mepiquat Chloride 8.40% w/w SC,Cyclanilide + Mepiquat Chloride,Cotton,First spray should be applied at square formation stage or after 45-55 days of sowing. 2nd and 3rd spray should be applied at an interval of 15 days.,21,21,13
-mup_pgr-00114,pgr,,Gibberellic acid 1.8% + 6-Benzyladenine 1.8% L,Gibberellic acid + 6-Benzyladenine,Apple,"To increase the yield through enhancement of fruit size and weight, to improve the shape and development of prominent calyx lobes (typiness). To increase lateral bud",-,,13
-mup_pgr-00115,pgr,,Paclobutrazol0.4%+ Propiconazole 0.2% GR,Paclobutrazol + Propiconazole,Rice,Rice blast/ PGR 25 DAYS AFTER PLANTING,-,,14
+mup_pgr-00016,pgr,,Ethephon 39 % SL,Ethephon,Mango,,,,4
+mup_pgr-00017,pgr,,Ethephon 39 % SL,Ethephon,Pineapple,,,,4
+mup_pgr-00018,pgr,,Ethephon 39 % SL,Ethephon,Coffee (Arabica),,,,4
+mup_pgr-00019,pgr,,Ethephon 39 % SL,Ethephon,Coffee (Robusta),,,,4
+mup_pgr-00020,pgr,,Ethephon 39 % SL,Ethephon,Tomato,,,,4
+mup_pgr-00021,pgr,,Ethephon 39 % SL,Ethephon,Rubber,,,,4
+mup_pgr-00022,pgr,,Ethephon 39 % SL,Ethephon,Pomegranate,,,,4
+mup_pgr-00023,pgr,,Ethephon 39 % SL,Ethephon,Grape,,,,4
+mup_pgr-00024,pgr,,Ethephon 15% WP,Ethephon,Mango,Mango,NA,,4
+mup_pgr-00025,pgr,,Ethephon 15% WP,Ethephon,Banana,,NA,,4
+mup_pgr-00026,pgr,,Forchlorfenuron 0.1% L (w/v),Forchlorfenuron,Grapes,"Two dipping applications. 1st When size of berry is 3-4 mm diameter and 2nd When size of berry is 6- 7 mm diameter,",60 days,60,5
+mup_pgr-00027,pgr,,Forchlorfenuron 0.12% EC w/w,Forchlorfenuron,Grapes,To enhance the fruit size in seedless grapes single directed spray on berries at 4-6 mm berry size,20,20,5
+mup_pgr-00028,pgr,,Forchlorfenuron 0.12% EC w/w,Forchlorfenuron,Pigeon pea (Tur),Single directed spray at the time of 100% flowering,30 days,30,5
+mup_pgr-00029,pgr,,Gibberellic Acid Technical (90% w/w),Gibberellic Acid Technical,Grape fruit,a) At full bloom (for fruit set)-single spray b) Ist week of May (For June fruit drop) –single spray c) Ist week of October (For pre-harvest drop)-single spray,-,,5
+mup_pgr-00030,pgr,,Gibberellic Acid Technical (90% w/w),Gibberellic Acid Technical,Sweet cherry,When more than 60% buds opened fully.,-,,5
+mup_pgr-00031,pgr,,Gibberellic Acid Technical (90% w/w),Gibberellic Acid Technical,Grapes,Two directed spray Ist at full bloom & 2nd at fruit set stages.,-,,5
+mup_pgr-00032,pgr,,Gibberellic Acid Technical (90% w/w),Gibberellic Acid Technical,Grape (Seedless),Two blanket spray at Ist full bloom & 2nd at post bloom stage.,-,,5
+mup_pgr-00033,pgr,,Gibberellic Acid Technical (90% w/w),Gibberellic Acid Technical,Brinjal,a) seed treatment (dipping) b) When 4 weeks old - weekly spray,- -,,5
+mup_pgr-00034,pgr,,Gibberellic Acid 0.001% L,Gibberellic Acid,Paddy,To increase the yield and quality of the crop produce,,,5
+mup_pgr-00035,pgr,,Gibberellic Acid 0.001% L,Gibberellic Acid,Paddy,Short duration varieties 20- 25DAT Medium duration varieties 30-35 DAT Long duration varieties 40-,-,,5
+mup_pgr-00036,pgr,,Gibberellic Acid 0.001% L,Gibberellic Acid,Sugarcane (Planted crops),a) First spray 40-45 DAP b) Second spray 70-80 DAS,-,,6
+mup_pgr-00037,pgr,,Gibberellic Acid 0.001% L,Gibberellic Acid,Cotton,a) First spray 40-45 DAP b) Second spray: At the time of ball formation,-,,6
+mup_pgr-00038,pgr,,Gibberellic Acid 0.001% L,Gibberellic Acid,Groundnut,a) First spray at flowering (30-35 AS) b) Second spray at the time of flowering,-,,6
+mup_pgr-00039,pgr,,Gibberellic Acid 0.001% L,Gibberellic Acid,Banana,a) First spray 3rd month b) Second spray 5th month Third spray at the time of fruit formation,-,,6
+mup_pgr-00040,pgr,,Gibberellic Acid 0.001% L,Gibberellic Acid,Tomato / Potato / Cabbage / Cauliflower,a) First spray 45 DAS b) Second spray 65 DAS,-,,6
+mup_pgr-00041,pgr,,Gibberellic Acid 0.001% L,Gibberellic Acid,Onion,25-30 days after planting,-,,6
+mup_pgr-00042,pgr,,Gibberellic Acid 0.001% L,Gibberellic Acid,Grapes,a) First spray 30-35 days after pruning b) Second during the match head stage,-,,6
+mup_pgr-00043,pgr,,Gibberellic Acid 0.001% L,Gibberellic Acid,"Brinjal, Bhindi",a) First spray 34 DAP b) Second spray 70 DAP c)Third spray 105 DAP,-,,6
+mup_pgr-00044,pgr,,Gibberellic Acid 0.001% L,Gibberellic Acid,Tea,Five spray at monthly interval,-,,6
+mup_pgr-00045,pgr,,Gibberellic Acid 0.001% L,Gibberellic Acid,Mulberry,First spray: 15-20 days after harvest,-,,6
+mup_pgr-00046,pgr,,Gibberellic Acid 0.1% GR,Gibberellic Acid,Rice,Broadcast (Manual by hand with rubber gloves or through mechanical dispenser) at 15-20 days after transplanting,76,76,6
+mup_pgr-00047,pgr,,Gibberellic Acid 0.186% SP,Gibberellic Acid,Cotton,To improve fiber quality one spray at square formation or early flowering stage,-,,6
+mup_pgr-00048,pgr,,Gibberellic Acid 40% WSG,Gibberellic Acid,Grape,Pre-Bloom Elongation,-,,6
+mup_pgr-00049,pgr,,Gibberellic Acid 40% WSG,Gibberellic Acid,Rice,20-25 Days After Transplanting,,,6
+mup_pgr-00050,pgr,,Gibberellic Acid 40% WSG,Gibberellic Acid,Rice,At Panicle emergence,,,7
+mup_pgr-00051,pgr,,Gibberellic Acid 40% WSG,Gibberellic Acid,Wheat,20-25 Days After sowing,-,,7
+mup_pgr-00052,pgr,,Gibberellic Acid 40% WSG,Gibberellic Acid,Maize,Knee high stage (25-30 DAS),-,,7
+mup_pgr-00053,pgr,,Gibberellic acid 0.45% SL,Gibberellic acid,Apple,Time of application 1. Pink bud stage 2. Pea nut Stage 3. Walnut Stage,24 hours,,7
+mup_pgr-00054,pgr,,Gibberellic acid 20% Tablet,Gibberellic acid,Tomato,"To increase overall growth, vigor, yield and quality of the crop produce",7 days,7,7
+mup_pgr-00055,pgr,,Hydrogen Cyanamide 50% SL (Import),Hydrogen Cyanamide,Grapes,For breaking bud dormancy Single application as spray Just after pruning.,90-120 days,90,7
+mup_pgr-00056,pgr,,Hydrogen Cyanamide 50% SL (Indigenous manufacture),Hydrogen Cyanamide,Grapes,"For breaking dormancy of fruiting buds Just after pruning, single application by swabbing.",120 days,120,7
+mup_pgr-00057,pgr,,Hydrogen Cyanamide 49% AS,Hydrogen Cyanamide,Grapes,"For breaking bud dormancy One directed spray, just after pruning.",110 days,110,7
+mup_pgr-00058,pgr,,Hydrogen Cyanamide 49% AS,Hydrogen Cyanamide,Sugarcane,Dipping of setts,319 days,319,7
+mup_pgr-00059,pgr,,Hydrogen Cyanamide 49% AS,Hydrogen Cyanamide,Apple,For early initiation of bud sprouting and improving the fruit quality and enhance the yield of Apple. One-time single application four weeks prior to expected bloom,188 days,188,7
+mup_pgr-00060,pgr,,Mepiquat chloride 5% AS,Mepiquat chloride,Potato,One spray 45 DAP To restrict the excessive vegetative growth of potato and increasing its yield,60-90 days,60,7
+mup_pgr-00061,pgr,,Mepiquat chloride 5% AS,Mepiquat chloride,Cotton,Single spray at flowering,57,57,7
+mup_pgr-00062,pgr,,Mepiquat chloride 5% AS,Mepiquat chloride,Groundnut,Single spray at flowering stage to control excessive vegetative growth and to increase crop yield in groundnut,60,60,8
+mup_pgr-00063,pgr,,Mepiquat chloride 5% AS,Mepiquat chloride,Chickpea,Single spray at flowering stage to control excessive vegetative growth and to increase crop yield in chickpea,56,56,8
+mup_pgr-00064,pgr,,Mepiquat chloride 5% AS,Mepiquat chloride,Soybean,Single spray at flowering stage to control excessive vegetative growth and to increase crop yield in soybean,54,54,8
+mup_pgr-00065,pgr,,Mepiquat chloride 5% AS,Mepiquat chloride,Brinjal,Single spray at flowering stage to control excessive vegetative growth and to increase crop yield in brinjal,7,7,8
+mup_pgr-00066,pgr,,Mepiquat chloride 5% AS,Mepiquat chloride,Onion,Single spray at flowering stage to control excessive vegetative growth and to increase crop yield in onion,48 (bulb) 7 (green leaves),,8
+mup_pgr-00067,pgr,,Mepiquat chloride 5% AS,Mepiquat chloride,Rice,Sprayed at mid tillering stage. For optimum plant height with more no. of tillers per hill. To enhance panicle length for better quality grain and yield in rice.,39,39,8
+mup_pgr-00068,pgr,,Mepiquat chloride 5% AS,Mepiquat chloride,Wheat,Sprayed at vegetative growth stage/ majority of tillers. For more number of tillers and increase in panicle length. For better quality grains and improved grain and straw yield.,47,47,8
+mup_pgr-00069,pgr,,Mepiquat chloride 5% AS,Mepiquat chloride,Cumin,Sprayed at vegetative growth stage. To reduce plant height and increase the no. of branches. For better quality grains and yield.,45,45,8
+mup_pgr-00070,pgr,,Mepiquat chloride 5% AS,Mepiquat chloride,Okra,Spray at initiation of flowering. To increase,7,7,8
+mup_pgr-00071,pgr,,Nitrobenzene 20% w/w EW,Nitrobenzene,Tomato,Plant Growth Regulator,Zero days,,9
+mup_pgr-00072,pgr,,Nitrobenzene 15% GR,Nitrobenzene,Transplanted Rice,Plant growth regulator,Zero day,,9
+mup_pgr-00073,pgr,,1-Methylcyclopropene 3.3% VP (Vapour Releasing Product),1-Methylcyclopropene,Apple fruit (Under ambient and cold condition),"Applied as soon as possible after harvest, within a maximum of 7 days after harvest on fruits kept at ambient and cold temperature away from source of external ethylene.",1,1,9
+mup_pgr-00074,pgr,,1-methylcyclopropene 0.014% VP,1-methylcyclopropene,Apple,-,2 days,2,9
+mup_pgr-00075,pgr,,"Paclobutrazol 23% w/w (25% w/v) SC (Import Source:- ZENECA Agrochemicals, Fernhurst, Haslemere, Surrey, UK)",Paclobutrazol,Mango,"To reduce the inter node length of new shoots and earlier formation of terminal bud. Favourably, influence the fruit bud production, fruit colour and harvest yield 7-15 yrs old 16-25 yrs old >25 yrs old Application after the harvest of fruits (Any time from July to Oct)",-,,9
+mup_pgr-00076,pgr,,"Paclobutrazol 23% SC (W/W) / (25% W/V) (Import Source:- PGR International Pty. Ltd., 4 Dairy road, Werribee Vic. 3030 Australia)",Paclobutrazol,Mango,"To reduce the inter node length of new shoots and earlier formation of terminal bud. increase fruit bud production, and improve fruit yield texture 16-25 yrs old Application after the harvest of fruits (Any time from July to Oct)",Make a round furrow about 5 to 10 cms deep at least 30 cm away from the trunk. Mix the recommended dose with about 5- 10 litres of clean water and apply to the furrow. Fill up with soil after application and irrigate once or twice a month subsequently,,10
+mup_pgr-00077,pgr,,Paclobutrazol 23% SC (w/w) / (25% w/v) (Indigenous manufacture),Paclobutrazol,Mango,"To reduce the inter node length of new shoots and earlier formation of terminal bud. Favourably, influence the fruit bud production, fruit colour and harvest yield 7-15 yrs old 16-25 yrs old >25 yrs old Application after the",-,,10
+mup_pgr-00078,pgr,,Paclobutrazol 23% SC (w/w) / (25% w/v) (Indigenous manufacture),Paclobutrazol,Mango,harvest of fruits (Any time from July to Oct),,,11
+mup_pgr-00079,pgr,,Paclobutrazol 23% SC (w/w) / (25% w/v) (Indigenous manufacture),Paclobutrazol,Pomegranate,To induce flowering and enhance yield,83,83,11
+mup_pgr-00080,pgr,,Paclobutrazol 23% SC (w/w) / (25% w/v) (Indigenous manufacture),Paclobutrazol,Apple,To induce flowering and enhance yield,155,155,11
+mup_pgr-00081,pgr,,Paclobutrazol 23% SC (w/w) / (25% w/v) (Indigenous manufacture),Paclobutrazol,Apple,To induce flowering and enhance yield,134,134,11
+mup_pgr-00082,pgr,,Paclobutrazol 23% SC (w/w) / (25% w/v) (Indigenous manufacture),Paclobutrazol,Cotton,"To restrict vegetative growth, prevent shedding of squares/bolls & enhance yield",42,42,12
+mup_pgr-00083,pgr,,Paclobutrazol 23% SC (w/w) / (25% w/v) (Indigenous manufacture),Paclobutrazol,Groundnut,To enhance yield by restricting vegetative growth,70,70,12
+mup_pgr-00084,pgr,,Paclobutrazol 40% SC,Paclobutrazol,Pigeon Pea,Plant growth regulator,48,48,12
+mup_pgr-00085,pgr,,Paclobutrazol 40% SC,Paclobutrazol,Soybean,Plant growth regulator,56,56,12
+mup_pgr-00086,pgr,,Prohexadione-Ca 10% WG,Prohexadione-Ca,Apple,Two split applications: 1st application: at 3-5 leaves/ shoot 2nd application 4 weeks after 1st application,94,94,12
+mup_pgr-00087,pgr,,Sodium Para –Nitrophenolate 0.3% SL,Sodium Para –Nitrophenolate,Cotton,Flower bud initiated stage and fruit set stage,16,16,12
+mup_pgr-00088,pgr,,Sodium Para –Nitrophenolate 0.3% SL,Sodium Para –Nitrophenolate,Tomato,Flowering and fruit stages,7,7,12
+mup_pgr-00089,pgr,,Triacontanol 0.05% EC,Triacontanol,Cotton,"To increase the yield Three sprays at 45, 65 and 85 days after planting",-,,12
+mup_pgr-00090,pgr,,Triacontanol 0.05% EC,Triacontanol,Rice,"Three sprays at 25, 45 and 65 days after transplanting",-,,12
+mup_pgr-00091,pgr,,Triacontanol 0.05% EC,Triacontanol,Chilli,"Three sprays at 25, 45 and 65 days after planting",-,,12
+mup_pgr-00092,pgr,,Triacontanol 0.05% EC,Triacontanol,Tomato,"Three sprays at 25, 45 and 65 days after planting",-,,12
+mup_pgr-00093,pgr,,Triacontanol 0.05% EC,Triacontanol,Groundnut,"Three sprays at 25, 45 and 65 days after planting",-,,12
+mup_pgr-00094,pgr,,Triacontanol 0.05% EC,Triacontanol,Potato,Two sprays at 30 and 45 days after planting,-,,12
+mup_pgr-00095,pgr,,Triacontanol 0.05% w/w min. GR,Triacontanol,Cotton,To increase the yield Broadcast & mix the desired quantity of granules in soil 2-3 days before sowing.,-,,12
+mup_pgr-00096,pgr,,Triacontanol 0.05% w/w min. GR,Triacontanol,Rice,Broadcast & mix the desired quantity of granules,-,,12
+mup_pgr-00097,pgr,,Triacontanol 0.05% w/w min. GR,Triacontanol,Chilli,Broadcast & mix the desired quantity of granules in soil 2-3 days before sowing.,-,,13
+mup_pgr-00098,pgr,,Triacontanol 0.05% w/w min. GR,Triacontanol,Tomato,Broadcast & mix the desired quantity of granules in soil 2-3 days before sowing.,-,,13
+mup_pgr-00099,pgr,,Triacontanol 0.05% w/w min. GR,Triacontanol,Groundnut,Broadcast & mix the desired quantity of granules in soil 2-3 days before sowing.,-,,13
+mup_pgr-00100,pgr,,Triacontanol 0.1% EW,Triacontanol,Cotton,"To increase the yield Three sprays at 45, 65 and 85 days after sowing",-,,13
+mup_pgr-00101,pgr,,Triacontanol 0.1% EW,Triacontanol,Rice,"Three sprays at 25, 45 and 65 days after transplanting",-,,13
+mup_pgr-00102,pgr,,Triacontanol 0.1% EW,Triacontanol,Chilli,"Three sprays at 25, 45 and 65 days after transplanting",-,,13
+mup_pgr-00103,pgr,,Triacontanol 0.1% EW,Triacontanol,Tomato,"Three sprays at 25, 45 and 65 days after transplanting",-,,13
+mup_pgr-00104,pgr,,Triacontanol 0.1% EW,Triacontanol,Groundnut,"Three sprays at 25, 45 and 65 days after sowing",-,,13
+mup_pgr-00105,pgr,,Triacontanol 0.1% EW,Triacontanol,Tea,"Three sprays: 1st spray on mature plants, 2nd spray one month after 1st spray, 3rd spray one month after 2nd spray",-,,13
+mup_pgr-00106,pgr,,Cyclanilide 2.10% w/w +Mepiquat Chloride 8.40% w/w SC,Cyclanilide + Mepiquat Chloride,Cotton,First spray should be applied at square formation stage or after 45-55 days of sowing. 2nd and 3rd spray should be applied at an interval of 15 days.,21,21,13
+mup_pgr-00107,pgr,,Gibberellic acid 1.8% + 6-Benzyladenine 1.8% L,Gibberellic acid + 6-Benzyladenine,Apple,"To increase the yield through enhancement of fruit size and weight, to improve the shape and development of prominent calyx lobes (typiness). To increase lateral bud",-,,13
+mup_pgr-00108,pgr,,Paclobutrazol0.4%+ Propiconazole 0.2% GR,Paclobutrazol + Propiconazole,Rice,Rice blast/ PGR 25 DAYS AFTER PLANTING,-,,14
 mup_bio_insecticide-00000,bio_insecticide,1. MAJOR USES OF BIO-INSECTICIDES,Azadirachtin 0.15% EC w/w Min. Neem Seed Kernel Based,Azadirachtin,Cotton,"White fly, Bollworms",05,5,2
 mup_bio_insecticide-00001,bio_insecticide,1. MAJOR USES OF BIO-INSECTICIDES,Azadirachtin 0.15% EC w/w Min. Neem Seed Kernel Based,Azadirachtin,Rice (Paddy),"Thrips, Stem borer, Brown plant hopper, Leaf folder",05,5,2
 mup_bio_insecticide-00002,bio_insecticide,1. MAJOR USES OF BIO-INSECTICIDES,Azadirachtin 00.30% EC (3000 PPM) Min. Neem Seed Kernel Based,Azadirachtin,Cotton,American bollworm,05,5,2
@@ -3134,19 +3127,19 @@ mup_bio_insecticide-00085,bio_insecticide,1. MAJOR USES OF BIO-INSECTICIDES,"Met
 mup_bio_insecticide-00086,bio_insecticide,1. MAJOR USES OF BIO-INSECTICIDES,"Metarhizium anisopliae 1.5% A.S. (CFU count: 1x10^8 /ml Min.) Strain-AMMFAMA1, NCMR Accession number MCC 0578",Metarhizium anisopliae,Okra,"Jassid, Aphid and White fly",12 hrs,,9
 mup_bio_insecticide-00087,bio_insecticide,1. MAJOR USES OF BIO-INSECTICIDES,"Metarhizium anisopliae 10% GR (CFU count 1 X 108 /gm. min.) Strain BCRL– Me, Accession No. ITCC 6911",Metarhizium anisopliae,Potato,White grub,NA,,9
 mup_bio_insecticide-00088,bio_insecticide,1. MAJOR USES OF BIO-INSECTICIDES,"Pseudomonas fluorescens 1.0% WP (Strain No. IIHR-PF-2, Accession No. ITCC- B0034)",Pseudomonas fluorescens,Tomato,Root-knot nematodes (Meloidogyne spp.),Treat the seed with Pseudomonas fluorescens 1.0% WP @ 20 gm/kg of seeds & treat the nursery beds with the Pseudomonas fluorescens 1.0% WP @ 50 gm/sq.m and apply Pseudomonas fluorescens 1.0% WP @ 5 kg/ha enriched FYM* @ 5 tons/ha to the soil before transplanting.,,9
-mup_bio_insecticide-00089,bio_insecticide,1. MAJOR USES OF BIO-INSECTICIDES,"Pseudomonas fluorescens 1.0% WP (Strain No. IIHR-PF-2, Accession No. ITCC- B0034)",Pseudomonas fluorescens,Brinjal,Root-knot nematodes (Meloidogyne spp.),Treat the seed with Pseudomonas fluorescens 1.0% WP @ 20 gm/kg of seeds & treat the nursery beds with the Pseudomonas fluorescens 1.0% WP @ 50 gm/sq.m and apply Pseudomonas fluorescens 1.0% WP (@ 5 kg/ha enriched FYM* @ 5 tons/ha to the soil before transplanting.,,10
-mup_bio_insecticide-00090,bio_insecticide,1. MAJOR USES OF BIO-INSECTICIDES,"Pseudomonas fluorescens 1.0% WP (Strain No. IIHR-PF-2, Accession No. ITCC- B0034)",Pseudomonas fluorescens,Carrot,Root-knot nematodes (Meloidogyne spp.),Treat the seed with Pseudomonas fluorescens 1.0% WP @ 20 gm/kg of seeds & treat the nursery beds with the Pseudomonas fluorescens 1.0% WP @ 50gm/sq.m and apply Pseudomonas fluorescens 1.0% WP (@ 5 kg/ha enriched FYM* @ 5 tons/ha to the soil before transplanting.,,10
-mup_bio_insecticide-00091,bio_insecticide,1. MAJOR USES OF BIO-INSECTICIDES,"Pseudomonas fluorescens 1.0% WP (Strain No. IIHR-PF-2, Accession No. ITCC- B0034)",Pseudomonas fluorescens,Okra,Root-knot nematodes (Meloidogyne spp.),Treat the seed with Pseudomonas fluorescens 1.0% WP @ 20 gm/kg of seeds & treat the nursery beds with the Pseudomonas fluorescens 1.0% WP @ 50gm/sq.m and apply Pseudomonas fluorescens 1.0% WP @ 5 kg/ha enriched FYM* @ 5 tons/ha to the soil before transplanting.,,10
-mup_bio_insecticide-00092,bio_insecticide,1. MAJOR USES OF BIO-INSECTICIDES,Trichoderma harzianum 1.0% WP (Strain No. IIHR-TH-2 Accessions No. ITCC 6888),Trichoderma harzianum,Tomato,Root-knot nematodes (Meloidogyne incognita),Treat the seeds with Trichoderma harzianum 1.0% WP @ 20 gm/kg of seeds & nursery beds with the Trichoderma harzianum 1.0% WP @ 50 gm/sq.m and also apply Trichoderma harzianum 1.0% WP (@ 5 kg/ha enriched FYM* @ 5 tons/ha to the soil before transplanting.,,10
-mup_bio_insecticide-00093,bio_insecticide,1. MAJOR USES OF BIO-INSECTICIDES,Trichoderma harzianum 1.0% WP (Strain No. IIHR-TH-2 Accessions No. ITCC 6888),Trichoderma harzianum,Brinjal,Root-knot nematodes (Meloidogyne incognita),Treat the seeds with Trichoderma harzianum 1.0% WP @ 20 gm/kg of seeds & nursery beds with the Trichoderma harzianum 1.0% WP @ 50 gm/sq.m and also apply Trichoderma harzianum 1.0% WP (@ 5 kg/ha enriched FYM* @ 5 tons/ha to the soil before transplanting.,,10
-mup_bio_insecticide-00094,bio_insecticide,1. MAJOR USES OF BIO-INSECTICIDES,Trichoderma harzianum 1.0% WP (Strain No. IIHR-TH-2 Accessions No. ITCC 6888),Trichoderma harzianum,Carrot,Root-knot nematodes (Meloidogyne incognita),Treat the seeds with Trichoderma harzianum 1.0% WP @ 20 gm/kg of seeds and apply Trichoderma harzianum 1.0% WP (@ 5 kg/ha enriched FYM* @ 5 tons/ha to the soil before sowing.,,10
-mup_bio_insecticide-00095,bio_insecticide,1. MAJOR USES OF BIO-INSECTICIDES,Trichoderma harzianum 1.0% WP (Strain No. IIHR-TH-2 Accessions No. ITCC 6888),Trichoderma harzianum,Okra,Root-knot nematodes (Meloidogyne,Treat the seeds with Trichoderma harzianum 1.0%,,10
-mup_bio_insecticide-00096,bio_insecticide,1. MAJOR USES OF BIO-INSECTICIDES,Trichoderma harzianum 1.0% WP (Strain No. IIHR-TH-2 Accessions No. ITCC 6888),Trichoderma harzianum,Okra,incognita),WP @ 20 gm/kg of seeds and apply Trichoderma harzianum 1.0% WP (@ 5 kg/ha enriched FYM* @ 5 tons/ha to the soil before sowing.,,10
-mup_bio_insecticide-00097,bio_insecticide,1. MAJOR USES OF BIO-INSECTICIDES,Trichoderma harzianum 1.0% WP (Strain No. IIHR-TH-2 Accessions No. ITCC 6888),Trichoderma harzianum,Gerbera,Meloidogyne incognita,Apply the Nemastin @ 50 gm/sq.m at the time of planting,,10
-mup_bio_insecticide-00098,bio_insecticide,1. MAJOR USES OF BIO-INSECTICIDES,Trichoderma harzianum 1.0% WP (Strain No. IIHR-TH-2 Accessions No. ITCC 6888),Trichoderma harzianum,Carnations,Meloidogyne incognita,Apply the Nemastin @ 50 gm/sq.m at the time of planting,,10
-mup_bio_insecticide-00099,bio_insecticide,1. MAJOR USES OF BIO-INSECTICIDES,Trichoderma harzianum 1.0% WP (Strain No. IIHR-TH-2 Accessions No. ITCC 6888),Trichoderma harzianum,Tuberose,Meloidogyne incognita,Apply 2 Kg Nemastin 1% Wp mixed in 2 tones of FYM per acre to the soil before planting,,10
-mup_bio_insecticide-00100,bio_insecticide,1. MAJOR USES OF BIO-INSECTICIDES,Trichoderma harzianum 1.0% WP (Strain No. IIHR-TH-2 Accessions No. ITCC 6888),Trichoderma harzianum,Banana,Meloidogyne incognita,Apply 2 Kg Nemastin enriched FYM @ 2 Kg/pant at the time of planting and at an interval of 3 months after planting for a period of one year,,10
-mup_bio_insecticide-00101,bio_insecticide,1. MAJOR USES OF BIO-INSECTICIDES,Trichoderma harzianum 1.0% WP (Strain No. IIHR-TH-2 Accessions No. ITCC 6888),Trichoderma harzianum,Acid lime,Citrus nematodes,Apply 2 Kg Nemastin enriched FYM @ 2 Kg/pant at the time of,,10
+mup_bio_insecticide-00089,bio_insecticide,1. MAJOR USES OF BIO-INSECTICIDES,"Pseudomonas fluorescens 1.0% WP (Strain No. IIHR-PF-2, Accession No. ITCC- B0034)",Pseudomonas fluorescens,Brinjal,Root-knot nematodes (Meloidogyne spp.),,,10
+mup_bio_insecticide-00090,bio_insecticide,1. MAJOR USES OF BIO-INSECTICIDES,"Pseudomonas fluorescens 1.0% WP (Strain No. IIHR-PF-2, Accession No. ITCC- B0034)",Pseudomonas fluorescens,Carrot,Root-knot nematodes (Meloidogyne spp.),,,10
+mup_bio_insecticide-00091,bio_insecticide,1. MAJOR USES OF BIO-INSECTICIDES,"Pseudomonas fluorescens 1.0% WP (Strain No. IIHR-PF-2, Accession No. ITCC- B0034)",Pseudomonas fluorescens,Okra,Root-knot nematodes (Meloidogyne spp.),,,10
+mup_bio_insecticide-00092,bio_insecticide,1. MAJOR USES OF BIO-INSECTICIDES,Trichoderma harzianum 1.0% WP (Strain No. IIHR-TH-2 Accessions No. ITCC 6888),Trichoderma harzianum,Tomato,Root-knot nematodes (Meloidogyne incognita),,,10
+mup_bio_insecticide-00093,bio_insecticide,1. MAJOR USES OF BIO-INSECTICIDES,Trichoderma harzianum 1.0% WP (Strain No. IIHR-TH-2 Accessions No. ITCC 6888),Trichoderma harzianum,Brinjal,Root-knot nematodes (Meloidogyne incognita),,,10
+mup_bio_insecticide-00094,bio_insecticide,1. MAJOR USES OF BIO-INSECTICIDES,Trichoderma harzianum 1.0% WP (Strain No. IIHR-TH-2 Accessions No. ITCC 6888),Trichoderma harzianum,Carrot,Root-knot nematodes (Meloidogyne incognita),,,10
+mup_bio_insecticide-00095,bio_insecticide,1. MAJOR USES OF BIO-INSECTICIDES,Trichoderma harzianum 1.0% WP (Strain No. IIHR-TH-2 Accessions No. ITCC 6888),Trichoderma harzianum,Okra,Root-knot nematodes (Meloidogyne,,,10
+mup_bio_insecticide-00096,bio_insecticide,1. MAJOR USES OF BIO-INSECTICIDES,Trichoderma harzianum 1.0% WP (Strain No. IIHR-TH-2 Accessions No. ITCC 6888),Trichoderma harzianum,Okra,incognita),,,10
+mup_bio_insecticide-00097,bio_insecticide,1. MAJOR USES OF BIO-INSECTICIDES,Trichoderma harzianum 1.0% WP (Strain No. IIHR-TH-2 Accessions No. ITCC 6888),Trichoderma harzianum,Gerbera,Meloidogyne incognita,,,10
+mup_bio_insecticide-00098,bio_insecticide,1. MAJOR USES OF BIO-INSECTICIDES,Trichoderma harzianum 1.0% WP (Strain No. IIHR-TH-2 Accessions No. ITCC 6888),Trichoderma harzianum,Carnations,Meloidogyne incognita,,,10
+mup_bio_insecticide-00099,bio_insecticide,1. MAJOR USES OF BIO-INSECTICIDES,Trichoderma harzianum 1.0% WP (Strain No. IIHR-TH-2 Accessions No. ITCC 6888),Trichoderma harzianum,Tuberose,Meloidogyne incognita,,,10
+mup_bio_insecticide-00100,bio_insecticide,1. MAJOR USES OF BIO-INSECTICIDES,Trichoderma harzianum 1.0% WP (Strain No. IIHR-TH-2 Accessions No. ITCC 6888),Trichoderma harzianum,Banana,Meloidogyne incognita,,,10
+mup_bio_insecticide-00101,bio_insecticide,1. MAJOR USES OF BIO-INSECTICIDES,Trichoderma harzianum 1.0% WP (Strain No. IIHR-TH-2 Accessions No. ITCC 6888),Trichoderma harzianum,Acid lime,Citrus nematodes,,,10
 mup_bio_insecticide-00102,bio_insecticide,1. MAJOR USES OF BIO-INSECTICIDES,Trichoderma harzianum 1.0% WP (Strain No. IIHR-TH-2 Accessions No. ITCC 6888),Trichoderma harzianum,Acid lime,(Tylenchulus semipenetrans),planting and at an interval of 3 months after planting for a period of one year,,11
 mup_bio_insecticide-00103,bio_insecticide,1. MAJOR USES OF BIO-INSECTICIDES,Trichoderma harzianum 1.0% WP (Strain No. IIHR-TH-2 Accessions No. ITCC 6888),Trichoderma harzianum,Papaya,Meloidogyne spp. Reniform Nematodes (Rotelenchulus reniformis),Apply 2 Kg Nemastin enriched FYM @ 2 Kg/pant at the time of planting and at an interval of 3 months after planting for a period of one year,,11
 mup_bio_insecticide-00104,bio_insecticide,1. MAJOR USES OF BIO-INSECTICIDES,PB Rope L,PB Rope L,Cotton,Pink bollworm (Pectinophora gossypiella),NA,,11
@@ -3255,9 +3248,9 @@ mup_bio_fungicide-00014,bio_fungicide,1. Major uses of Bio-Fungicides,Bacillus s
 mup_bio_fungicide-00015,bio_fungicide,1. Major uses of Bio-Fungicides,"Pseudomonas fluorescens 2.0% AS (Strain No. IPL/PS-01, Accession No. MTCC 5727)",Pseudomonas fluorescens,Paddy,Bacterial leaf blight(Xanthomonas oryzae pv. oryzae),NIL,,3
 mup_bio_fungicide-00016,bio_fungicide,1. Major uses of Bio-Fungicides,"Pseudomonas fluorescens 2.0% AS (Strain No. IPL/PS-01, Accession No. MTCC 5727)",Pseudomonas fluorescens,Paddy,,NIL,,4
 mup_bio_fungicide-00017,bio_fungicide,1. Major uses of Bio-Fungicides,"Bacillus subtilis 2.0% AS (Strain No. IPL/BS-09, Accession No. MTCC 5728)",Bacillus subtilis,Paddy,Bacterial leaf blight(Xanthomonas oryzae pv. oryzae),NIL NIL,,4
-mup_bio_fungicide-00018,bio_fungicide,1. Major uses of Bio-Fungicides,Bacillus subtilis 1.50% AS ( MTCC Accession no. 5786),Bacillus subtilis,Grapes,Powdery mildew (Erysiphe necator),Bacillus subtilis 1.50% AS is applied as foliar spray and soil spray @ 2 ml/litre of water. The product has to be used with activator provided. Shake the bottle well. Mix the contents of Bacillus subtilis 1.50% AS activator bottles with Bacillus subtilis 1.50% AS in a clean vessel. For 1 Ltr packing add 10 g activator (2 bottles of 5 g each). Mix thoroughly and spray. The product can be applied at 15 days interval. Thorough coverage is essential for optimum result.,,5
-mup_bio_fungicide-00019,bio_fungicide,1. Major uses of Bio-Fungicides,Pseudomonas fluorescens 0.5% WP (TNAU Strain Accession No. ITCC BE 0005),Pseudomonas fluorescens,Groundnut,Late leaf spot,Seed Treatment: Mix the required quantity of seeds with the required quantity of Pseudomonas fluorescens 0.5% WP formulation and ensure uniform coating. Shade dry and sow the seeds,,5
-mup_bio_fungicide-00020,bio_fungicide,1. Major uses of Bio-Fungicides,Pseudomonas fluorescens 0.5% WP (TNAU Strain Accession No. ITCC BE 0005),Pseudomonas fluorescens,Groundnut,-,Soil Treatment: 01 kg of Pseudomonas fluorescens 0.5% WP spread uniformly over 1 hectare of land,,5
+mup_bio_fungicide-00018,bio_fungicide,1. Major uses of Bio-Fungicides,Bacillus subtilis 1.50% AS ( MTCC Accession no. 5786),Bacillus subtilis,Grapes,Powdery mildew (Erysiphe necator),,,5
+mup_bio_fungicide-00019,bio_fungicide,1. Major uses of Bio-Fungicides,Pseudomonas fluorescens 0.5% WP (TNAU Strain Accession No. ITCC BE 0005),Pseudomonas fluorescens,Groundnut,Late leaf spot,-,,5
+mup_bio_fungicide-00020,bio_fungicide,1. Major uses of Bio-Fungicides,Pseudomonas fluorescens 0.5% WP (TNAU Strain Accession No. ITCC BE 0005),Pseudomonas fluorescens,Groundnut,-,-,,5
 mup_bio_fungicide-00021,bio_fungicide,1. Major uses of Bio-Fungicides,Pseudomonas fluorescens 0.5% WP (TNAU Strain Accession No. ITCC BE 0005),Pseudomonas fluorescens,Rice,Leaf and neck blast (Pyriculari a oryzae),Nil,,6
 mup_bio_fungicide-00022,bio_fungicide,1. Major uses of Bio-Fungicides,Pseudomonas fluorescens 0.5% WP (TNAU Strain Accession No. ITCC BE 0005),Pseudomonas fluorescens,Rice,-,-,,6
 mup_bio_fungicide-00023,bio_fungicide,1. Major uses of Bio-Fungicides,Pseudomonas fluorescens 0.5% WP (TNAU Strain Accession No. ITCC BE 0005),Pseudomonas fluorescens,Rice,-,-,,6
@@ -3292,29 +3285,29 @@ mup_bio_fungicide-00051,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderm
 mup_bio_fungicide-00052,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP,Trichoderma viride,"Pulses (Cowpea, Mung bean, Urdbean)",Root rot,Nil,,10
 mup_bio_fungicide-00053,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP,Trichoderma viride,Chilli,Damping off,Nil,,10
 mup_bio_fungicide-00054,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 0.5% WP,Trichoderma viride,Tomato,Wilt (Fusarium oxysporum),-,,10
-mup_bio_fungicide-00055,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.50% WP (T Stanes Tv-1 Strain Accession No. MTCC 5170),Trichoderma viride,Groundnut,Seedling wilt,"Seed Treatment: Mix required quantity of seeds with the required quantity of Trichoderma viride1.50% WP and ensure uniform coating, shade dry and sow. Soil Application: Mix 2.5 kg Trichoderma viride1.50% with 100 kg of properly decomposed farmyard manure and spread uniformly over a hectare of land.",,11
-mup_bio_fungicide-00056,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.50% WP (T Stanes Tv-1 Strain Accession No. MTCC 5170),Trichoderma viride,Wheat,Loose smut,"Seed Treatment: Mix required quantity of seeds with the required quantity of Trichoderma viride1.50% WP and ensure uniform coating, shade dry and sow.",,11
-mup_bio_fungicide-00057,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.50% WP (T Stanes Tv-1 Strain Accession No. MTCC 5170),Trichoderma viride,Chilli,Root wilt,"Seed Treatment: Mix required quantity of seeds with the required quantity of Trichoderma viride1.50% WP and ensure uniform coating, shade dry and sow.",,11
+mup_bio_fungicide-00055,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.50% WP (T Stanes Tv-1 Strain Accession No. MTCC 5170),Trichoderma viride,Groundnut,Seedling wilt,-,,11
+mup_bio_fungicide-00056,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.50% WP (T Stanes Tv-1 Strain Accession No. MTCC 5170),Trichoderma viride,Wheat,Loose smut,-,,11
+mup_bio_fungicide-00057,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.50% WP (T Stanes Tv-1 Strain Accession No. MTCC 5170),Trichoderma viride,Chilli,Root wilt,,,11
 mup_bio_fungicide-00058,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.50% WP (T Stanes Tv-1 Strain Accession No. MTCC 5170),Trichoderma viride,Chilli,,Seedling dip treatment: Dip roots of the seedlings for 20 minutes at the time of transplanting. Soil Application:Mix 3.0 kg Trichoderma viride1.50% with 100 kg of properly decomposed farmyard manure and spread uniformly over a hectare of land at the time of crop transplanting and at the time of flowering.,,12
 mup_bio_fungicide-00059,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP (TNAU Strain Accession No. ITCC 6914),Trichoderma viride,Cowpea,Root Rot,Nil,,12
 mup_bio_fungicide-00060,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP (TNAU Strain Accession No. ITCC 6914),Trichoderma viride,Cowpea,,Nil,,12
 mup_bio_fungicide-00061,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP with 62.5 kg FYM and broadcast uniformly over a hectare of land and irrigate the field immediately,Trichoderma viride,Chili seedlings,Damping off (Pythium aphanidermatu m),Nil,,13
 mup_bio_fungicide-00062,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP with 62.5 kg FYM and broadcast uniformly over a hectare of land and irrigate the field immediately,Trichoderma viride,Urd bean,Root rot (Macrophomina phaseolina),Nil,,13
 mup_bio_fungicide-00063,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP with 62.5 kg FYM and broadcast uniformly over a hectare of land and irrigate the field immediately,Trichoderma viride,Pigeon pea,Root rot (Macrophomina phaseolina),Nil,,13
-mup_bio_fungicide-00064,bio_fungicide,1. Major uses of Bio-Fungicides,"Trichoderma viride 1.0% WP (Strain T-14 in house isolate of M/s Indore Biotech Inputs & Research (P) Ltd., Indore)",Trichoderma viride,Chickpea,Wilt (Fusarium oxysporum),,,14
-mup_bio_fungicide-00065,bio_fungicide,1. Major uses of Bio-Fungicides,"Trichoderma viride 1.0% WP (Strain T-14 in house isolate of M/s Indore Biotech Inputs & Research (P) Ltd., Indore)",Trichoderma viride,Paddy,Sheath blight (Rhizoctoni asolani),,,14
-mup_bio_fungicide-00066,bio_fungicide,1. Major uses of Bio-Fungicides,"Trichoderma viride 1.5% LF (Strain No. TV-1, Accession No. MTCC 5170)",Trichoderma viride,Tomato,Root wilt (Fusarium oxysporum f.sp.,Dilution in water-,,14
-mup_bio_fungicide-00067,bio_fungicide,1. Major uses of Bio-Fungicides,"Trichoderma viride 1.5% LF (Strain No. TV-1, Accession No. MTCC 5170)",Trichoderma viride,Tomato,lycopersici),500 liter/ha,,15
+mup_bio_fungicide-00064,bio_fungicide,1. Major uses of Bio-Fungicides,"Trichoderma viride 1.0% WP (Strain T-14 in house isolate of M/s Indore Biotech Inputs & Research (P) Ltd., Indore)",Trichoderma viride,Chickpea,Wilt (Fusarium oxysporum),-,,14
+mup_bio_fungicide-00065,bio_fungicide,1. Major uses of Bio-Fungicides,"Trichoderma viride 1.0% WP (Strain T-14 in house isolate of M/s Indore Biotech Inputs & Research (P) Ltd., Indore)",Trichoderma viride,Paddy,Sheath blight (Rhizoctoni asolani),-,,14
+mup_bio_fungicide-00066,bio_fungicide,1. Major uses of Bio-Fungicides,"Trichoderma viride 1.5% LF (Strain No. TV-1, Accession No. MTCC 5170)",Trichoderma viride,Tomato,Root wilt (Fusarium oxysporum f.sp.,-,,14
+mup_bio_fungicide-00067,bio_fungicide,1. Major uses of Bio-Fungicides,"Trichoderma viride 1.5% LF (Strain No. TV-1, Accession No. MTCC 5170)",Trichoderma viride,Tomato,lycopersici),,,15
 mup_bio_fungicide-00068,bio_fungicide,1. Major uses of Bio-Fungicides,"Trichoderma viride 1.5% WP (Strain No. IIHR-TV-5, Accession No. ITCC 6889)",Trichoderma viride,Tomato,Wilt (Fusarium oxysporum),Treat the seed with Trichoderma viride1.5% WP @ 20 gm/kg of seeds & treat the nursery beds with the Trichoderma viride 1.5% WP @ 50 gm/sq.m and apply Trichoderma viride 1.5% WP @ 5 kg/ha enriched FYM* @ 5 tons/ha to the soil before transplanting.,,15
 mup_bio_fungicide-00069,bio_fungicide,1. Major uses of Bio-Fungicides,"Trichoderma viride 1.5% WP (Strain No. IIHR-TV-5, Accession No. ITCC 6889)",Trichoderma viride,Brinjal,Wilt (Fusarium solani),Treat the seed with Trichoderma viride 1.5% WP @ 20 gm/kg of seeds & treat the nursery beds with the Trichoderma viride 1.5% WP @ 50 gm/sq.m and apply Trichoderma viride 1.5% WP @ 5 kg/ha enriched FYM*@5tons/ha to the soil before transplanting.,,15
 mup_bio_fungicide-00070,bio_fungicide,1. Major uses of Bio-Fungicides,"Trichoderma viride 1.5% WP (Strain No. IIHR-TV-5, Accession No. ITCC 6889)",Trichoderma viride,Carrot,Root rot (Sclerotium rolfsii),Treat the seed with Trichoderma viride 1.5% WP @ 20 gm/kg of seeds and apply Trichoderma viride 1.5% WP @ 5 kg/ha enriched FYM* @ 5 tons/ha to the soil before sowing.,,15
 mup_bio_fungicide-00071,bio_fungicide,1. Major uses of Bio-Fungicides,"Trichoderma viride 1.5% WP (Strain No. IIHR-TV-5, Accession No. ITCC 6889)",Trichoderma viride,Okra,Wilt (Fusarium oxysporum ),Treat the seed with Trichoderma viride 1.5% WP @ 20 gm/kg of seeds and apply Trichoderma viride 1.5% WP @ 5 kg/ha enriched FYM* @ 5 tons/ha to the soil before sowing.,,15
-mup_bio_fungicide-00072,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP(IPL/VT/101),Trichoderma viride,Cauliflower r,Stalk rot (Sclerotinia sclerotiorum),"Seed Treatment: Make a thin paste of required quantity of Trichoderma viride 1.0% WP with minimum volume of water and coat the seeds uniformly, shade dry the seeds just before sowing",,15
-mup_bio_fungicide-00073,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP(IPL/VT/101),Trichoderma viride,Cauliflower r,-,Soil Treatment: Mix 2.5 kg of,,15
-mup_bio_fungicide-00074,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP with 62.5 kg FYM and broadcast uniformly over a hectare of land and irrigate the field immediately,Trichoderma viride,Brinjal,"Root Rot/ Wilt/ Damping off (Rhizoctonia bataticola, Sclerotium rolfsii, Fusarium oxysporum, Rhizoctonia solani)","Seed Treatment: Make a thin paste of required quantity of Trichoderma viride 1.0% WP with minimum volume of water and coat the seeds uniformly, shade dry the seeds just before sowing",,16
-mup_bio_fungicide-00075,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP with 62.5 kg FYM and broadcast uniformly over a hectare of land and irrigate the field immediately,Trichoderma viride,Brinjal,-,Nursery Treatment: Mix 250 gm of Trichoderma viride 1.0% WP in 50 litres of water and drench the soil in 400 sq.m area,,16
-mup_bio_fungicide-00076,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP with 62.5 kg FYM and broadcast uniformly over a hectare of land and irrigate the field immediately,Trichoderma viride,Brinjal,-,Seedling Root dip Treatment: Mix 10 gm of Trichoderma viride 1.0% WP in one liter of water and dip the Brinjal seedling root for 15 minutes,,16
-mup_bio_fungicide-00077,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP with 62.5 kg FYM and broadcast uniformly over a hectare of land and irrigate the field immediately,Trichoderma viride,Brinjal,-,Soil Treatment: Mix 2.5 kg of Trichoderma viride 1.0% WP with 62.5 kg FYM and broadcast,,16
+mup_bio_fungicide-00072,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP(IPL/VT/101),Trichoderma viride,Cauliflower r,Stalk rot (Sclerotinia sclerotiorum),-,,15
+mup_bio_fungicide-00073,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP(IPL/VT/101),Trichoderma viride,Cauliflower r,-,-,,15
+mup_bio_fungicide-00074,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP with 62.5 kg FYM and broadcast uniformly over a hectare of land and irrigate the field immediately,Trichoderma viride,Brinjal,"Root Rot/ Wilt/ Damping off (Rhizoctonia bataticola, Sclerotium rolfsii, Fusarium oxysporum, Rhizoctonia solani)",-,,16
+mup_bio_fungicide-00075,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP with 62.5 kg FYM and broadcast uniformly over a hectare of land and irrigate the field immediately,Trichoderma viride,Brinjal,-,-,,16
+mup_bio_fungicide-00076,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP with 62.5 kg FYM and broadcast uniformly over a hectare of land and irrigate the field immediately,Trichoderma viride,Brinjal,-,-,,16
+mup_bio_fungicide-00077,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP with 62.5 kg FYM and broadcast uniformly over a hectare of land and irrigate the field immediately,Trichoderma viride,Brinjal,-,-,,16
 mup_bio_fungicide-00078,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP with 62.5 kg FYM and broadcast uniformly over a hectare of land and irrigate the field immediately,Trichoderma viride,Cabbage,Root rot/Collar rot (Rhizoctonia solani),,,17
 mup_bio_fungicide-00079,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP with 62.5 kg FYM and broadcast uniformly over a hectare of land and irrigate the field immediately,Trichoderma viride,Cabbage,-,,,17
 mup_bio_fungicide-00080,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP,Trichoderma viride,Tomato,"Seedling wilt (Fusarium oxysporum), Damping off (Pythium aphanidermatum, Rhizoctonia solani)",-,,17

@@ -19,19 +19,21 @@ from lmc.mup import _page_rows
 
 SERIAL = re.compile(r"^(\d+)\.?\s*(.*)$")
 SUB = re.compile(r"^\(([a-z])\)\s*(.+)$")
-PAIR = re.compile(r"([A-Za-z][A-Za-z ,()]*?)\s*-?\s*(\d+(?:\.\d+)?)")   # hyphen optional: "other food grains 1.5"
+PAIR = re.compile(r"([A-Za-z][A-Za-z ,()&]*?)\s*-?\s*(\d+(?:\.\d+)?)")  # hyphen optional: "other food grains 1.5"
 NUMBER = re.compile(r"\s*(\d+(?:\.\d+)?)")
 
 
 def expand_compound(food: str, raw: str) -> list[tuple[str, float | None]]:
     """One (food, mg/kg) per food named in an MRL cell; a plain cell gives [(food, value)]."""
+    raw = re.sub(r"(\d)\s*\.\s*(\d)", r"\1.\2", raw)          # '0. 4' is 0.4
     text = re.sub(r"(\d)\s*and\b", r"\1 and", raw)
     pairs = PAIR.findall(text)
     if pairs:
         out = []
-        for name, val in pairs:
-            name = re.sub(r"^(?:and|,)\s+", "", name.strip(" ,")).strip()
-            out.append((name, float(val)))
+        for names, val in pairs:
+            names = re.sub(r"^(?:and|,)\s+", "", names.strip(" ,")).strip()
+            for name in names.split("&"):                       # 'other fruits & other vegetables 15'
+                out.append((name.strip(" ,"), float(val)))
         return out
     m = NUMBER.match(raw)
     return [(food, float(m.group(1)) if m else None)]
@@ -78,7 +80,18 @@ def parse_mrl_table(pdf: Path) -> pd.DataFrame:
                 raw_rows.append({"pesticide_raw": name, "pesticide_parent_raw": parent, "food": f"{food_pending} {c[2]}".strip(), "mrl_raw": c[3],
                                  "pdf_page": pg})
                 food_pending = ""
-    # names that wrap continue after their first food row: take the fullest form of each pesticide's name
+    # a name that wraps onto the next row or page is first seen in part: give each row the fullest form of its name
+    # (a shorter name of the same parent that is a prefix of a longer one is the same entry)
+    by_parent: dict[str, list[str]] = {}
+    for r in raw_rows:
+        by_parent.setdefault(r["pesticide_parent_raw"], [])
+        if r["pesticide_raw"] not in by_parent[r["pesticide_parent_raw"]]:
+            by_parent[r["pesticide_parent_raw"]].append(r["pesticide_raw"])
+    for r in raw_rows:
+        longer = [n for n in by_parent[r["pesticide_parent_raw"]] if n != r["pesticide_raw"] and
+                  n.startswith(r["pesticide_raw"])]
+        if longer:
+            r["pesticide_raw"] = max(longer, key=len)
     out = []
     for r in raw_rows:
         items = expand_compound(r["food"], r["mrl_raw"])

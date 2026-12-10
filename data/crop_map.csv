@@ -10,8 +10,8 @@ name_raw,crop_key,stratum,groups,processed_covers,codex_code,codex_group,source
 6,unresolved,non_food,,,,,parse artefact: no crop named (header/continuation/serial-number cell); excluded
 7,unresolved,non_food,,,,,parse artefact: no crop named (header/continuation/serial-number cell); excluded
 8,unresolved,non_food,,,,,parse artefact: no crop named (header/continuation/serial-number cell); excluded
-Acid Lime,acid lime,field_crop,group:fruits;group:other fruits;group:fruits and vegetables,,,,exact
-Acid lime,acid lime,field_crop,group:fruits;group:other fruits;group:fruits and vegetables,,,,exact
+Acid Lime,acid lime,field_crop,group:fruits;group:other fruits;group:fruits and vegetables;group:citrus,,,,exact
+Acid lime,acid lime,field_crop,group:fruits;group:other fruits;group:fruits and vegetables;group:citrus,,,,exact
 Adult Mosquito,public health,non_food,,,,,public-health: mosquito/vector control
 Adult Mosquitoes,public health,non_food,,,,,public-health: mosquito/vector control
 "Adult Mosquitoes (Aedes sp., Anopheles sp. and Culex sp.)",public health,non_food,,,,,public-health: mosquito/vector control
@@ -41,7 +41,7 @@ Aquatic Weeds,aquatic weeds,non_food,,,,,non-food: aquatic weeds/waterways
 Aquatic Weeds Non crop area,aquatic weeds,non_food,,,,,non-food: aquatic weeds/waterways
 "Aquatic weed control Water ways Canals, Ponds Etc.",aquatic weeds,non_food,,,,,non-food: aquatic weeds/waterways
 Area and Breeding (Habitat),mosquito breeding habitat,non_food,,,,,public-health: larviciding of water bodies/containers
-Areca nut,areca nut,field_crop,,,,,exact
+Areca nut,areca nut,field_crop,group:nuts,,,,exact
 Bajra,pearl millet,field_crop,group:food grains;group:other food grains;group:food grains except rice,,,,local name for pearl millet
 Banana,banana,field_crop,group:fruits;group:other fruits;group:fruits and vegetables,,,,exact
 Banana (whole),banana,field_crop,group:fruits;group:other fruits;group:fruits and vegetables,,,,exact
@@ -64,10 +64,10 @@ Bitter gourd,bitter gourd,field_crop,group:vegetables;group:other vegetables;gro
 Bittergourd,bitter gourd,field_crop,group:vegetables;group:other vegetables;group:fruits and vegetables,,,,exact
 Black Carpenter Ants (Camponotus spp.),public health/household,non_food,,,,,public-health/household section
 Black Gram,black gram,field_crop,group:food grains;group:other food grains;group:food grains except rice,,,,local name for black gram (urd)
-Black Pepper,black pepper,field_crop,,,,,exact
+Black Pepper,black pepper,field_crop,group:spices,,,,exact
 Black gram,black gram,field_crop,group:food grains;group:other food grains;group:food grains except rice,,,,local name for black gram (urd)
 Black gram seed,black gram,field_crop,group:food grains;group:other food grains;group:food grains except rice,,,,local name for black gram (urd)
-Black pepper,black pepper,field_crop,,,,,exact
+Black pepper,black pepper,field_crop,group:spices,,,,exact
 Blackgram,black gram,field_crop,group:food grains;group:other food grains;group:food grains except rice,,,,local name for black gram (urd)
 Bottle Gourd,bottle gourd,field_crop,group:vegetables;group:other vegetables;group:fruits and vegetables,,,,exact
 Bottle gourd,bottle gourd,field_crop,group:vegetables;group:other vegetables;group:fruits and vegetables,,,,exact
@@ -80,10 +80,10 @@ Cabbage & Cauliflower,cabbage;cauliflower,field_crop,group:vegetables;group:othe
 "Cabbage/ Cauliflower, Tomato, Brinjal, Chillies, Beans, Ornamental",cabbage;cauliflower;tomato;brinjal;chilli;bean,field_crop,group:vegetables;group:other vegetables;group:fruits and vegetables,,,,"several commodities (ornamental part non-food, dropped)"
 Capsicum,capsicum,field_crop,group:vegetables;group:other vegetables;group:fruits and vegetables,,,,exact
 Carbonated Water,carbonated water,processed_food,,no,,,"processed beverage, no crop"
-Cardamom,cardamom,field_crop,,,,,exact
+Cardamom,cardamom,field_crop,group:spices,,,,exact
 Carnations,ornamental,non_food,,,,,non-food: ornamental/flower
 Carrot,carrot,field_crop,group:vegetables;group:other vegetables;group:fruits and vegetables,,,,exact
-Cashew,cashew,field_crop,group:dry fruits,,,,exact
+Cashew,cashew,field_crop,group:dry fruits;group:nuts,,,,exact
 Caster,castor,non_food,,,,,non-food: castor seed/oil not an edible food (industrial/medicinal oil)
 Castor,castor,non_food,,,,,non-food: castor seed/oil not an edible food (industrial/medicinal oil)
 Cauliflower,cauliflower,field_crop,group:vegetables;group:other vegetables;group:fruits and vegetables,,,,exact
@@ -110,14 +110,14 @@ Chillies,chilli,field_crop,group:vegetables;group:other vegetables;group:fruits 
 Chillies & Okra,chilli;okra,field_crop,group:vegetables;group:other vegetables;group:fruits and vegetables,,,,several commodities
 Chillies (soil drench),chilli,field_crop,group:vegetables;group:other vegetables;group:fruits and vegetables,,,,exact (fresh chilli)
 Chilly,chilli,field_crop,group:vegetables;group:other vegetables;group:fruits and vegetables,,,,exact (fresh chilli)
-Citrus,citrus,field_crop,group:fruits;group:other fruits;group:fruits and vegetables,,,,"exact (citrus, unspecified)"
-Citrus (Acid Lime),acid lime,field_crop,group:fruits;group:other fruits;group:fruits and vegetables,,,,exact
-Citrus (Orange),mandarin,field_crop,group:fruits;group:other fruits;group:fruits and vegetables,,,,FSSAI 'Citrus (Orange)' read as Indian orange = mandarin (distinct from Sweet Orange)
-Citrus (Soil drench),citrus,field_crop,group:fruits;group:other fruits;group:fruits and vegetables,,,,"exact (citrus, unspecified)"
-Citrus (Sweet Orange),sweet orange,field_crop,group:fruits;group:other fruits;group:fruits and vegetables,,,,exact
-Citrus (sweet orange),sweet orange,field_crop,group:fruits;group:other fruits;group:fruits and vegetables,,,,exact
-Citrus fruits,citrus,field_crop,group:fruits;group:other fruits;group:fruits and vegetables,,,,"exact (citrus, unspecified)"
-"Citrus, Rubber, Paddy (Rice), Tea, Vegetables",citrus;rice;tea;group:vegetables,field_crop,group:fruits;group:other fruits;group:fruits and vegetables;group:food grains;group:other food grains;group:vegetables;group:other vegetables,,,,"several commodities (rubber part non-food, dropped)"
+Citrus,group:citrus,field_crop,group:fruits;group:other fruits;group:fruits and vegetables,,,,"exact (citrus, unspecified); group-like key (final review, 10 Dec 2026)"
+Citrus (Acid Lime),acid lime,field_crop,group:fruits;group:other fruits;group:fruits and vegetables;group:citrus,,,,exact
+Citrus (Orange),mandarin,field_crop,group:fruits;group:other fruits;group:fruits and vegetables;group:citrus,,,,FSSAI 'Citrus (Orange)' read as Indian orange = mandarin (distinct from Sweet Orange)
+Citrus (Soil drench),group:citrus,field_crop,group:fruits;group:other fruits;group:fruits and vegetables,,,,"exact (citrus, unspecified); group-like key (final review, 10 Dec 2026)"
+Citrus (Sweet Orange),sweet orange,field_crop,group:fruits;group:other fruits;group:fruits and vegetables;group:citrus,,,,exact
+Citrus (sweet orange),sweet orange,field_crop,group:fruits;group:other fruits;group:fruits and vegetables;group:citrus,,,,exact
+Citrus fruits,group:citrus,field_crop,group:fruits;group:other fruits;group:fruits and vegetables,,,,"exact (citrus, unspecified); group-like key (final review, 10 Dec 2026)"
+"Citrus, Rubber, Paddy (Rice), Tea, Vegetables",group:citrus;rice;tea;group:vegetables,field_crop,group:fruits;group:other fruits;group:fruits and vegetables;group:food grains;group:other food grains;group:vegetables;group:other vegetables,,,,"several commodities (rubber part non-food, dropped); group-like key (final review, 10 Dec 2026)"
 Clean surface water,clean water containers,non_food,,,,,public-health: larviciding of domestic water containers
 "Clean water containers, plastic barrels, cement tanks, barrels, earthen pots, plastic overhead tanks, and plastic containers",clean water containers,non_food,,,,,public-health: larviciding of domestic water containers
 Clean water/Domestic containers,clean water containers,non_food,,,,,public-health: larviciding of domestic water containers
@@ -166,7 +166,7 @@ Cucumber and Squash,cucumber;squash,field_crop,group:vegetables;group:other vege
 Cucurbits,cucurbits,field_crop,group:vegetables;group:other vegetables;group:fruits and vegetables,,,,label crop-group claim (cucurbit vegetables); not an FSSAI group
 Culex,public health,non_food,,,,,public-health: mosquito/vector control
 Culex species,public health,non_food,,,,,public-health: mosquito/vector control
-Cumin,cumin,field_crop,,,,,exact
+Cumin,cumin,field_crop,group:spices,,,,exact
 Cumin & Coriander,cumin;coriander,field_crop,,,,,several commodities
 Cyclops Sp,public health/household,non_food,,,,,public-health/household section
 Direct Seeded Rice,rice,field_crop,group:food grains;group:other food grains,,,,"rice/paddy (incl. direct-seeded, transplanted, nursery, herbicide-tolerant variants)"
@@ -213,8 +213,8 @@ Gerbera,ornamental,non_food,,,,,non-food: ornamental/flower
 German Cockroach (Blattella germanica),public health/household,non_food,,,,,public-health/household section
 Gherkin,gherkin,field_crop,group:vegetables;group:other vegetables;group:fruits and vegetables,,,,exact
 Gherkins,gherkin,field_crop,group:vegetables;group:other vegetables;group:fruits and vegetables,,,,exact
-Ginger,ginger,field_crop,,,,,exact
-Ginger (Soil drench),ginger,field_crop,,,,,exact
+Ginger,ginger,field_crop,group:spices,,,,exact
+Ginger (Soil drench),ginger,field_crop,group:spices,,,,exact
 Godown fumigation,group:food grains,stored_product,group:food grains;group:other food grains;group:food grains except rice,,,,stored commodity: godown fumigation of stored grain (grain pests named)
 "Godowns, Residential Premises, Public halls",rodent control site,non_food,,,,,"non-food: rodenticide site/pest description, no crop named"
 Gram,chickpea,field_crop,group:food grains;group:other food grains;group:food grains except rice,,,,local name for chickpea (Bengal gram/gram)
@@ -274,8 +274,8 @@ Maize,maize,field_crop,group:food grains;group:other food grains;group:food grai
 Maize (Post-emergence directed inter row application at 2-3 leaf stage of weeds),maize,field_crop,group:food grains;group:other food grains;group:food grains except rice,,,,exact
 Maize [pre-plant (minimum tillage) before sowing],maize,field_crop,group:food grains;group:other food grains;group:food grains except rice,,,,exact
 Maize cob (kernels),maize,field_crop,group:food grains;group:other food grains;group:food grains except rice,,,,FSSAI wording: corn = maize
-Mandarin,mandarin,field_crop,group:fruits;group:other fruits;group:fruits and vegetables,,,,exact
-Mandarins,mandarin,field_crop,group:fruits;group:other fruits;group:fruits and vegetables,,,,exact
+Mandarin,mandarin,field_crop,group:fruits;group:other fruits;group:fruits and vegetables;group:citrus,,,,exact
+Mandarins,mandarin,field_crop,group:fruits;group:other fruits;group:fruits and vegetables;group:citrus,,,,exact
 Mango,mango,field_crop,group:fruits;group:other fruits;group:fruits and vegetables,,,,exact
 Meat & Poultry,meat;poultry,animal_food,,,,,several commodities
 Meat and Meat products,meat,animal_food,,,,,FSSAI wording
@@ -292,7 +292,7 @@ Milled food grains,group:food grains,processed_food,,no,,,milled food grains
 Milled food grains except rice,group:food grains except rice,processed_food,,no,,,milled food grains except rice
 "Milled products: De-oiled cakes, Rice bran",group:oil seeds;rice,stored_product,group:oil seeds;group:food grains;group:other food grains,,,,stored commodity: de-oiled cakes and rice bran
 Milled wheat grains,wheat,processed_food,,no,,,milled wheat / wheat flour
-"Millets, pulses, dry fruits, nuts, spices & oilseeds (Air tight cover or godowns)",group:food grains;group:dry fruits;nuts;spices;group:oil seeds,stored_product,group:food grains;group:other food grains;group:food grains except rice;group:dry fruits;group:oil seeds,,,,"stored commodity, several commodities (millets and pulses = food grains)"
+"Millets, pulses, dry fruits, nuts, spices & oilseeds (Air tight cover or godowns)",group:food grains;group:dry fruits;group:nuts;group:spices;group:oil seeds,stored_product,group:food grains;group:other food grains;group:food grains except rice;group:dry fruits;group:oil seeds,,,,"stored commodity, several commodities (millets and pulses = food grains); group-like key (final review, 10 Dec 2026)"
 Moong,green gram,field_crop,group:food grains;group:other food grains;group:food grains except rice,,,,local name for green gram (moong)
 Mosquito,public health/household,non_food,,,,,public-health/household section
 Mosquito breeding surface,public health/household,non_food,,,,,public-health/household section
@@ -333,14 +333,14 @@ Oilseeds,group:oil seeds,broad_group,,,,,FSSAI group term
 Okra,okra,field_crop,group:vegetables;group:other vegetables;group:fruits and vegetables,,,,local name for okra (bhindi)
 Okra (Bhindi),okra,field_crop,group:vegetables;group:other vegetables;group:fruits and vegetables,,,,local name for okra (bhindi)
 Okra (seed treatment),okra,field_crop,group:vegetables;group:other vegetables;group:fruits and vegetables,,,,local name for okra (bhindi)
-Okra and leafy vegetables,okra;leafy vegetables,field_crop,group:vegetables;group:other vegetables;group:fruits and vegetables,,,,several commodities
+Okra and leafy vegetables,okra;group:leafy vegetables,field_crop,group:vegetables;group:other vegetables;group:fruits and vegetables,,,,"several commodities; group-like key (final review, 10 Dec 2026)"
 Onion,onion,field_crop,group:vegetables;group:other vegetables;group:fruits and vegetables,,,,exact
 Onions,onion,field_crop,group:vegetables;group:other vegetables;group:fruits and vegetables,,,,exact
 Opium,poppy,field_crop,,,,,opium poppy (poppy seed is a food)
 Ornamental fountains,mosquito breeding habitat,non_food,,,,,public-health: larviciding of water bodies/containers
 Other Vegetables,group:other vegetables,broad_group,,,,,FSSAI group term
 Other fruits,group:other fruits,broad_group,,,,,FSSAI group term
-Other processed food and Empty Godowns & Sheds (under air tight condition),processed food,stored_product,,,,,stored commodity: other processed food under fumigation (empty godown part non-food)
+Other processed food and Empty Godowns & Sheds (under air tight condition),group:processed food,stored_product,,,,,"stored commodity: other processed food under fumigation (empty godown part non-food); group-like key (final review, 10 Dec 2026)"
 Other vegetables,group:other vegetables,broad_group,,,,,FSSAI group term
 Paddy,rice,field_crop,group:food grains;group:other food grains,,,,"rice/paddy (incl. direct-seeded, transplanted, nursery, herbicide-tolerant variants)"
 Paddy ( Rice),rice,field_crop,group:food grains;group:other food grains,,,,"rice/paddy (incl. direct-seeded, transplanted, nursery, herbicide-tolerant variants)"
@@ -363,7 +363,7 @@ Pearl millet,pearl millet,field_crop,group:food grains;group:other food grains;g
 Pearlmillet,pearl millet,field_crop,group:food grains;group:other food grains;group:food grains except rice,,,,local name for pearl millet
 Pears,pear,field_crop,group:fruits;group:other fruits;group:fruits and vegetables;group:pome fruit,,,,exact
 Peas,pea,field_crop,group:food grains;group:other food grains;group:food grains except rice;group:vegetables;group:other vegetables;group:fruits and vegetables,,,,green/garden pea
-Pepper,black pepper,field_crop,,,,,"FSSAI 'Pepper' listed with plantation crops (copper compounds); read as black pepper, not capsicum"
+Pepper,black pepper,field_crop,group:spices,,,,"FSSAI 'Pepper' listed with plantation crops (copper compounds); read as black pepper, not capsicum"
 Pest,unresolved,non_food,,,,,parse artefact: no crop named (header/continuation/serial-number cell); excluded
 "Pharaoh ant (Monomorium pharaonis), Small black ant (Monomorium indicum), Crazy ant (Paratrechina longicomis), Ghost ant (Tapinoma melanocephalum)",public health/household,non_food,,,,,public-health/household section
 Pigeon Pea,pigeon pea,field_crop,group:food grains;group:other food grains;group:food grains except rice,,,,local name for pigeon pea (red gram/tur/arhar)
@@ -536,7 +536,7 @@ Transplanted rice,rice,field_crop,group:food grains;group:other food grains,,,,"
 Transplanted rice (Early POE: 2-3 leaf stage of weeds),rice,field_crop,group:food grains;group:other food grains,,,,"rice/paddy (incl. direct-seeded, transplanted, nursery, herbicide-tolerant variants)"
 Transplated Rice (post-em 20 DAT),rice,field_crop,group:food grains;group:other food grains,,,,"rice/paddy (incl. direct-seeded, transplanted, nursery, herbicide-tolerant variants)"
 Tuberose,ornamental,non_food,,,,,non-food: ornamental/flower
-Turmeric,turmeric,field_crop,,,,,exact
+Turmeric,turmeric,field_crop,group:spices,,,,exact
 Under Public Health Programme (Adult Mosquitoes),public health/household,non_food,,,,,public-health/household section
 Urd bean,black gram,field_crop,group:food grains;group:other food grains;group:food grains except rice,,,,local name for black gram (urd)
 Use / recommendation,unresolved,non_food,,,,,parse artefact: no crop named (header/continuation/serial-number cell); excluded
@@ -544,7 +544,7 @@ Used to control Adult Mosquitoes,public health/household,non_food,,,,,public-hea
 Vegetables,group:vegetables,broad_group,,,,,FSSAI group term
 Veneer,wood,non_food,,,,,non-food: timber/wood treatment
 "Walls, ceilings floors of Godowns",empty godowns,non_food,,,,,non-food: empty godown/shed structure
-Walnut,walnut,field_crop,group:dry fruits,,,,exact
+Walnut,walnut,field_crop,group:dry fruits;group:nuts,,,,exact
 Watermelon,watermelon,field_crop,group:fruits;group:other fruits;group:fruits and vegetables,,,,exact
 Wheat,wheat,field_crop,group:food grains;group:other food grains;group:food grains except rice,,,,exact
 Wheat & Rice (Grain & seed in stacks),wheat;rice,stored_product,group:food grains;group:other food grains;group:food grains except rice,,,,stored commodity: grain and seed in stacks
@@ -569,9 +569,9 @@ to prevent attack from mosquitoes,public health/household,non_food,,,,,public-he
 watermelon,watermelon,field_crop,group:fruits;group:other fruits;group:fruits and vegetables,,,,exact
 wheat,wheat,field_crop,group:food grains;group:other food grains;group:food grains except rice,,,,exact
 Breeding habitats,public health/household,non_food,,,,,public-health section: mosquito breeding habitats (added by builder)
-"Dry Fruits, Nuts Spices & Oil Seeds",group:dry fruits;nuts;spices;group:oil seeds,stored_product,group:dry fruits;group:oil seeds,,,,"stored commodity, several commodities (added by builder; as row 'Millets, pulses, dry fruits...')"
-"Mild Products: De-oiled Cakes, Rice Bran Flour, Grain Animal & Poultry Food Split Pulses (Dal) & other Processed Food",group:oil seeds;rice;group:food grains;processed food,stored_product,group:oil seeds;group:food grains;group:other food grains;group:food grains except rice,,,,"stored commodity: milled products, cakes, bran, flour, split pulses (added by builder)"
+"Dry Fruits, Nuts Spices & Oil Seeds",group:dry fruits;group:nuts;group:spices;group:oil seeds,stored_product,group:dry fruits;group:oil seeds,,,,"stored commodity, several commodities (added by builder; as row 'Millets, pulses, dry fruits...'); group-like key (final review, 10 Dec 2026)"
+"Mild Products: De-oiled Cakes, Rice Bran Flour, Grain Animal & Poultry Food Split Pulses (Dal) & other Processed Food",group:oil seeds;rice;group:food grains;group:processed food,stored_product,group:oil seeds;group:food grains;group:other food grains;group:food grains except rice,,,,"stored commodity: milled products, cakes, bran, flour, split pulses (added by builder); group-like key (final review, 10 Dec 2026)"
 Milled Products: Flour,group:food grains,stored_product,group:food grains;group:other food grains;group:food grains except rice,,,,stored commodity: milled flour (added by builder)
-"Stored Whole Cereals and Seed Grains Millet, Pulses Dry Fruits, Nuts Spices & Oil Seeds",group:food grains;group:dry fruits;nuts;spices;group:oil seeds,stored_product,group:food grains;group:other food grains;group:food grains except rice;group:dry fruits;group:oil seeds,,,,"stored commodity, several commodities (added by builder)"
+"Stored Whole Cereals and Seed Grains Millet, Pulses Dry Fruits, Nuts Spices & Oil Seeds",group:food grains;group:dry fruits;group:nuts;group:spices;group:oil seeds,stored_product,group:food grains;group:other food grains;group:food grains except rice;group:dry fruits;group:oil seeds,,,,"stored commodity, several commodities (added by builder); group-like key (final review, 10 Dec 2026)"
 "Stored Whole Cereals and Seed, Millet, Pulses",group:food grains,stored_product,group:food grains;group:other food grains;group:food grains except rice,,,,stored commodity: stored grain (added by builder)
 Stored whole cereals Millets Pulses,group:food grains,stored_product,group:food grains;group:other food grains;group:food grains except rice,,,,stored commodity: stored grain (added by builder)

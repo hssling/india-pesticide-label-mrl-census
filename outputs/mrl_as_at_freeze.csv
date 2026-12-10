@@ -104,6 +104,7 @@ Captan,Captan,Rice,,0.3,0.3,False,18,False
 Captan,Captan,Cherries,Fruit and Vegetables,25.0,"Cherries-25, Grapes-25 and Melons-10, other fruits & other vegetables 15",False,18,False
 Captan,Captan,Grapes,Fruit and Vegetables,25.0,"Cherries-25, Grapes-25 and Melons-10, other fruits & other vegetables 15",False,18,False
 Captan,Captan,Melons,Fruit and Vegetables,10.0,"Cherries-25, Grapes-25 and Melons-10, other fruits & other vegetables 15",False,18,False
+Captan,Captan,other fruits,Fruit and Vegetables,15.0,"Cherries-25, Grapes-25 and Melons-10, other fruits & other vegetables 15",False,18,False
 Captan,Captan,other vegetables,Fruit and Vegetables,15.0,"Cherries-25, Grapes-25 and Melons-10, other fruits & other vegetables 15",False,18,False
 Captan,Captan,Black gram,,0.01,0.01*,True,18,False
 Carbaryl,Carbaryl,Sesamum,,0.05,0.05,False,18,False
@@ -357,7 +358,7 @@ Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/
 Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates),Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates),other Food Grains,Food grains,0.2,Wheat-1.0 and other Food Grains-0.2,False,23,False
 Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates),Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates),Milled food grains,,0.05,0.05,False,23,False
 Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates),Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates),Potato,,0.2,0.2,False,23,False
-Ethylene bis- dithiocarbamates,Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates),Cherries,,1.0,1,False,23,False
+"Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate)",Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates),Cherries,,1.0,1,False,23,False
 "Ethylene bis- dithiocarbamates resulting from the use of mancozeb, maneb or zineb (including zineb derived from nabam plus zinc sulphate)",Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates),Other fruits,,3.0,3,False,24,False
 Mancozeb,Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates),Chilli,,1.0,1,False,24,False
 Mancozeb,Dithiocarbamates(the residue tolerance limit are determined and expressed as mg/CS2/kg and refer separately to the residues arising from any or each group of dithiocarbamates),Dried Chilli,,10.0,10,False,24,False
@@ -1025,7 +1026,7 @@ Trifloxystrobin,Trifloxystrobin,Tomato,,1.0,1,False,37,False
 Trifloxystrobin,Trifloxystrobin,Wheat,,0.2,0.2,False,38,False
 Trifloxystrobin,Trifloxystrobin,Mango,,0.4,0.4,False,38,False
 Trifloxystrobin,Trifloxystrobin,Grapes,,3.0,3,False,38,False
-Trifloxystrobin,Trifloxystrobin,Chilly,,0.0,0. 4,False,38,False
+Trifloxystrobin,Trifloxystrobin,Chilly,,0.4,0. 4,False,38,False
 Trifloxystrobin,Trifloxystrobin,Dry Chilly,,4.0,4,False,38,False
 Trifloxystrobin,Trifloxystrobin,Cotton seed Oil,,0.02,0.02,False,38,False
 Trifloxystrobin,Trifloxystrobin,Apple,,0.7,0.7,False,38,False
@@ -1062,7 +1063,7 @@ Fomesafen,Fomesafen,Ground nut oil,,0.02,0.02*,True,38,False
 Imazamox,Imazamox,Ground nut,,0.01,0.01*,True,38,False
 Imazamox,Imazamox,Ground nut oil,,0.01,0.01*,True,38,False
 Spinetoram and its metabolites (Spinosyn-J and Spinosyn-L),Spinetoram and its metabolites (Spinosyn-J and Spinosyn-L),Chilli,,0.05,0.05,False,38,False
-Spinetoram and its metabolites (Spinosyn-J and Spinosyn-L),Spinetoram and its metabolites (Spinosyn-J and Spinosyn-L),Dry Chilli,,0.0,0. 5,False,38,False
+Spinetoram and its metabolites (Spinosyn-J and Spinosyn-L),Spinetoram and its metabolites (Spinosyn-J and Spinosyn-L),Dry Chilli,,0.5,0. 5,False,38,False
 Spinetoram and its metabolites (Spinosyn-J and Spinosyn-L),Spinetoram and its metabolites (Spinosyn-J and Spinosyn-L),Cottonseed Oil,,0.02,0.02,False,38,False
 Spinetoram and its metabolites (Spinosyn-J and Spinosyn-L),Spinetoram and its metabolites (Spinosyn-J and Spinosyn-L),Soya bean,,0.02,0.02,False,38,False
 Spinetoram and its metabolites (Spinosyn-J and Spinosyn-L),Spinetoram and its metabolites (Spinosyn-J and Spinosyn-L),Soya bean Oil,,0.02,0.02,False,38,False

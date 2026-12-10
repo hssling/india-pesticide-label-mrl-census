@@ -88,3 +88,58 @@ def test_prepare_mrls_expands_residue_definitions():
                          "food_raw": "Brinjal", "mrl_mg_kg": 0.5}])
     out = prepare_mrls(raw)
     assert set(out["pesticide_key"]) == {"carbendazim", "benomyl"} and set(out["crop_key"]) == {"brinjal"}
+
+
+def test_pair_class_lists_every_class_and_field_crop_wins():
+    cl = claims(("x", "rice", "stored_product", "", "insecticide"), ("x", "rice", "field_crop", "", "fungicide"))
+    r = one(classify(cl, mrls(), {"x"}, BANNED), "x", "rice")
+    assert r["pclass"] == "fungicide;insecticide" and r["stratum"] == "field_crop"
+
+
+def test_biological_active_in_a_chemical_list_is_never_registered_no_mrl():
+    cl = claims(("gossyplure", "cottonseed", "field_crop", "", "insecticide")).assign(biological=True)
+    assert one(classify(cl, mrls(), {"gossyplure"}, BANNED), "gossyplure", "cottonseed")["category"] == ""
+
+
+def test_mrl_only_pair_takes_its_food_stratum_whatever_the_row_order():
+    ml = mrls(("d", "wheat", "processed_food", "no", 0.5), ("d", "wheat", "field_crop", "", 1.0))
+    assert one(classify(claims(), ml, set(), BANNED), "d", "wheat")["category"] == "mrl_not_registered"
+
+
+def test_non_numeric_mrl_does_not_count_unless_asked():
+    cl = claims(("cu", "grape", "field_crop", "", "fungicide"))
+    ml = mrls(("cu", "grape", "field_crop", "", float("nan")))
+    assert one(classify(cl, ml, {"cu"}, BANNED), "cu", "grape")["category"] == "registered_no_mrl"
+    assert one(classify(cl, ml, {"cu"}, BANNED, count_nonnumeric=True), "cu", "grape")["category"] == "registered_with_mrl"
+
+
+def test_group_keyed_claims_and_members():
+    members = {"group:citrus": {"acid lime", "mandarin"}}
+    cl = claims(("m", "group:citrus", "field_crop", "", "fungicide"), ("i", "group:citrus", "field_crop", "", "insecticide"),
+                ("g", "group:food grains", "stored_product", "", "insecticide"))
+    ml = mrls(("m", "acid lime", "field_crop", "", 1.0), ("g", "group:food grains", "broad_group", "", 0.5))
+    out = classify(cl, ml, {"m", "i", "g"}, BANNED, members=members)
+    assert tuple(one(out, "m", "group:citrus")[["category", "mrl_basis"]]) == ("registered_with_mrl", "member")
+    assert tuple(one(out, "m", "acid lime")[["category", "mrl_basis"]]) == ("registered_with_mrl", "group_claim")
+    assert one(out, "i", "group:citrus")["category"] == "registered_no_mrl"
+    strict = classify(cl, ml, {"m", "i", "g"}, BANNED, group_counts=False, members=members)
+    assert tuple(one(strict, "g", "group:food grains")[["category", "mrl_basis"]]) == ("registered_with_mrl", "crop")
+
+
+def test_banned_category_takes_the_strictest_listing():
+    ban = pd.DataFrame([("phorate", "banned"), ("phorate", "banned_formulation"), ("captafol", "restricted"),
+                        ("captafol", "banned_formulation")], columns=["pesticide_key", "category"])
+    out = classify(claims(), mrls(("phorate", "maize", "field_crop", "", 0.05), ("captafol", "maize", "field_crop", "", 0.1)),
+                   set(), ban)
+    assert one(out, "phorate", "maize")["banned_category"] == "banned"
+    assert one(out, "captafol", "maize")["banned_category"] == "banned_formulation"
+
+
+def test_prepare_claims_takes_groups_per_crop_and_flags_biologicals():
+    from lmc.census import prepare_claims
+    raw = pd.DataFrame([{"row_id": "r1", "pclass": "fungicide", "actives": "Thiram", "crop_raw": "Rice (Paddy) &cotton", "section": ""},
+                        {"row_id": "r2", "pclass": "insecticide", "actives": "Gossyplure", "crop_raw": "Cotton", "section": ""}])
+    out = prepare_claims(raw)
+    cot = out[(out["pesticide_key"] == "thiram") & (out["crop_key"] == "cottonseed")].iloc[0]
+    assert "food grains" not in cot["groups"]
+    assert bool(out[out["pesticide_key"] == "gossyplure"].iloc[0]["biological"])
