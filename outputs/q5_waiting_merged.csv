@@ -1,0 +1,6 @@
+pclass,days,missing,text,rows,pct_days,pct_text,pct_missing
+fungicide,748,191,97,1036,72.2,9.4,18.4
+herbicide,360,42,7,409,88.0,1.7,10.3
+insecticide,959,205,50,1214,79.0,4.1,16.9
+pgr,37,59,10,106,34.9,9.4,55.7
+all,2104,497,164,2765,76.1,5.9,18.0

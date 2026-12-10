@@ -123,13 +123,21 @@ def wp_form(raw: str, days: str) -> str:
     return "text"
 
 
-def q5_waiting(claims: pd.DataFrame) -> pd.DataFrame:
-    """Waiting-period form of each use row of the four chemical classes on a field-crop or stored-product food."""
+def q5_waiting(claims: pd.DataFrame, fill_merged: bool = False) -> pd.DataFrame:
+    """Waiting-period form of each use row of the four chemical classes on a field-crop or stored-product food.
+    fill_merged (post hoc sensitivity, DEV-7): a row whose waiting-period cell is empty (not a printed dash) takes the
+    form printed for another row of the same class, page, active ingredients and crop, reading the column as a merged
+    cell spanning several pest rows."""
     from lmc.names import crop_row
     c = claims[~claims["pclass"].str.startswith("bio_")].copy()
     c["stratum"] = [(crop_row(x) or {}).get("stratum", "") for x in c["crop_raw"]]
     c = c[c["stratum"].isin(FOOD)]
     c["form"] = [wp_form(r, d) for r, d in zip(c["waiting_period_raw"], c["waiting_period_days"])]
+    if fill_merged:
+        key = c["pclass"] + "|" + c["pdf_page"].astype(str) + "|" + c["actives"] + "|" + c["crop_raw"]
+        printed = c[c["form"] != "missing"].assign(k=key).groupby("k")["form"].first()
+        empty = c["waiting_period_raw"].astype(str).str.strip() == ""
+        c.loc[empty, "form"] = key[empty].map(printed).fillna("missing")
     t = c.groupby(["pclass", "form"]).size().unstack(fill_value=0)
     t.loc["all"] = t.sum()
     t["rows"] = t.sum(axis=1)

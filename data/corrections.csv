@@ -67,3 +67,8 @@ claims,drop,mup_insecticide-00186,,,"third read (final review): wrapped fragment
 claims,drop,mup_insecticide-00397,,,"third read (final review): wrapped fragment, not a separate use; pest-list and waiting-period text tail of Godown fumigation row mup_insecticide-00396 (p26)"
 claims,drop,mup_insecticide-01038,,,"third read (final review): wrapped fragment, not a separate use; pest and dose tail of Brinjal row mup_insecticide-01037 (p68)"
 claims,drop,mup_pgr-00078,,,"third read (final review): wrapped fragment, not a separate use; timing and dose-note tail of Mango row mup_pgr-00077 (p10)"
+claims,set,mup_fungicide-00914,waiting_period_raw,05,author check (seed 20261210) A158: printed waiting period 05 on the page; extraction blank
+claims,set,mup_fungicide-00914,waiting_period_days,5,author check (seed 20261210) A158: printed waiting period 05 on the page; extraction blank
+claims,set,mup_insecticide-00818,waiting_period_raw,14,author check (seed 20261210) A244: printed waiting period 14 on the page; extraction blank
+claims,set,mup_insecticide-00818,waiting_period_days,14,author check (seed 20261210) A244: printed waiting period 14 on the page; extraction blank
+claims,set,mup_insecticide-01354,waiting_period_raw,"American Cockroach (Periplanata americana), German cockroach (Blattella germanica)",author check (seed 20261210) A288: printed spelling 'Periplanata americana' (household row; enters no count)

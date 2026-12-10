@@ -19,6 +19,7 @@ pairs = rd(O / "census_pairs.csv")
 claims, _ = _inputs("mrl_as_at_2026-09-30.csv")
 q5 = q5_waiting(claims)
 q5.to_csv(O / "q5_waiting.csv", index=False)
+q5_waiting(claims, fill_merged=True).to_csv(O / "q5_waiting_merged.csv", index=False)   # DEV-7 sensitivity
 print(q5.to_string(index=False))
 q6 = q6_compare(rd(D / "cse2013.csv"), pairs, rd(D / "cse_crop_alias.csv"))
 q6.to_csv(O / "q6_cse.csv", index=False)

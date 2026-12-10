@@ -107,3 +107,16 @@ def test_q6_non_food_crop_is_not_reported_as_deregistered():
     alias = pd.DataFrame(columns=["name_raw", "crop_key"])
     st = q6_compare(cse, pairs, alias).status_now.tolist()
     assert st == ["non_food", "unmapped", "still_no_mrl"]          # a crop with an oil row is still a food crop
+
+
+def test_q5_merged_cell_reading_fills_blank_rows_only_from_same_product_crop_page():
+    from lmc.analyses import q5_waiting
+    base = {"pclass": "insecticide", "pdf_page": "20", "actives": "Chlorpyrifos", "crop_raw": "Maize"}
+    claims = pd.DataFrame([{**base, "waiting_period_raw": "21", "waiting_period_days": "21"},
+                           {**base, "waiting_period_raw": "", "waiting_period_days": ""},           # merged cell
+                           {**base, "crop_raw": "Rice", "waiting_period_raw": "", "waiting_period_days": ""},
+                           {**base, "crop_raw": "Wheat", "waiting_period_raw": "-", "waiting_period_days": ""}])
+    plain = q5_waiting(claims).set_index("pclass").loc["all"]
+    merged = q5_waiting(claims, fill_merged=True).set_index("pclass").loc["all"]
+    assert (plain["days"], plain["missing"]) == (1, 3)
+    assert (merged["days"], merged["missing"]) == (2, 2)      # only the Maize blank takes the printed 21
