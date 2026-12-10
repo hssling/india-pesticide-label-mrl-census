@@ -2,6 +2,7 @@
 third-read corrections (data/corrections.csv) are applied to the raw inputs first."""
 from __future__ import annotations
 
+import re
 from functools import lru_cache
 
 import pandas as pd
@@ -110,3 +111,79 @@ def q3_pesticides(pairs: pd.DataFrame) -> pd.DataFrame:
         out.append({"pesticide_key": p, "status": status, "n_mrls": len(g),
                     "n_food_mrls": int(g.stratum.isin(FOOD).sum())})
     return pd.DataFrame(out, columns=["pesticide_key", "status", "n_mrls", "n_food_mrls"])
+
+
+# ---- Q5 waiting periods -------------------------------------------------------------------------------------------
+def wp_form(raw: str, days: str) -> str:
+    """days (a number of days was parsed) | missing (blank or dashes only) | text (any other printed statement)."""
+    if str(days).strip():
+        return "days"
+    if re.fullmatch(r"[\s\-–—]*", str(raw)):
+        return "missing"
+    return "text"
+
+
+def q5_waiting(claims: pd.DataFrame) -> pd.DataFrame:
+    """Waiting-period form of each use row of the four chemical classes on a field-crop or stored-product food."""
+    from lmc.names import crop_row
+    c = claims[~claims["pclass"].str.startswith("bio_")].copy()
+    c["stratum"] = [(crop_row(x) or {}).get("stratum", "") for x in c["crop_raw"]]
+    c = c[c["stratum"].isin(FOOD)]
+    c["form"] = [wp_form(r, d) for r, d in zip(c["waiting_period_raw"], c["waiting_period_days"])]
+    t = c.groupby(["pclass", "form"]).size().unstack(fill_value=0)
+    t.loc["all"] = t.sum()
+    t["rows"] = t.sum(axis=1)
+    for f in ("days", "text", "missing"):
+        if f not in t:
+            t[f] = 0
+        t[f"pct_{f}"] = (100 * t[f] / t["rows"]).round(1)
+    return t.reset_index()
+
+
+# ---- Q6 CSE 2013 ------------------------------------------------------------------------------------------------
+def q6_compare(cse: pd.DataFrame, pairs: pd.DataFrame, alias: pd.DataFrame) -> pd.DataFrame:
+    """Each crop CSE (2013) printed as registered without an MRL, with its status now: still_no_mrl | now_mrl |
+    not_registered_now | unmapped (crop name not in the crop map or the CSE alias table)."""
+    from lmc.names import crop_keys, mrl_keys
+    al = dict(zip(alias["name_raw"], alias["crop_key"]))
+    pal = {"2,4 \u2013 D": "2,4-d", "2,4 - D": "2,4-d"}
+    cat = {(p, c): k for p, c, k in zip(pairs["pesticide_key"], pairs["crop_key"], pairs["category"])}
+    out = []
+    for r in cse[(cse["column"] == "registered_no_mrl") & (cse["crop_raw"] != "")].to_dict("records"):
+        pk = (mrl_keys(r["pesticide"]) or [pal.get(r["pesticide"].replace("\ufffd", "\u2013"), "")])[0]
+        cks = [al[r["crop_raw"]]] if r["crop_raw"] in al else crop_keys(r["crop_raw"])
+        if not cks:
+            status = "unmapped"
+        else:
+            ks = [cat.get((pk, ck), "") for ck in cks]
+            status = ("still_no_mrl" if "registered_no_mrl" in ks else "now_mrl" if "registered_with_mrl" in ks
+                      else "not_registered_now")
+        out.append({"pesticide": r["pesticide"], "pesticide_key": pk, "crop_raw": r["crop_raw"],
+                    "crop_key": ";".join(cks), "status_now": status})
+    return pd.DataFrame(out, columns=["pesticide", "pesticide_key", "crop_raw", "crop_key", "status_now"])
+
+
+# ---- Q7 default limits ------------------------------------------------------------------------------------------
+SPICES = {"black pepper", "cardamom", "cumin", "ginger", "turmeric", "coriander", "mint", "group:spices"}
+
+
+def q7_defaults(pairs: pd.DataFrame, q4: pd.DataFrame) -> pd.DataFrame:
+    """For each registered_no_mrl pair, the limit that applies by default: on spices and culinary herbs the FSSAI order
+    of 8 April 2024 (registered pesticide with FSSAI MRLs for other foods: the Codex MRL for the spice, else 0.1 mg/kg);
+    elsewhere, and for a spice pesticide with no FSSAI MRL for any food, the 0.01 mg/kg default of regulation 2.3.1."""
+    num = pd.to_numeric(pairs["mrl_mg_kg"], errors="coerce").notna()
+    has_mrl = set(pairs.loc[num, "pesticide_key"])          # any numeric FSSAI MRL, any food
+    cx = {(p, c): (lv, m) for p, c, lv, m in zip(q4["pesticide_key"], q4["crop_key"], q4["cxl_level"], q4["cxl_mrl"])}
+    out = []
+    for r in pairs[pairs["category"] == "registered_no_mrl"].to_dict("records"):
+        k = (r["pesticide_key"], r["crop_key"])
+        if r["crop_key"] in SPICES and r["pesticide_key"] in has_mrl:
+            lv, m = cx.get(k, ("not_looked_up", ""))
+            rule, lim = ("spice_order_codex", m) if lv in ("commodity", "subgroup", "group") else ("spice_order_0.1", "0.1")
+        elif r["crop_key"] in SPICES:
+            rule, lim = "spice_order_not_applicable_no_fssai_mrl", "0.01"
+        else:
+            rule, lim = "default_0.01", "0.01"
+        out.append({"pesticide_key": k[0], "crop_key": k[1], "spice": r["crop_key"] in SPICES, "rule": rule,
+                    "applicable_limit": lim})
+    return pd.DataFrame(out, columns=["pesticide_key", "crop_key", "spice", "rule", "applicable_limit"])

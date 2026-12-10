@@ -53,3 +53,32 @@ def test_s3_adds_tea_mrls(primary):
     tea = s3[(s3.crop_key == "tea") & s3.pesticide_key.isin(
         ["emamectin benzoate", "fenpyroximate", "hexaconazole", "propiconazole", "quinalphos"]) & (s3.pclass != "")]
     assert len(tea) and (tea.category == "registered_with_mrl").all()
+
+
+def test_q5_dash_is_missing_days_and_text():
+    from lmc.analyses import wp_form
+    assert wp_form("-", "") == "missing" and wp_form("", "") == "missing" and wp_form("- -", "") == "missing"
+    assert wp_form("21", "21") == "days" and wp_form("Seed dresser", "") == "text"
+
+
+def test_q6_unmapped_crop_reported():
+    from lmc.analyses import q6_compare
+    cse = pd.DataFrame({"table": ["3", "3"], "pesticide": ["Phorate", "Phorate"], "column": ["registered_no_mrl"] * 2,
+                        "n_printed": ["2", "2"], "crop_raw": ["Okra", "Zzcrop"], "page": ["9", "9"], "quote": ["", ""]})
+    pairs = _pairs([("phorate", "okra", "registered_with_mrl", "crop", "field_crop", "insecticide", "", True, 1)])
+    alias = pd.DataFrame({"name_raw": [], "crop_key": []})
+    out = q6_compare(cse, pairs, alias).set_index("crop_raw")
+    assert out.loc["Okra", "status_now"] == "now_mrl" and out.loc["Zzcrop", "status_now"] == "unmapped"
+
+
+def test_q7_spice_without_codex_gets_0_1():
+    from lmc.analyses import q7_defaults
+    pairs = _pairs([("a", "cumin", "registered_no_mrl", "none", "field_crop", "insecticide", "", True, None),
+                    ("a", "rice", "registered_with_mrl", "crop", "field_crop", "insecticide", "", True, 1),
+                    ("b", "cumin", "registered_no_mrl", "none", "field_crop", "insecticide", "", True, None),
+                    ("c", "okra", "registered_no_mrl", "none", "field_crop", "insecticide", "", True, None)])
+    q4 = pd.DataFrame({"pesticide_key": ["a"], "crop_key": ["cumin"], "cxl_level": ["none"], "cxl_mrl": [""]})
+    out = q7_defaults(pairs, q4).set_index(["pesticide_key", "crop_key"])
+    assert out.loc[("a", "cumin"), "applicable_limit"] == "0.1"
+    assert out.loc[("b", "cumin"), "rule"] == "spice_order_not_applicable_no_fssai_mrl"
+    assert out.loc[("c", "okra"), "applicable_limit"] == "0.01"
