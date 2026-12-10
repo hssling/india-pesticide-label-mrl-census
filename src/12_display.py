@@ -37,7 +37,7 @@ for k in ("crop", "group", "registered_no_mrl"):
         c[k] = 0
 c["n"] = c.sum(axis=1)
 top = c.sort_values("n", ascending=False).head(20).iloc[::-1]
-names = {"cottonseed": "Cotton (seed)", "group:citrus": "Citrus (generic)", "group:food grains": "Stored food grains"}
+names = {"cottonseed": "Cottonseed", "group:citrus": "Citrus (generic)", "group:food grains": "Stored food grains"}
 labels = [names.get(k, k[:1].upper() + k[1:]) for k in top.index]
 plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 9})
 fig, ax = plt.subplots(figsize=(7.0, 6.2), dpi=300)
