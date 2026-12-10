@@ -1,0 +1,59 @@
+table,action,row_id,field,corrected_value,basis
+claims,set,mup_fungicide-01056,product_raw,Valifenalate 6% + Mancozeb 60% WG,third read fungicide p91: rows sit under the boxed heading 'Valifenalate 6% + Mancozeb 60% WG' (script credited the preceding product)
+claims,set,mup_fungicide-01056,actives,Valifenalate + Mancozeb,third read fungicide p91: rows sit under the boxed heading 'Valifenalate 6% + Mancozeb 60% WG' (script credited the preceding product)
+claims,set,mup_fungicide-01057,product_raw,Valifenalate 6% + Mancozeb 60% WG,third read fungicide p91: rows sit under the boxed heading 'Valifenalate 6% + Mancozeb 60% WG' (script credited the preceding product)
+claims,set,mup_fungicide-01057,actives,Valifenalate + Mancozeb,third read fungicide p91: rows sit under the boxed heading 'Valifenalate 6% + Mancozeb 60% WG' (script credited the preceding product)
+claims,set,mup_fungicide-01058,product_raw,Valifenalate 6% + Mancozeb 60% WG,third read fungicide p91: rows sit under the boxed heading 'Valifenalate 6% + Mancozeb 60% WG' (script credited the preceding product)
+claims,set,mup_fungicide-01058,actives,Valifenalate + Mancozeb,third read fungicide p91: rows sit under the boxed heading 'Valifenalate 6% + Mancozeb 60% WG' (script credited the preceding product)
+claims,set,mup_fungicide-01059,product_raw,Valifenalate 6% + Mancozeb 60% WG,third read fungicide p91: rows sit under the boxed heading 'Valifenalate 6% + Mancozeb 60% WG' (script credited the preceding product)
+claims,set,mup_fungicide-01059,actives,Valifenalate + Mancozeb,third read fungicide p91: rows sit under the boxed heading 'Valifenalate 6% + Mancozeb 60% WG' (script credited the preceding product)
+claims,drop,mup_insecticide-00940,,,"third read insecticide p58: heading printed as ',' only; product unidentifiable (source inconsistency); script had credited the preceding product"
+claims,set,mup_insecticide-00853,waiting_period_raw,This is used as seed dresser,third read insecticide p51: waiting-period column reads 'This is used as seed dresser' (script read the formulation column)
+claims,set,mup_insecticide-00854,waiting_period_raw,This is used as seed dresser,third read insecticide p51: waiting-period column reads 'This is used as seed dresser' (script read the formulation column)
+claims,set,mup_insecticide-00855,waiting_period_raw,This is used as seed dresser,third read insecticide p51: waiting-period column reads 'This is used as seed dresser' (script read the formulation column)
+claims,set,mup_insecticide-00856,waiting_period_raw,,third read insecticide p51: no waiting period printed (last column is dilution; WS table has no waiting-period column)
+claims,set,mup_insecticide-00857,waiting_period_raw,,third read insecticide p51: no waiting period printed (last column is dilution; WS table has no waiting-period column)
+claims,set,mup_insecticide-00858,waiting_period_raw,,third read insecticide p51: no waiting period printed (last column is dilution; WS table has no waiting-period column)
+claims,set,mup_insecticide-00859,waiting_period_raw,,third read insecticide p51: no waiting period printed (last column is dilution; WS table has no waiting-period column)
+claims,set,mup_insecticide-00860,waiting_period_raw,,third read insecticide p51: no waiting period printed (last column is dilution; WS table has no waiting-period column)
+claims,set,mup_insecticide-00861,waiting_period_raw,,third read insecticide p51: no waiting period printed (last column is dilution; WS table has no waiting-period column)
+claims,set,mup_insecticide-00862,waiting_period_raw,,third read insecticide p51: no waiting period printed (last column is dilution; WS table has no waiting-period column)
+claims,set,mup_insecticide-00863,waiting_period_raw,,third read insecticide p51: no waiting period printed (last column is dilution; WS table has no waiting-period column)
+claims,set,mup_insecticide-00864,waiting_period_raw,,third read insecticide p51: no waiting period printed (last column is dilution; WS table has no waiting-period column)
+claims,set,mup_insecticide-00865,waiting_period_raw,,third read insecticide p51: no waiting period printed (last column is dilution; WS table has no waiting-period column)
+claims,set,mup_insecticide-00866,waiting_period_raw,,third read insecticide p51: no waiting period printed (last column is dilution; WS table has no waiting-period column)
+claims,set,mup_insecticide-00867,waiting_period_raw,,third read insecticide p51: no waiting period printed (last column is dilution; WS table has no waiting-period column)
+claims,set,mup_insecticide-00868,waiting_period_raw,,third read insecticide p51: no waiting period printed (last column is dilution; WS table has no waiting-period column)
+claims,set,mup_insecticide-00869,waiting_period_raw,,third read insecticide p51: no waiting period printed (last column is dilution; WS table has no waiting-period column)
+claims,set,mup_insecticide-00870,waiting_period_raw,Use as seed dresser at the time of sowing,third read insecticide p51: waiting-period cell text (script read the formulation column)
+claims,set,mup_insecticide-00871,waiting_period_raw,Use as seed dresser at the time of sowing,third read insecticide p51: waiting-period cell text (script read the formulation column)
+claims,set,mup_fungicide-00423,waiting_period_raw,Seed dresser,third read fungicide p37: last column 'Seed dresser'
+claims,set,mup_fungicide-00424,waiting_period_raw,Seed dresser,third read fungicide p37: last column 'Seed dresser'
+claims,set,mup_fungicide-00425,waiting_period_raw,Seed dresser,third read fungicide p37: last column 'Seed dresser'
+claims,set,mup_fungicide-00985,waiting_period_raw,"Seed treatment is done at the time of sowing, hence waiting period is not applicable.",third read fungicide p84: merged waiting-period cell spans wheat and cotton
+claims,set,mup_pgr-00076,waiting_period_raw,Waiting Period - NIL as the chemical is applied 8 months before harvest of fruits,third read pgr p10: script read the method column
+claims,add,mup_pgr-90001,json,"{""pclass"": ""pgr"", ""section"": """", ""product_raw"": ""Ethephon 20% WP"", ""actives"": ""Ethephon"", ""crop_raw"": ""Mango"", ""pest_raw"": """", ""waiting_period_raw"": ""NA"", ""waiting_period_days"": """", ""pdf_page"": ""4""}",third read pgr p4: Ethephon 20% WP x Mango row missed by the parser (deferred minor at freeze)
+claims,set,mup_insecticide-00853,waiting_period_days,,third read insecticide p51: waiting-period column reads 'This is used as seed dresser' (script read the formulation column)
+claims,set,mup_insecticide-00854,waiting_period_days,,third read insecticide p51: waiting-period column reads 'This is used as seed dresser' (script read the formulation column)
+claims,set,mup_insecticide-00855,waiting_period_days,,third read insecticide p51: waiting-period column reads 'This is used as seed dresser' (script read the formulation column)
+claims,set,mup_insecticide-00856,waiting_period_days,,third read insecticide p51: no waiting period printed (last column is dilution; WS table has no waiting-period column)
+claims,set,mup_insecticide-00857,waiting_period_days,,third read insecticide p51: no waiting period printed (last column is dilution; WS table has no waiting-period column)
+claims,set,mup_insecticide-00858,waiting_period_days,,third read insecticide p51: no waiting period printed (last column is dilution; WS table has no waiting-period column)
+claims,set,mup_insecticide-00859,waiting_period_days,,third read insecticide p51: no waiting period printed (last column is dilution; WS table has no waiting-period column)
+claims,set,mup_insecticide-00860,waiting_period_days,,third read insecticide p51: no waiting period printed (last column is dilution; WS table has no waiting-period column)
+claims,set,mup_insecticide-00861,waiting_period_days,,third read insecticide p51: no waiting period printed (last column is dilution; WS table has no waiting-period column)
+claims,set,mup_insecticide-00862,waiting_period_days,,third read insecticide p51: no waiting period printed (last column is dilution; WS table has no waiting-period column)
+claims,set,mup_insecticide-00863,waiting_period_days,,third read insecticide p51: no waiting period printed (last column is dilution; WS table has no waiting-period column)
+claims,set,mup_insecticide-00864,waiting_period_days,,third read insecticide p51: no waiting period printed (last column is dilution; WS table has no waiting-period column)
+claims,set,mup_insecticide-00865,waiting_period_days,,third read insecticide p51: no waiting period printed (last column is dilution; WS table has no waiting-period column)
+claims,set,mup_insecticide-00866,waiting_period_days,,third read insecticide p51: no waiting period printed (last column is dilution; WS table has no waiting-period column)
+claims,set,mup_insecticide-00867,waiting_period_days,,third read insecticide p51: no waiting period printed (last column is dilution; WS table has no waiting-period column)
+claims,set,mup_insecticide-00868,waiting_period_days,,third read insecticide p51: no waiting period printed (last column is dilution; WS table has no waiting-period column)
+claims,set,mup_insecticide-00869,waiting_period_days,,third read insecticide p51: no waiting period printed (last column is dilution; WS table has no waiting-period column)
+claims,set,mup_insecticide-00870,waiting_period_days,,third read insecticide p51: waiting-period cell text (script read the formulation column)
+claims,set,mup_insecticide-00871,waiting_period_days,,third read insecticide p51: waiting-period cell text (script read the formulation column)
+claims,set,mup_fungicide-00423,waiting_period_days,,third read fungicide p37: last column 'Seed dresser'
+claims,set,mup_fungicide-00424,waiting_period_days,,third read fungicide p37: last column 'Seed dresser'
+claims,set,mup_fungicide-00425,waiting_period_days,,third read fungicide p37: last column 'Seed dresser'
+claims,set,mup_fungicide-00985,waiting_period_days,,third read fungicide p84: merged waiting-period cell spans wheat and cotton
+claims,set,mup_pgr-00076,waiting_period_days,,third read pgr p10: script read the method column

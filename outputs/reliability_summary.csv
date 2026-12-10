@@ -1,0 +1,3 @@
+layout,row_keys,found_by_both,values_agree,pct_agree,ci_lo,ci_hi,script_only,image_only,third_read
+mrl,1070,1070,1070,100.0,99.6,100.0,0,0,0
+uses,3231,2921,2798,95.8,95.0,96.5,162,148,433

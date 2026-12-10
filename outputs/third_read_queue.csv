@@ -1,0 +1,434 @@
+pdf_page,product_raw,crop_raw,script,image_read,kind,row_id,source_id,layout,pesticide_raw,food_raw,ruling
+11,(continued),,,-,missing_in_script,,mup_insecticide,uses,,,third_read
+88,Alphacypermethrin 05 % WP,Adult Mosquito,250,,missing_in_image_read,mup_insecticide-01260,mup_insecticide,uses,,,third_read
+88,Triflumezopyrim 10% w/w + Spinetoram 12% w/w WG,Pest,Dilution (Ltr.),,missing_in_image_read,mup_insecticide-01259,mup_insecticide,uses,,,third_read
+4,(continued),,,NIL,missing_in_script,,mup_bio_fungicide,uses,,,third_read
+4,(continued),Paddy,NIL,,missing_in_image_read,mup_bio_fungicide-00016,mup_bio_fungicide,uses,,,third_read
+4,"Bacillus subtilis 2.0% AS (Strain No. IPL/BS-09, Accession No. MTCC 5728)",Paddy,NIL NIL,NIL,value_differs,mup_bio_fungicide-00017,mup_bio_fungicide,uses,,,third_read
+5,Pseudomonas fluorescens 0.5% WP (TNAU Strain Accession No. ITCC BE 0005),Groundnut,-,,value_differs,mup_bio_fungicide-00019,mup_bio_fungicide,uses,,,third_read
+8,(continued),,,Nil,missing_in_script,,mup_bio_fungicide,uses,,,third_read
+8,Pseudomonas fluorescens 1.0% WP (Strain No. IIHR-PF-2 Accession No. ITCCB0034),Brinjal,Treat the seed with Pseudomonas fluorescens 1.0% WP @ 20 gm/kg of seeds & treat the nursery beds with the Pseudomonas fluorescens 1.0% WP @ 50 gm/sq.m and apply Pseudomonas fluorescens 1.0% WP @ 5 kg/ha enriched FYM* @ 5 tons/ha to the soil before transplanting.,,value_differs,mup_bio_fungicide-00033,mup_bio_fungicide,uses,,,third_read
+8,Pseudomonas fluorescens 1.0% WP (Strain No. IIHR-PF-2 Accession No. ITCCB0034),Carrot,Treat the seed with Pseudomonas fluorescens1.0% WP @ 20gm/kg of seeds and apply Pseudomonas fluorescens1.0% WP @ 5 kg/ha enriched FYM* @ 5tons/ha to the soil before sowing.,,value_differs,mup_bio_fungicide-00034,mup_bio_fungicide,uses,,,third_read
+8,Pseudomonas fluorescens 1.0% WP (Strain No. IIHR-PF-2 Accession No. ITCCB0034),Okra,Treat the seed with Pseudomonas fluorescens 1.0% WP @ 20 gm/kg of seeds and apply Pseudomonas fluorescens 1.0% WP @ 5 kg/ha enriched FYM* @ 5 tons/ha to the soil before sowing.,,value_differs,mup_bio_fungicide-00035,mup_bio_fungicide,uses,,,third_read
+8,Pseudomonas fluorescens 1.0% WP (Strain No. IIHR-PF-2 Accession No. ITCCB0034),Tomato,Treat the seed with Pseudomonas fluorescens1.0% WP @ 20 gm/kg of seeds & treat the nursery beds with the Pseudomonas fluorescens1.0% WP @ 50gm/sq.m and apply Pseudomonas fluorescens1.0% WP @ 5 kg/ha enriched FYM* @ 5 tons/ha to the soil before transplanting.,,value_differs,mup_bio_fungicide-00032,mup_bio_fungicide,uses,,,third_read
+8,Pseudomonas fluorescens 1.5% AS CFU 1 x 10 8/mL min.; AMMFA-TH1 strain; NCMR Accession number MCC 0580,Tomato,Seedling dip treatment of AMMA-Pseudo (Pseudomonas fluorescens) 1.5% AS,,value_differs,mup_bio_fungicide-00038,mup_bio_fungicide,uses,,,third_read
+8,"Pseudomonas fluorescens 1.5% LF (MTCC no. 5671, Strain designation Pf-1)",Paddy,"Seed Treatment: Mix the required quantity of seeds with the required of Pseudomonas fluorescens 1.5% Liquid formulation ensure uniform coating, shade dry and sow.",,value_differs,mup_bio_fungicide-00036,mup_bio_fungicide,uses,,,third_read
+9,Trichoderma harzianum 1.0% WP (Strain No. IIHR-TH-2 Accessions No. ITCC6888),Brinjal,Treat the seed with Trichoderma harzianum 1.0% WP @ 20 gm/kg of seeds & treat the nursery beds with the Trichoderma harzianum1.0% WP @ 50gm/sq.m and apply Trichoderma harzianum 1.0% WP @ 5kg/ha enriched FYM*@5tons/ha to the soil before transplanting.,,value_differs,mup_bio_fungicide-00041,mup_bio_fungicide,uses,,,third_read
+9,Trichoderma harzianum 1.0% WP (Strain No. IIHR-TH-2 Accessions No. ITCC6888),Carrot,Treat the seed with Trichoderma harzianum 1.0% WP @ 20gm/kg of seeds and apply Trichoderma harzianum 1.0% WP @ 5kg/ha enriched FYM*@ 5tons/ha to the soil before sowing.,,value_differs,mup_bio_fungicide-00042,mup_bio_fungicide,uses,,,third_read
+9,Trichoderma harzianum 1.0% WP (Strain No. IIHR-TH-2 Accessions No. ITCC6888),Okra,Treat the seed with Trichoderma harzianum 1.0% WP @ 20gm/kg of seeds and apply Trichoderma harzianum1.0% WP @ 5kg/ha enriched FYM*@ 5tons/ha to the soil before sowing.,,value_differs,mup_bio_fungicide-00043,mup_bio_fungicide,uses,,,third_read
+9,Trichoderma harzianum 1.0% WP (Strain No. IIHR-TH-2 Accessions No. ITCC6888),Tomato,Treat the seed with Trichoderma harzianum 1.0% WP @ 20 gm/kg of seeds & treat the nursery beds with the Trichoderma harzianum 1.0% WP @ 50 gm/sq.m and apply Trichoderma harzianum 1.0% WP @ 5 kg/ha enriched FYM*@5tons/ha to the soil before transplanting.,,value_differs,mup_bio_fungicide-00040,mup_bio_fungicide,uses,,,third_read
+9,Trichoderma harzianum 1.0% WP (Strain no. Th3 Accession no. 5593),Chickpea,6 gm/kg of seeds (seed treatment) and soil drenching with Trichoderma harzianum after 50 days of sowing.,,value_differs,mup_bio_fungicide-00044,mup_bio_fungicide,uses,,,third_read
+9,Trichoderma harzianum 1.5% AS (CFU 2 x 10 6/mL min.; (AMMFA-TH1 strain; NCMR Accession number MCC 0583),Tomato,,,missing_in_script,,mup_bio_fungicide,uses,,,third_read
+9,Trichoderma harzianum 1.5% AS (CFU 2 x 10 ⁶/mL min.; (AMMFA-TH1 strain; NCMR Accession number MCC 0583),Tomato,Seedling dip treatment of AMMAtricho-H (Trichoderma harzianum) 1.5% AS (AMMFA TH-1) at the time of transplanting and Drenching 15 days after transplanting @ 2500 ml/ha,,missing_in_image_read,mup_bio_fungicide-00045,mup_bio_fungicide,uses,,,third_read
+11,Trichoderma viride 1.50% WP (T Stanes Tv-1 Strain Accession No. MTCC 5170),Groundnut,-,,value_differs,mup_bio_fungicide-00055,mup_bio_fungicide,uses,,,third_read
+11,Trichoderma viride 1.50% WP (T Stanes Tv-1 Strain Accession No. MTCC 5170),Wheat,-,,value_differs,mup_bio_fungicide-00056,mup_bio_fungicide,uses,,,third_read
+12,(continued),Chilli,Seedling dip treatment: Dip roots of the seedlings for 20 minutes at the time of transplanting. Soil Application:Mix 3.0 kg Trichoderma viride1.50% with 100 kg of properly decomposed farmyard manure and spread uniformly over a hectare of land at the time of crop transplanting and at the time of flowering.,,missing_in_image_read,mup_bio_fungicide-00058,mup_bio_fungicide,uses,,,third_read
+13,(continued),Chili seedlings,,Nil,missing_in_script,,mup_bio_fungicide,uses,,,third_read
+13,(continued),Pigeon pea,,Nil,missing_in_script,,mup_bio_fungicide,uses,,,third_read
+13,(continued),Urd bean,,Nil,missing_in_script,,mup_bio_fungicide,uses,,,third_read
+13,Trichoderma viride 1.0% WP with 62.5 kg FYM and broadcast uniformly over a hectare of land and irrigate the field immediately,Chili seedlings,Nil,,missing_in_image_read,mup_bio_fungicide-00061,mup_bio_fungicide,uses,,,third_read
+13,Trichoderma viride 1.0% WP with 62.5 kg FYM and broadcast uniformly over a hectare of land and irrigate the field immediately,Pigeon pea,Nil,,missing_in_image_read,mup_bio_fungicide-00063,mup_bio_fungicide,uses,,,third_read
+13,Trichoderma viride 1.0% WP with 62.5 kg FYM and broadcast uniformly over a hectare of land and irrigate the field immediately,Urd bean,Nil,,missing_in_image_read,mup_bio_fungicide-00062,mup_bio_fungicide,uses,,,third_read
+14,"Trichoderma viride 1.0% WP (Strain T-14 in house isolate of M/s Indore Biotech Inputs & Research (P) Ltd., Indore)",Chickpea,-,,value_differs,mup_bio_fungicide-00064,mup_bio_fungicide,uses,,,third_read
+14,"Trichoderma viride 1.0% WP (Strain T-14 in house isolate of M/s Indore Biotech Inputs & Research (P) Ltd., Indore)",Paddy,-,,value_differs,mup_bio_fungicide-00065,mup_bio_fungicide,uses,,,third_read
+14,"Trichoderma viride 1.5% LF (Strain No. TV-1, Accession No. MTCC 5170)",Tomato,-,Dilutionin water-,value_differs,mup_bio_fungicide-00066,mup_bio_fungicide,uses,,,third_read
+15,(continued),Tomato,,,missing_in_image_read,mup_bio_fungicide-00067,mup_bio_fungicide,uses,,,third_read
+15,Trichoderma viride 1.0% WP(IPL/VT/101),Cauliflower r,-,,value_differs,mup_bio_fungicide-00072,mup_bio_fungicide,uses,,,third_read
+15,"Trichoderma viride 1.5% WP (Strain No. IIHR-TV-5, Accession No. ITCC 6889)",Brinjal,Treat the seed with Trichoderma viride 1.5% WP @ 20 gm/kg of seeds & treat the nursery beds with the Trichoderma viride 1.5% WP @ 50 gm/sq.m and apply Trichoderma viride 1.5% WP @ 5 kg/ha enriched FYM*@5tons/ha to the soil before transplanting.,,value_differs,mup_bio_fungicide-00069,mup_bio_fungicide,uses,,,third_read
+15,"Trichoderma viride 1.5% WP (Strain No. IIHR-TV-5, Accession No. ITCC 6889)",Carrot,Treat the seed with Trichoderma viride 1.5% WP @ 20 gm/kg of seeds and apply Trichoderma viride 1.5% WP @ 5 kg/ha enriched FYM* @ 5 tons/ha to the soil before sowing.,,value_differs,mup_bio_fungicide-00070,mup_bio_fungicide,uses,,,third_read
+15,"Trichoderma viride 1.5% WP (Strain No. IIHR-TV-5, Accession No. ITCC 6889)",Okra,Treat the seed with Trichoderma viride 1.5% WP @ 20 gm/kg of seeds and apply Trichoderma viride 1.5% WP @ 5 kg/ha enriched FYM* @ 5 tons/ha to the soil before sowing.,,value_differs,mup_bio_fungicide-00071,mup_bio_fungicide,uses,,,third_read
+15,"Trichoderma viride 1.5% WP (Strain No. IIHR-TV-5, Accession No. ITCC 6889)",Tomato,Treat the seed with Trichoderma viride1.5% WP @ 20 gm/kg of seeds & treat the nursery beds with the Trichoderma viride 1.5% WP @ 50 gm/sq.m and apply Trichoderma viride 1.5% WP @ 5 kg/ha enriched FYM* @ 5 tons/ha to the soil before transplanting.,,value_differs,mup_bio_fungicide-00068,mup_bio_fungicide,uses,,,third_read
+16,(continued),Brinjal,,,missing_in_script,,mup_bio_fungicide,uses,,,third_read
+16,Trichoderma viride 1.0% WP with 62.5 kg FYM and broadcast uniformly over a hectare of land and irrigate the field immediately,Brinjal,-,,missing_in_image_read,mup_bio_fungicide-00074,mup_bio_fungicide,uses,,,third_read
+18,Trichoderma viride 1.0% WP,Bengal gram,-,,missing_in_image_read,mup_bio_fungicide-00083,mup_bio_fungicide,uses,,,third_read
+3,"Bacillus thuringiensis var. galleriae 1593 M serotype H 59 5b, 1.3% flowable concentrate Potency 1500 IU/mg",Bhindi,,-,missing_in_script,,mup_bio_insecticide,uses,,,third_read
+3,"Bacillus thuringiensis var. galleriae 1593 M serotype H 59 5b, 1.3% flowable concentrate Potency 1500 IU/mg",Bhindi (Okra),-,,missing_in_image_read,mup_bio_insecticide-00025,mup_bio_insecticide,uses,,,third_read
+4,"Bacillus thuringiensis serovar kurstaki (3a, 3b, 3c) 5.0% WP Potency 55000 SU (Spodoptera unit based) (5x107 spore/mg)",Cotton,-,,missing_in_image_read,mup_bio_insecticide-00038,mup_bio_insecticide,uses,,,third_read
+4,"Bacillus thuringiensis serovar kurstaki (3a, 3b, 3c) 5.0% WP Potency 55000 SU (Spodoptera unit based) (5x10^7 spore/mg)",Cotton,,-,missing_in_script,,mup_bio_insecticide,uses,,,third_read
+6,"Bacillus firmus 1.5% AS (CFU count: 1 × 10^8 /ml Min.) Strain name: AMMFA-BF1, NCMR Accession number MCC 0584)",Tomato,,--,missing_in_script,,mup_bio_insecticide,uses,,,third_read
+6,"Bacillus firmus 1.5% AS (CFU count: 1 × 10⁸ /ml Min.) Strain name: AMMFA-BF1, NCMR Accession number MCC 0584)",Tomato,--,,missing_in_image_read,mup_bio_insecticide-00059,mup_bio_insecticide,uses,,,third_read
+6,"Bacillus thuringiensis var. kurstaki 10% WSL (CFU: 2x109 /gm min.) Strain- NBAIR-BtG4, Accession no- JN120763, JN120765, Potency- 14245 IU/ml min.",Pigeon Pea,12 hrs,,missing_in_image_read,mup_bio_insecticide-00058,mup_bio_insecticide,uses,,,third_read
+6,"Bacillus thuringiensis var. kurstaki 10% WSL (CFU: 2x10^9 /gm min.) Strain- NBAIR-BtG4, Accession no- JN120763, JN120765, Potency- 14245 IU/ml min.",Pigeon Pea,,12 hrs,missing_in_script,,mup_bio_insecticide,uses,,,third_read
+7,"Beauveria bassiana 1.0% WP (1x108 CFU/gm min), Strain No. SVBPU/CSP/Bb-10, Accession No. ITCC- 7520",Chick pea,-,,missing_in_image_read,mup_bio_insecticide-00070,mup_bio_insecticide,uses,,,third_read
+7,"Beauveria bassiana 1.0% WP (1x109 CFU/gm min), Strain No. IPL/BB/MI/01",Okra (Bhindi),-,,missing_in_image_read,mup_bio_insecticide-00069,mup_bio_insecticide,uses,,,third_read
+7,"Beauveria bassiana 1.0% WP (1x10^8 CFU/gm min), Strain No. SVBPU/CSP/Bb-10, Accession No. ITCC-7520",Chick pea,,-,missing_in_script,,mup_bio_insecticide,uses,,,third_read
+7,"Beauveria bassiana 1.0% WP (1x10^9 CFU/gm min), Strain No. IPL/BB/MI/01",Okra (Bhindi),,-,missing_in_script,,mup_bio_insecticide,uses,,,third_read
+7,"Beauveria bassiana 1.0% WP, Strain No: NBRI – 9947 (1x108 CFU/gm Min.)",Chick pea,-,,missing_in_image_read,mup_bio_insecticide-00068,mup_bio_insecticide,uses,,,third_read
+7,"Beauveria bassiana 1.0% WP, Strain No: NBRI – 9947 (1x10^8 CFU/gm Min.)",Chick pea,,-,missing_in_script,,mup_bio_insecticide,uses,,,third_read
+7,"Beauveria bassiana 1.15% WP (1x108 /gm min) Accession No – NAIMCC-F-03045, Strain No. NBAIM, MAU.",Rice,-,,missing_in_image_read,mup_bio_insecticide-00066,mup_bio_insecticide,uses,,,third_read
+7,"Beauveria bassiana 1.15% WP (1x108 /gm min) Strain ICAR, Research Complex, Umiam, Meghalaya, Accession No – NAIMCC-F-03045",Rice,-,,missing_in_image_read,mup_bio_insecticide-00065,mup_bio_insecticide,uses,,,third_read
+7,"Beauveria bassiana 1.15% WP (1x108 /spores/ml) Strain BCRL, Accession No – BCRL Bbpx-6892",Cabbage,NA,,missing_in_image_read,mup_bio_insecticide-00067,mup_bio_insecticide,uses,,,third_read
+7,"Beauveria bassiana 1.15% WP (1x10^8 /gm min) Accession No – NAIMCC-F-03045, Strain No. NBAIM, MAU.",Rice,,-,missing_in_script,,mup_bio_insecticide,uses,,,third_read
+7,"Beauveria bassiana 1.15% WP (1x10^8 /gm min) Strain ICAR, Research Complex, Umiam, Meghalaya, Accession No – NAIMCC-F-03045",Rice,,-,missing_in_script,,mup_bio_insecticide,uses,,,third_read
+7,"Beauveria bassiana 1.15% WP (1x10^8 /spores/ml) Strain BCRL, Accession No – BCRL Bbpx-6892",Cabbage,,NA,missing_in_script,,mup_bio_insecticide,uses,,,third_read
+7,"Beauveria bassiana 1.15% WP. (1x108 /gm min) Strain BB-ICAR-RJP, Accession No – MCC 1022",Rice,,,missing_in_image_read,mup_bio_insecticide-00063,mup_bio_insecticide,uses,,,third_read
+7,"Beauveria bassiana 1.15% WP. (1x10^8 /gm min) Strain BB-ICAR-RJP, Accession No – MCC 1022",Rice,,,missing_in_script,,mup_bio_insecticide,uses,,,third_read
+8,Beauveria bassiana 1.15% WP (1X106 CFU /gm min),Cotton,-,,missing_in_image_read,mup_bio_insecticide-00078,mup_bio_insecticide,uses,,,third_read
+8,Beauveria bassiana 1.15% WP (1x108 /gm min) Accession No – NAIMCC-F-03048,Chick pea,-,,missing_in_image_read,mup_bio_insecticide-00075,mup_bio_insecticide,uses,,,third_read
+8,Beauveria bassiana 1.15% WP (1X10^6 CFU /gm min),Cotton,,-,missing_in_script,,mup_bio_insecticide,uses,,,third_read
+8,Beauveria bassiana 1.15% WP (1x10^8 /gm min) Accession No – NAIMCC-F-03048,Chick pea,,-,missing_in_script,,mup_bio_insecticide,uses,,,third_read
+8,Beauveria bassiana 1.5% Liquid Formulation (CFU count 10X108) Accession No.MTCC-5171,Tomato,-,,missing_in_image_read,mup_bio_insecticide-00077,mup_bio_insecticide,uses,,,third_read
+8,Beauveria bassiana 1.5% Liquid Formulation (CFU count 10X10^8) Accession No.MTCC-5171,Tomato,,-,missing_in_script,,mup_bio_insecticide,uses,,,third_read
+8,"Beauveria bassiana 5.0% WP, (1x108 CFU/gm min) Strain IARI, Accession No. ITCC-7353",Cabbage,-,,missing_in_image_read,mup_bio_insecticide-00071,mup_bio_insecticide,uses,,,third_read
+8,"Beauveria bassiana 5.0% WP, (1x10^8 CFU/gm min) Strain IARI, Accession No. ITCC-7353",Cabbage,,-,missing_in_script,,mup_bio_insecticide,uses,,,third_read
+8,"Metarhizium anisopliae 1% WP (1x108 CFU/gm min) Strain No. IPL/KC/44, Accession No. ITCC-6895.",Brinjal,-,,missing_in_image_read,mup_bio_insecticide-00081,mup_bio_insecticide,uses,,,third_read
+8,"Metarhizium anisopliae 1% WP (1x10^8 CFU/gm min) Strain No. IPL/KC/44, Accession No. ITCC-6895.",Brinjal,,-,missing_in_script,,mup_bio_insecticide,uses,,,third_read
+9,"Metarhizium anisopliae 1.0% WP (1x108 CFU/gm min) Strain No. IPL/KC/44 (Own R & D Isolate), Accession No. 6895.",Brinjal,-,,missing_in_image_read,mup_bio_insecticide-00083,mup_bio_insecticide,uses,,,third_read
+9,"Metarhizium anisopliae 1.0% WP (1x10^8 CFU/gm min) Strain No. IPL/KC/44 (Own R & D Isolate), Accession No. 6895.",Brinjal,,-,missing_in_script,,mup_bio_insecticide,uses,,,third_read
+9,Metarhizium anisopliae 1.15% WP (1x108 CFU/gm min) Accession No. MTCC – 5173,Rice,-,,missing_in_image_read,mup_bio_insecticide-00082,mup_bio_insecticide,uses,,,third_read
+9,"Metarhizium anisopliae 1.15% WP (1x108 CFU/gm min) Strain No. AAI, Allahabad, Accession No. NAIMCC-F-03037.",Chickpea,--,,missing_in_image_read,mup_bio_insecticide-00084,mup_bio_insecticide,uses,,,third_read
+9,Metarhizium anisopliae 1.15% WP (1x10^8 CFU/gm min) Accession No. MTCC – 5173,Rice,,-,missing_in_script,,mup_bio_insecticide,uses,,,third_read
+9,"Metarhizium anisopliae 1.15% WP (1x10^8 CFU/gm min) Strain No. AAI, Allahabad, Accession No. NAIMCC-F-03037.",Chickpea,,--,missing_in_script,,mup_bio_insecticide,uses,,,third_read
+9,"Metarhizium anisopliae 10% GR (CFU count 1 X 108 /gm. min.) Strain BCRL– Me, Accession No. ITCC 6911",Potato,NA,,missing_in_image_read,mup_bio_insecticide-00087,mup_bio_insecticide,uses,,,third_read
+9,"Metarhizium anisopliae 10% GR (CFU count 1 X 10^8 /gm. min.) Strain BCRL– Me, Accession No. ITCC 6911",Potato,,NA,missing_in_script,,mup_bio_insecticide,uses,,,third_read
+9,"Pseudomonas fluorescens 1.0% WP (Strain No. IIHR-PF-2, Accession No. ITCC- B0034)",Tomato,Treat the seed with Pseudomonas fluorescens 1.0% WP @ 20 gm/kg of seeds & treat the nursery beds with the Pseudomonas fluorescens 1.0% WP @ 50 gm/sq.m and apply Pseudomonas fluorescens 1.0% WP @ 5 kg/ha enriched FYM* @ 5 tons/ha to the soil before transplanting.,,value_differs,mup_bio_insecticide-00088,mup_bio_insecticide,uses,,,third_read
+11,(continued),Acid lime,planting and at an interval of 3 months after planting for a period of one year,,missing_in_image_read,mup_bio_insecticide-00102,mup_bio_insecticide,uses,,,third_read
+11,(continued),Papaya,Apply 2 Kg Nemastin enriched FYM @ 2 Kg/pant at the time of planting and at an interval of 3 months after planting for a period of one year,,value_differs,mup_bio_insecticide-00103,mup_bio_insecticide,uses,,,third_read
+11,Trichoderma harzianum 1.5% WP (Strain No. IIHR-TV-5 Accessions No. ITCC 6889),Brinjal,Treat the seed with Trichoderma harzianum 1.5% WP @ 20 gm/kg of seeds & treat the nursery beds with the Trichoderma harzianum 1.5% WP @ 50 gm/sq.m and also apply Trichoderma harzianum 1.5% WP @ 5 kg/ha enriched FYM* @ 5 tons/ha to the soil before transplanting.,,value_differs,mup_bio_insecticide-00106,mup_bio_insecticide,uses,,,third_read
+11,Trichoderma harzianum 1.5% WP (Strain No. IIHR-TV-5 Accessions No. ITCC 6889),Carrot,Treat the seed with Trichoderma harzianum 1.5%,,value_differs,mup_bio_insecticide-00107,mup_bio_insecticide,uses,,,third_read
+11,Trichoderma harzianum 1.5% WP (Strain No. IIHR-TV-5 Accessions No. ITCC 6889),Okra,Treat the seed with Trichoderma harzianum 1.5% WP @ 20 gm/kg of seeds & treat the nursery beds with the Trichoderma harzianum 1.5% WP @ 50 gm/sq.m and also apply Trichoderma harzianum 1.5% WP @ 5 kg/ha enriched FYM* @ 5 tons/ha to the soil before transplanting.,,value_differs,mup_bio_insecticide-00108,mup_bio_insecticide,uses,,,third_read
+11,Trichoderma harzianum 1.5% WP (Strain No. IIHR-TV-5 Accessions No. ITCC 6889),Tomato,Treat the seed with Trichoderma harzianum 1.5% WP @ 20 gm/kg of seeds & treat the nursery beds with the Trichoderma harzianum 1.5% WP @ 50gm/sq.m and also apply Trichoderma harzianum 1.5% WP @ 5kg/ha enriched FYM* @ 5 tons/ha to the soil before transplanting.,,value_differs,mup_bio_insecticide-00105,mup_bio_insecticide,uses,,,third_read
+11,Trichoderma viride 1.5% WP (Strain No. IIHR-TV-5 Accessions No. ITCC 6889),Tomato,Treat the seeds with Trichoderma viride l.5% WP @ 20 gm/kg of seeds & nursery beds with the Trichoderma viride l.5 % WP @ 50 gm/sq.m. and also apply Trichoderma viride 1.5% WP (@ 5 kg/ha enriched FYM*,,value_differs,mup_bio_insecticide-00109,mup_bio_insecticide,uses,,,third_read
+12,(continued),Brinjal,Treat the seeds with Trichoderma viride l.5% WP @ 20 gm/kg of seeds & nursery beds with the Trichoderma viride l.5% WP @ 50 gm/sq.m. and also apply Trichoderma viride 1.5% WP (@ 5 kg/ha enriched FYM* @ 5 tons/ha to the soil before transplanting.,,value_differs,mup_bio_insecticide-00110,mup_bio_insecticide,uses,,,third_read
+12,(continued),Carrot,Treat the seeds with Trichoderma viride l.5 % W P @ 20 gm/kg of seeds and apply Trichoderma viride 1.5% WP (@ 5 kg/ha enriched FYM* @ 5 tons/ha to the soil before Planting’.,,value_differs,mup_bio_insecticide-00111,mup_bio_insecticide,uses,,,third_read
+12,(continued),Okra,Treat the seeds with Trichoderma viride l.5 % W P @ 20 gm/kg of seeds and apply Trichoderma viride 1.5% WP (@ 5 kg/ha enriched FYM* @ 5 tons/ha to the soil before Planting’.,,value_differs,mup_bio_insecticide-00112,mup_bio_insecticide,uses,,,third_read
+12,"Verticillium chlamydosporium 1.0% WP, (2x106 CFU/gm min) Strain – IIHR-VC-3 Accession No – ITCC-6898",Brinjal,Treat the seeds with Verticillium chlamydosporium 1.0% WP @ 20 gm/kg of seeds & nursery beds with the Verticillium chlamydosporium 1.0% WP @ 50 gm/sq.m and also apply Verticillium chlamydosporium 1.0% WP @ 5 kg/ha enriched FYM* @ 5 tons/ha to the soil before transplanting.,,missing_in_image_read,mup_bio_insecticide-00114,mup_bio_insecticide,uses,,,third_read
+12,"Verticillium chlamydosporium 1.0% WP, (2x106 CFU/gm min) Strain – IIHR-VC-3 Accession No – ITCC-6898",Carrot,Treat the seeds with Verticillium chlamydosporium 1.0% WP @ 20 gm/kg of seeds and apply Verticillium chlamydosporium 1.0% WP @ 5 kg/ha enriched FYM* @ 5 tons/ha to the soil before transplanting.,,missing_in_image_read,mup_bio_insecticide-00115,mup_bio_insecticide,uses,,,third_read
+12,"Verticillium chlamydosporium 1.0% WP, (2x106 CFU/gm min) Strain – IIHR-VC-3 Accession No – ITCC-6898",Okra,Treat the seeds with Verticillium chlamydosporium 1.0% WP @ 20 gm/kg of seeds and apply Verticillium chlamydosporium 1.0% WP @ 5 kg/ha enriched FYM * @ 5 tons/ha to the soil before transplanting.,,missing_in_image_read,mup_bio_insecticide-00116,mup_bio_insecticide,uses,,,third_read
+12,"Verticillium chlamydosporium 1.0% WP, (2x106 CFU/gm min) Strain – IIHR-VC-3 Accession No – ITCC-6898",Tomato,Treat the seeds with Verticillium chlamydosporium 1.0% WP @ 20 gm/kg of seeds & nursery beds with the Verticillium chlamydosporium 1.0% WP @ 50 gm/sq.m and also apply Verticillium chlamydosporium 1.0% WP @ 5 kg/ha enriched FYM* @ 5 tons/ha to the soil before transplanting.,,missing_in_image_read,mup_bio_insecticide-00113,mup_bio_insecticide,uses,,,third_read
+12,"Verticillium chlamydosporium 1.0% WP, (2x10^6 CFU/gm min) Strain – IIHR-VC-3 Accession No – ITCC-6898",Brinjal,,,missing_in_script,,mup_bio_insecticide,uses,,,third_read
+12,"Verticillium chlamydosporium 1.0% WP, (2x10^6 CFU/gm min) Strain – IIHR-VC-3 Accession No – ITCC-6898",Carrot,,,missing_in_script,,mup_bio_insecticide,uses,,,third_read
+12,"Verticillium chlamydosporium 1.0% WP, (2x10^6 CFU/gm min) Strain – IIHR-VC-3 Accession No – ITCC-6898",Okra,,,missing_in_script,,mup_bio_insecticide,uses,,,third_read
+12,"Verticillium chlamydosporium 1.0% WP, (2x10^6 CFU/gm min) Strain – IIHR-VC-3 Accession No – ITCC-6898",Tomato,,,missing_in_script,,mup_bio_insecticide,uses,,,third_read
+12,"Verticillium lecanii 1.15%WP, (1x108 CFU/gm min) Strain – AS MEGH-VL Accession No – MCC-1028",Citrus,-,,missing_in_image_read,mup_bio_insecticide-00118,mup_bio_insecticide,uses,,,third_read
+12,"Verticillium lecanii 1.15%WP, (1x108 CFU/gm min) Strain – AS MEGH-VL Accession No – MCC-1028",Cotton,-,,missing_in_image_read,mup_bio_insecticide-00117,mup_bio_insecticide,uses,,,third_read
+12,"Verticillium lecanii 1.15%WP, (1x10^8 CFU/gm min) Strain – AS MEGH-VL Accession No – MCC-1028",Citrus,,-,missing_in_script,,mup_bio_insecticide,uses,,,third_read
+12,"Verticillium lecanii 1.15%WP, (1x10^8 CFU/gm min) Strain – AS MEGH-VL Accession No – MCC-1028",Cotton,,-,missing_in_script,,mup_bio_insecticide,uses,,,third_read
+13,"Nuclear Polyhedrosis Virus of Helicoverpa armigera 2.0% AS, Strain No. GBS/HNPV -01 (1x109 POB/ml Min.)",Gram,-,,missing_in_image_read,mup_bio_insecticide-00126,mup_bio_insecticide,uses,,,third_read
+13,"Nuclear Polyhedrosis Virus of Helicoverpa armigera 2.0% AS, Strain No. GBS/HNPV -01 (1x109 POB/ml Min.)",Pigeon pea,-,,missing_in_image_read,mup_bio_insecticide-00125,mup_bio_insecticide,uses,,,third_read
+13,"Nuclear Polyhedrosis Virus of Helicoverpa armigera 2.0% AS, Strain No. GBS/HNPV -01 (1x10^9 POB/ml Min.)",Gram,,-,missing_in_script,,mup_bio_insecticide,uses,,,third_read
+13,"Nuclear Polyhedrosis Virus of Helicoverpa armigera 2.0% AS, Strain No. GBS/HNPV -01 (1x10^9 POB/ml Min.)",Pigeon pea,,-,missing_in_script,,mup_bio_insecticide,uses,,,third_read
+13,"Verticillium Lecanii 1.50% Liquid Formulation, (1x108 CFU/ml. min.) Strain – T Stanes VI-1, Accession No – MTCC-5172",Tomato,-,,missing_in_image_read,mup_bio_insecticide-00119,mup_bio_insecticide,uses,,,third_read
+13,"Verticillium Lecanii 1.50% Liquid Formulation, (1x10^8 CFU/ml. min.) Strain – T Stanes VI-1, Accession No – MTCC-5172",Tomato,,-,missing_in_script,,mup_bio_insecticide,uses,,,third_read
+13,"Verticillium lecanii 5.0% SC, (1x108 CFU/gm Min.) Strain – Own Red Isolate, Strain No. VI-17874, MTCC No.5716",Rice,-,,missing_in_image_read,mup_bio_insecticide-00122,mup_bio_insecticide,uses,,,third_read
+13,"Verticillium lecanii 5.0% SC, (1x10^8 CFU/gm Min.) Strain – Own Red Isolate, Strain No. VI-17874, MTCC No.5716",Rice,,-,missing_in_script,,mup_bio_insecticide,uses,,,third_read
+15,"Paecilomyces lilacinus 01.50% LF (CFU count 1x108/ml min.)(Accession No. MTCC No. 5175, T-Stanes PI-1 Strain)",Tomato,-,,missing_in_image_read,mup_bio_insecticide-00143,mup_bio_insecticide,uses,,,third_read
+15,"Paecilomyces lilacinus 01.50% LF (CFU count 1x10^8/ml min.)(Accession No. MTCC No. 5175, T-Stanes PI-1 Strain)",Tomato,,-,missing_in_script,,mup_bio_insecticide,uses,,,third_read
+17,"Bacillus thuringiensis var. israelensis, Serotype H-14, 5% WP Potency 2000 ITU/mg",Area and Breeding (Habitat),Recommended application Frequency,,missing_in_image_read,mup_bio_insecticide-00170,mup_bio_insecticide,uses,,,third_read
+17,"Bacillus thuringiensis var. israelensis, Serotype H-14, 5% WP Potency 2000 ITU/mg",Cement tanks,Fortnightly,,value_differs,mup_bio_insecticide-00172,mup_bio_insecticide,uses,,,third_read
+17,"Bacillus thuringiensis var. israelensis, Serotype H-14, 5% WP Potency 2000 ITU/mg",Drains with polluted stagnant or flowing very slowly,Weekly/Fortnightly,,value_differs,mup_bio_insecticide-00180,mup_bio_insecticide,uses,,,third_read
+17,"Bacillus thuringiensis var. israelensis, Serotype H-14, 5% WP Potency 2000 ITU/mg",Flood prone polluted cesspits and ditches,Weekly,,value_differs,mup_bio_insecticide-00179,mup_bio_insecticide,uses,,,third_read
+17,"Bacillus thuringiensis var. israelensis, Serotype H-14, 5% WP Potency 2000 ITU/mg",Ornamental fountains,Fortnightly,,value_differs,mup_bio_insecticide-00177,mup_bio_insecticide,uses,,,third_read
+17,"Bacillus thuringiensis var. israelensis, Serotype H-14, 5% WP Potency 2000 ITU/mg",Paddy fields,Weekly,,value_differs,mup_bio_insecticide-00175,mup_bio_insecticide,uses,,,third_read
+17,"Bacillus thuringiensis var. israelensis, Serotype H-14, 5% WP Potency 2000 ITU/mg",Pits and ditches,Weekly,,value_differs,mup_bio_insecticide-00174,mup_bio_insecticide,uses,,,third_read
+17,"Bacillus thuringiensis var. israelensis, Serotype H-14, 5% WP Potency 2000 ITU/mg",Pokhars small kaccha or cement tanks with low walls,Weekly,,value_differs,mup_bio_insecticide-00173,mup_bio_insecticide,uses,,,third_read
+17,"Bacillus thuringiensis var. israelensis, Serotype H-14, 5% WP Potency 2000 ITU/mg",River bed pool,Weekly,,value_differs,mup_bio_insecticide-00171,mup_bio_insecticide,uses,,,third_read
+17,"Bacillus thuringiensis var. israelensis, Serotype H-14, 5% WP Potency 2000 ITU/mg",Semi polluted pits,Weekly,,value_differs,mup_bio_insecticide-00176,mup_bio_insecticide,uses,,,third_read
+17,"Bacillus thuringiensis var. israelensis, Serotype H-14, 5% WP Potency 2000 ITU/mg",Septic tanks,Weekly/Fortnightly,,value_differs,mup_bio_insecticide-00178,mup_bio_insecticide,uses,,,third_read
+17,"Bacillus thuringiensis var. israelensis, Strain Designation- ABIL, Accession No. NAMICC-B01318 (CFU Count- 4.8 x 108) Serotyp H-14, 5% WP Potency 7000 ITU/mg","Anopheles species, Culex species, Aedes",-,,missing_in_image_read,mup_bio_insecticide-00181,mup_bio_insecticide,uses,,,third_read
+17,"Bacillus thuringiensis var. israelensis, Strain Designation- ABIL, Accession No. NAMICC-B01318 (CFU Count- 4.8 x 10^8) Serotyp H-14, 5% WP Potency 7000 ITU/mg","Anopheles species, Culex species, Aedes",,-,missing_in_script,,mup_bio_insecticide,uses,,,third_read
+19,"Bacillus sphaericus 1593 M serotype H 59 5b, 1.3% Flowable concentrate Potency 13000 IU/mg","Anopheles species, Culex species",-,,missing_in_image_read,mup_bio_insecticide-00190,mup_bio_insecticide,uses,,,third_read
+19,"Bacillus sphaericus 1593 M serotype H 59 5b, 1.3% Flowable concentrate Potency 13000 IU/mg","Casuarinas pits, unused wells, unused overhead tanks, Domestic wells (Not for drinking requirements)",,-,missing_in_script,,mup_bio_insecticide,uses,,,third_read
+19,"Bacillus sphaericus 1593 M serotype H 59 5b, 1.3% Flowable concentrate Potency 13000 IU/mg","For Drains, Cesspits Cesspools, paddy fields, ponds",,-,missing_in_script,,mup_bio_insecticide,uses,,,third_read
+6,(continued),,,-,missing_in_script,,mup_fungicide,uses,,,third_read
+6,(continued),Sugar beet,-,,missing_in_image_read,mup_fungicide-00063,mup_fungicide,uses,,,third_read
+7,(continued),,,Only one time seed treatment required,missing_in_script,,mup_fungicide,uses,,,third_read
+7,(continued),Wheat,Only one time seed treatment required,,missing_in_image_read,mup_fungicide-00086,mup_fungicide,uses,,,third_read
+8,Copper oxychloride 50% WP,,,-,missing_in_script,,mup_fungicide,uses,,,third_read
+16,(continued),Tomato,,,missing_in_image_read,mup_fungicide-00222,mup_fungicide,uses,,,third_read
+19,(continued),,,-,missing_in_script,,mup_fungicide,uses,,,third_read
+19,(continued),Groundnut,-,,missing_in_image_read,mup_fungicide-00261,mup_fungicide,uses,,,third_read
+25,(continued),,,15,missing_in_script,,mup_fungicide,uses,,,third_read
+32,(continued),Potato,-,,value_differs,mup_fungicide-00378,mup_fungicide,uses,,,third_read
+37,Tebuconazole 5.4% w/w FS,Chickpea,-,Seed dresser,value_differs,mup_fungicide-00424,mup_fungicide,uses,,,third_read
+37,Tebuconazole 5.4% w/w FS,Groundnut,-,Seed dresser,value_differs,mup_fungicide-00423,mup_fungicide,uses,,,third_read
+37,Tebuconazole 5.4% w/w FS,Wheat,,Seed dresser,value_differs,mup_fungicide-00425,mup_fungicide,uses,,,third_read
+39,(continued),Soybean,28,,missing_in_image_read,mup_fungicide-00446,mup_fungicide,uses,,,third_read
+43,Ziram 80%WP,,,--,missing_in_script,,mup_fungicide,uses,,,third_read
+47,(continued),Tomato,,,missing_in_image_read,mup_fungicide-00556,mup_fungicide,uses,,,third_read
+52,(continued),Rice,,,missing_in_image_read,mup_fungicide-00614,mup_fungicide,uses,,,third_read
+57,Carboxin37.5%+ Thiram37.5%WS,Soybean,Being seed treatment,Being seed treatment waiting not required,value_differs,mup_fungicide-00686,mup_fungicide,uses,,,third_read
+75,(continued),,,Not less than7 weeks,missing_in_script,,mup_fungicide,uses,,,third_read
+75,(continued),Tobacco Nursery,Not less than7 weeks,,missing_in_image_read,mup_fungicide-00887,mup_fungicide,uses,,,third_read
+84,Sedaxane 2.2% w/w + Fludioxonil 2.2% w/w + Thiamethoxam 22.8%w/w FS,Cotton,,"Seed treatment is done at the time of sowing, hence waiting period is not applicable.",value_differs,mup_fungicide-00985,mup_fungicide,uses,,,third_read
+85,(continued),,,,missing_in_script,,mup_fungicide,uses,,,third_read
+85,(continued),Cotton,,,missing_in_image_read,mup_fungicide-00986,mup_fungicide,uses,,,third_read
+90,(continued),,,,missing_in_script,,mup_fungicide,uses,,,third_read
+91,(continued),Cucumber,05 days,,missing_in_image_read,mup_fungicide-01059,mup_fungicide,uses,,,third_read
+91,(continued),Grape,14 days,,missing_in_image_read,mup_fungicide-01058,mup_fungicide,uses,,,third_read
+91,(continued),Potato,20 days,,missing_in_image_read,mup_fungicide-01057,mup_fungicide,uses,,,third_read
+91,(continued),Tomato,5 days,,missing_in_image_read,mup_fungicide-01056,mup_fungicide,uses,,,third_read
+91,Valifenalate 6% + Mancozeb 60% WG,Cucumber,,05 days,missing_in_script,,mup_fungicide,uses,,,third_read
+91,Valifenalate 6% + Mancozeb 60% WG,Grape,,14 days,missing_in_script,,mup_fungicide,uses,,,third_read
+91,Valifenalate 6% + Mancozeb 60% WG,Potato,,20 days,missing_in_script,,mup_fungicide,uses,,,third_read
+91,Valifenalate 6% + Mancozeb 60% WG,Tomato,,5 days,missing_in_script,,mup_fungicide,uses,,,third_read
+8,(continued),,,,missing_in_script,,mup_herbicide,uses,,,third_read
+9,(continued),,,,missing_in_script,,mup_herbicide,uses,,,third_read
+11,(continued),Non crop land,-,,missing_in_image_read,mup_herbicide-00055,mup_herbicide,uses,,,third_read
+11,"2,4-D Ethyl Ester 20 % WP",Sorghum,,-,value_differs,mup_herbicide-00064,mup_herbicide,uses,,,third_read
+13,(continued),,,,missing_in_script,,mup_herbicide,uses,,,third_read
+17,(continued),,,,missing_in_script,,mup_herbicide,uses,,,third_read
+20,(continued),,,,missing_in_script,,mup_herbicide,uses,,,third_read
+21,(continued),,,,missing_in_script,,mup_herbicide,uses,,,third_read
+22,(continued),,,,missing_in_script,,mup_herbicide,uses,,,third_read
+29,(continued),,,60,missing_in_script,,mup_herbicide,uses,,,third_read
+29,(continued),Sugarcane,60,,missing_in_image_read,mup_herbicide-00166,mup_herbicide,uses,,,third_read
+52,(continued),,,,missing_in_script,,mup_herbicide,uses,,,third_read
+53,(continued),,,,missing_in_script,,mup_herbicide,uses,,,third_read
+55,(continued),,,,missing_in_script,,mup_herbicide,uses,,,third_read
+56,(continued),,,,missing_in_script,,mup_herbicide,uses,,,third_read
+57,(continued),,,,missing_in_script,,mup_herbicide,uses,,,third_read
+59,(continued),,,,missing_in_script,,mup_herbicide,uses,,,third_read
+63,(continued),,,,missing_in_script,,mup_herbicide,uses,,,third_read
+64,(continued),,,,missing_in_script,,mup_herbicide,uses,,,third_read
+66,(continued),,,,missing_in_script,,mup_herbicide,uses,,,third_read
+69,Penoxsulam 2% + Oxadiazon 21 % w/w SC,Paddy (Transplanted rice),78 78,78,value_differs,mup_herbicide-00390,mup_herbicide,uses,,,third_read
+79,(continued),Maize,,,missing_in_image_read,mup_herbicide-00434,mup_herbicide,uses,,,third_read
+7,(continued),Plywood,400 ml formulation per meter3 of wood,,value_differs,mup_insecticide-00055,mup_insecticide,uses,,,third_read
+7,(continued),Veneer,Mix 01 lit of formulation in 99 lit of water to make 0.025% Solution,,value_differs,mup_insecticide-00057,mup_insecticide,uses,,,third_read
+7,(continued),Wood,Mix 01 lit of formulation in 99 lit of water to make 0.025% Solution,,value_differs,mup_insecticide-00058,mup_insecticide,uses,,,third_read
+7,Brodifacoum 0.005 %w/w BB,,,,missing_in_script,,mup_insecticide,uses,,,third_read
+7,Brodifacoum 0.005 %w/w BB,"Field rats/Bandicoot rats (Bandoicota bengalensis; B. indica) Indian house rat / Black, Indian house rat/black rat/roof rat (Rattus rattus; R. meltade),","In and around premises (Residential, commercial, institutional, industrial public service premises, cold storage , Godowns, ware house, municipal locations, grain mandis, crop store rooms, burrow baiting, livestock rearing facilities, damp premises such as sewer etc.)",,missing_in_image_read,mup_insecticide-00060,mup_insecticide,uses,,,third_read
+7,Brodifacoum 0.005 %w/w BB,Pest,Manner of application /use pattern,,missing_in_image_read,mup_insecticide-00059,mup_insecticide,uses,,,third_read
+15,(continued),,,,missing_in_script,,mup_insecticide,uses,,,third_read
+15,(continued),Maize,,,missing_in_image_read,mup_insecticide-00186,mup_insecticide,uses,,,third_read
+23,(continued),,,01,missing_in_script,,mup_insecticide,uses,,,third_read
+23,(continued),Bhindi (Okra),01,,missing_in_image_read,mup_insecticide-00317,mup_insecticide,uses,,,third_read
+23,Deltamethrin 25% WDG,,,,missing_in_script,,mup_insecticide,uses,,,third_read
+23,Deltamethrin 25% WDG,"Mosquitoes (Aedes aegypti, Anopheles stephensi, Culex quinquefasciatus) Housefly (Musca domestica) Cockroaches (Periplanata americana, blatella germinica), Bed Bugs (Cimex hemipterus)",50,,missing_in_image_read,mup_insecticide-00323,mup_insecticide,uses,,,third_read
+27,(continued),Godown fumigation,hr. followed by 24 hr. complete Aeration waiting period of 24 hr.,,missing_in_image_read,mup_insecticide-00397,mup_insecticide,uses,,,third_read
+46,(continued),,,-,missing_in_script,,mup_insecticide,uses,,,third_read
+46,(continued),Bhindi (Okra),-,,missing_in_image_read,mup_insecticide-00759,mup_insecticide,uses,,,third_read
+51,(continued),Cotton,8-10 ml/kg seed,10-15 ml/kg seed,value_differs,mup_insecticide-00858,mup_insecticide,uses,,,third_read
+51,(continued),Groundnut,3 ml/kg seed,6-8 ml/kg seed,value_differs,mup_insecticide-00861,mup_insecticide,uses,,,third_read
+51,(continued),Maize,8,This is used as seed dresser,value_differs,mup_insecticide-00854,mup_insecticide,uses,,,third_read
+51,(continued),Okra (Bhindi),5.7,This is used as seed dresser,value_differs,mup_insecticide-00853,mup_insecticide,uses,,,third_read
+51,(continued),Soybean,4 ml/kg seed,6-8 ml/kg seed,value_differs,mup_insecticide-00859,mup_insecticide,uses,,,third_read
+51,(continued),Sunflower,10,This is used as seed dresser,value_differs,mup_insecticide-00855,mup_insecticide,uses,,,third_read
+51,Thiamethoxam 30 % WS (Seed treatment),Cotton,8-10 ml/kg seed,,value_differs,mup_insecticide-00865,mup_insecticide,uses,,,third_read
+51,Thiamethoxam 30 % WS (Seed treatment),Groundnut,3 ml/kg seed,,value_differs,mup_insecticide-00868,mup_insecticide,uses,,,third_read
+51,Thiamethoxam 30 % WS (Seed treatment),Maize,6 ml/kg seed,,value_differs,mup_insecticide-00863,mup_insecticide,uses,,,third_read
+51,Thiamethoxam 30 % WS (Seed treatment),Soybean,4 ml/kg seed,,value_differs,mup_insecticide-00866,mup_insecticide,uses,,,third_read
+51,Thiamethoxam 70 % WS,Cotton,430,Use as seed dresser at the time of sowing,value_differs,mup_insecticide-00870,mup_insecticide,uses,,,third_read
+51,Thiamethoxam 70 % WS,Okra (Bhindi),286,Use as seed dresser at the time of sowing,value_differs,mup_insecticide-00871,mup_insecticide,uses,,,third_read
+53,(continued),Potato,77 77,77,value_differs,mup_insecticide-00891,mup_insecticide,uses,,,third_read
+54,Zinc Phosphide 80 % Powder,For rodent control in field and residential premises (to be used under the supervision of trained personal),Mix 10 g of Zinc phosphide with 10g of edible oil and then mix with 380g of food material. Keep 10g of poisoned bait at each point.,,value_differs,mup_insecticide-00909,mup_insecticide,uses,,,third_read
+58,(continued),Paddy (Rice),21,,missing_in_image_read,mup_insecticide-00940,mup_insecticide,uses,,,third_read
+58,",",Paddy (Rice),,21,missing_in_script,,mup_insecticide,uses,,,third_read
+69,(continued),Brinjal,,,missing_in_image_read,mup_insecticide-01038,mup_insecticide,uses,,,third_read
+83,Pyraclostrobin 3.5% + Thiram 15.0% + Clothianidin 22.5% FS,Ground nut,,Not applicable for seed treatment,missing_in_script,,mup_insecticide,uses,,,third_read
+83,Pyraclostrobin 3.5% + Thiram 15.0% + Clothianidin 22.5% FS,Ground nut (Seed Treatment),Not applicable for seed treatment,,missing_in_image_read,mup_insecticide-01201,mup_insecticide,uses,,,third_read
+89,(continued),,,,missing_in_script,,mup_insecticide,uses,,,third_read
+89,(continued),Adult Mosquito,400,,missing_in_image_read,mup_insecticide-01261,mup_insecticide,uses,,,third_read
+89,2 Alphacypermethrin Impregnated long lasting nets 00.667 % w/w (200 mg/m ) (For Import only),Ready to use Impregnated Bed Net,To control mosquitoes under Public Health,,missing_in_image_read,mup_insecticide-01262,mup_insecticide,uses,,,third_read
+89,Alphacypermethrin Impregnated long lasting nets 00.667 % w/w (200 mg/m2) (For Import only),,,,missing_in_script,,mup_insecticide,uses,,,third_read
+89,Bifenthrin 10.00%WP,,,,missing_in_script,,mup_insecticide,uses,,,third_read
+89,Bifenthrin 10.00%WP,Adult Mosquito,-,,missing_in_image_read,mup_insecticide-01263,mup_insecticide,uses,,,third_read
+89,Chlorpyriphos Methyl 40 % EC,,,,missing_in_script,,mup_insecticide,uses,,,third_read
+89,Chlorpyriphos Methyl 40 % EC,-,Used to control of adult vector mosquitoes,,missing_in_image_read,mup_insecticide-01264,mup_insecticide,uses,,,third_read
+89,Cyfluthrin 10 % WP,,,,missing_in_script,,mup_insecticide,uses,,,third_read
+89,Cyfluthrin 10 % WP,Under Public Health Programme (Adult Mosquitoes),Dilute 250 gm of Cyfluthrin 10% WP in 10 litres of water to cover 500 m2 areas.,,missing_in_image_read,mup_insecticide-01265,mup_insecticide,uses,,,third_read
+89,DDT 50 % WP,,,,missing_in_script,,mup_insecticide,uses,,,third_read
+89,DDT 50 % WP,Adult mosquitoes,-,,missing_in_image_read,mup_insecticide-01267,mup_insecticide,uses,,,third_read
+89,Deltamethrin 00.15 % + Piperonyl 00.55 % EC,,,,missing_in_script,,mup_insecticide,uses,,,third_read
+89,Deltamethrin 00.15 % + Piperonyl 00.55 % EC,Adult mosquitoes,-,,missing_in_image_read,mup_insecticide-01268,mup_insecticide,uses,,,third_read
+90,(continued),,,,missing_in_script,,mup_insecticide,uses,,,third_read
+90,(continued),Adult Mosquitoes,10,,missing_in_image_read,mup_insecticide-01269,mup_insecticide,uses,,,third_read
+90,2 Deltamethrin impregnated Bed Net 55 mg/m (For Import only),Ready to use insecticide Impregnated Bed net,Mosquitoes control under Public Health,,missing_in_image_read,mup_insecticide-01272,mup_insecticide,uses,,,third_read
+90,Deltamethrin 02.50 % WP,,,,missing_in_script,,mup_insecticide,uses,,,third_read
+90,Deltamethrin 02.50 % WP,Adult Mosquitoes,1.5-2.5 Ltr./50 m2,,missing_in_image_read,mup_insecticide-01271,mup_insecticide,uses,,,third_read
+90,Deltamethrin impregnated Bed Net 55 mg/m2 (For Import only),,,,missing_in_script,,mup_insecticide,uses,,,third_read
+90,Diflubenzuron 02 % GR,,,-,missing_in_script,,mup_insecticide,uses,,,third_read
+90,Diflubenzuron 02 % GR,Mosquito larvae,-,,missing_in_image_read,mup_insecticide-01273,mup_insecticide,uses,,,third_read
+90,Fenitrothion 40 % WP,,,,missing_in_script,,mup_insecticide,uses,,,third_read
+90,Fenitrothion 40 % WP,Mosquitoes & files,80,,missing_in_image_read,mup_insecticide-01274,mup_insecticide,uses,,,third_read
+90,Lambda Cyhalothrin 9.7% w/w (10% W/V) CS,,,,missing_in_script,,mup_insecticide,uses,,,third_read
+90,Lambda Cyhalothrin 9.7% w/w (10% W/V) CS,For public health use for controlling mosquitoes transmit malaria (Anopheles culicifacies),10,,missing_in_image_read,mup_insecticide-01275,mup_insecticide,uses,,,third_read
+91,(continued),,,,missing_in_script,,mup_insecticide,uses,,,third_read
+91,(continued),"Mosquitoes (Aedes aegypti, Anopheles stephensi, Culex quinquefasciatus); Housefly (Musca domestica), Cockroaches (Periplaneta americana, Blattella germanica) and Bed bugs (Cimex hemipterus)",50,,missing_in_image_read,mup_insecticide-01277,mup_insecticide,uses,,,third_read
+91,Lambda-cyhalothrin 10 % WP,,,,missing_in_script,,mup_insecticide,uses,,,third_read
+91,Lambda-cyhalothrin 10 % WP,"Mosquito, housefly, cockroach",10,,missing_in_image_read,mup_insecticide-01281,mup_insecticide,uses,,,third_read
+91,Lambda-cyhalothrin 10 % WP,Mosquitoes,10,,missing_in_image_read,mup_insecticide-01280,mup_insecticide,uses,,,third_read
+91,Lambda-cyhalothrin 10 % WP,Pest,Dilution in water (Litre),,missing_in_image_read,mup_insecticide-01279,mup_insecticide,uses,,,third_read
+91,Novaluron 10 % EC,,,Every 12 weeks,missing_in_script,,mup_insecticide,uses,,,third_read
+91,Novaluron 10 % EC,Clean surface water,Every 12 weeks,,missing_in_image_read,mup_insecticide-01283,mup_insecticide,uses,,,third_read
+91,Novaluron 10 % EC,Polluted surface water,Every 6th week,,missing_in_image_read,mup_insecticide-01284,mup_insecticide,uses,,,third_read
+91,Pyriproxyfen 00.50 % GR,,,,missing_in_script,,mup_insecticide,uses,,,third_read
+91,Pyriproxyfen 00.50 % GR,Breeding habitats,Interval between application,,missing_in_image_read,mup_insecticide-01285,mup_insecticide,uses,,,third_read
+91,Pyriproxyfen 00.50 % GR,Clean water/Domestic containers,08 weeks,,missing_in_image_read,mup_insecticide-01286,mup_insecticide,uses,,,third_read
+91,Pyriproxyfen 00.50 % GR,Polluted/ Peri-domestic breeding habitat,08 weeks,,missing_in_image_read,mup_insecticide-01287,mup_insecticide,uses,,,third_read
+92,(continued),,,-,missing_in_script,,mup_insecticide,uses,,,third_read
+92,(continued),Mosquito breeding surface,-,,missing_in_image_read,mup_insecticide-01288,mup_insecticide,uses,,,third_read
+92,Spinosad 2.50% w/w GR,,,,missing_in_script,,mup_insecticide,uses,,,third_read
+92,Spinosad 2.50% w/w GR,"Clean water containers, plastic barrels, cement tanks, barrels, earthen pots, plastic overhead tanks, and plastic containers",0.296 g /100 L,,missing_in_image_read,mup_insecticide-01293,mup_insecticide,uses,,,third_read
+92,Spinosad 2.50% w/w GR,"Polluted water stagnant, drains cement lined “U” shaped drains, slow running / stagnant drains and waste water drains",6 g /m2 or 60 Kg/Ha,,missing_in_image_read,mup_insecticide-01292,mup_insecticide,uses,,,third_read
+92,Spinosad 20.62% w/w EC,,,,missing_in_script,,mup_insecticide,uses,,,third_read
+92,Spinosad 20.62% w/w EC,"Clean water containers, plastic barrels, cement tanks, barrels, earthen pots, plastic overhead tanks, and plastic containers",0.133 ml /100 L,,missing_in_image_read,mup_insecticide-01290,mup_insecticide,uses,,,third_read
+92,Spinosad 20.62% w/w EC,"Polluted water stagnant, drains cement lined “U” shaped drains, slow running / stagnant drains and waste water drains",0.121 ml / m2,,missing_in_image_read,mup_insecticide-01289,mup_insecticide,uses,,,third_read
+92,SPINOSAD 7.48% w/w TABLET,,,,missing_in_script,,mup_insecticide,uses,,,third_read
+92,SPINOSAD 7.48% w/w TABLET,"Domestic clean / potable waters, Clean water containers, plastic barrels, cement tanks, barrels, earthen pots, plastic overhead tanks and plastic containers",1 tab /200 L or 1/2 tab /100 L,,missing_in_image_read,mup_insecticide-01291,mup_insecticide,uses,,,third_read
+93,Allethrin 00.50 % Coil,Ready to use household insecticides,Used to control of house hold flying insect like houseflies and mosquitoes,,value_differs,mup_insecticide-01301,mup_insecticide,uses,,,third_read
+93,Alphacypermethrin 0.1 % w/w (RTU),,,,missing_in_script,,mup_insecticide,uses,,,third_read
+93,Alphacypermethrin 0.1 % w/w (RTU),"Cockroaches, Adult mosquitoes, Adult houseflies",25 - 50,,missing_in_image_read,mup_insecticide-01299,mup_insecticide,uses,,,third_read
+93,Alphacypermethrin 00.50 % Chalk,Ready to use household insecticides,To control cockroaches,,value_differs,mup_insecticide-01300,mup_insecticide,uses,,,third_read
+93,Temephos 1% granules,"Clean (Standing water, Shallow Ponds, Lakes, Woodland pools)",,,missing_in_script,,mup_insecticide,uses,,,third_read
+93,Temephos 1% granules,Cyclops Sp,5 – 10 g,,missing_in_image_read,mup_insecticide-01297,mup_insecticide,uses,,,third_read
+93,Temephos 1% granules,"Highly polluted (Drains, Cesspits)",,,missing_in_script,,mup_insecticide,uses,,,third_read
+93,Temephos 1% granules,"Moderately Polluted (Tidal waters, Marshes, Swamps, Etc)",,,missing_in_script,,mup_insecticide,uses,,,third_read
+93,Temephos 1% granules,Mosquito,20-50 Kg/Ha,,missing_in_image_read,mup_insecticide-01294,mup_insecticide,uses,,,third_read
+93,Temephos 1% granules,"Ponds, Step wells",,,missing_in_script,,mup_insecticide,uses,,,third_read
+94,Allethrin 00.20 % Coil Adult Mosquitoes,Ready to use household insecticide,Ready to use household insecticide,,value_differs,mup_insecticide-01303,mup_insecticide,uses,,,third_read
+94,Allethrin 00.50 % Coil Adult Mosquitoes,Ready to use household insecticide,Ready to use household insecticide,,value_differs,mup_insecticide-01304,mup_insecticide,uses,,,third_read
+94,Allethrin 00.50 % Mosquito Coil,Ready to use household insecticides,Ready to use household insecticides,,value_differs,mup_insecticide-01302,mup_insecticide,uses,,,third_read
+94,Allethrin 03.60 % LV,Ready to use household insecticide,Ready to use household insecticide,,value_differs,mup_insecticide-01307,mup_insecticide,uses,,,third_read
+94,Allethrin 04 % Mat Adult Mosquitoes,Ready to use household insecticide,Ready to use household insecticide,,value_differs,mup_insecticide-01305,mup_insecticide,uses,,,third_read
+94,Allethrin 05 % Aerosol,Ready to use household insecticide,Ready to use household insecticide,,value_differs,mup_insecticide-01306,mup_insecticide,uses,,,third_read
+94,Bifenthrin 00.05 % Mosquito coil (8 hours Min.),Ready to use household insecticide,Ready to use household insecticide,,value_differs,mup_insecticide-01308,mup_insecticide,uses,,,third_read
+94,Bifenthrin 2.5% + Acetamiprid 2.1% w/w ME,,,,missing_in_script,,mup_insecticide,uses,,,third_read
+94,Bifenthrin 2.5% + Acetamiprid 2.1% w/w ME,"American Cockroach (Periplaneta americana) , German Cockroach (Blattella germanica), Housefly (Musa domestica), Bed bug (Cimex hemipterus) in house hold (houses, commercial establishments, etc.,)",2.5 (Dilute 2.5 ml of formulation with 1000 ml water; Spray @ 50 ml / m2 or 1000 ml/ 20 m2 surface area.),,missing_in_image_read,mup_insecticide-01309,mup_insecticide,uses,,,third_read
+94,Clothianidin 50% WDG,,,,missing_in_script,,mup_insecticide,uses,,,third_read
+94,Clothianidin 50% WDG,"Cockroach (Periplanata americana, Blatella germanica)",120,,missing_in_image_read,mup_insecticide-01310,mup_insecticide,uses,,,third_read
+95,(continued),,,,missing_in_script,,mup_insecticide,uses,,,third_read
+95,Chlorpyriphos 02 % w/w EC,Ready to use household insecticides,Used for protecting wood from the attack of termites & borers.,,value_differs,mup_insecticide-01314,mup_insecticide,uses,,,third_read
+95,Chlorpyriphos Methyl 40 % EC,,,,missing_in_script,,mup_insecticide,uses,,,third_read
+95,Cyfluthrin 10 % WP,,,,missing_in_script,,mup_insecticide,uses,,,third_read
+95,Cyfluthrin 10 % WP,"Adult mosquitoes, Cockroaches, House flies & Mosquitoes in house",0.250 for each spray,,missing_in_image_read,mup_insecticide-01311,mup_insecticide,uses,,,third_read
+95,Cyfluthrin 10 % WP,For house hold use Cockroach Housefly Mosquitoes,250 - 400,,missing_in_image_read,mup_insecticide-01313,mup_insecticide,uses,,,third_read
+95,Cyphenothrin 5 % EC,,,,missing_in_script,,mup_insecticide,uses,,,third_read
+95,Cyphenothrin 5 % EC,Cockroaches,1.0,,missing_in_image_read,mup_insecticide-01316,mup_insecticide,uses,,,third_read
+95,Cyphenothrin 5 % EC,"Housefly, Adult mosquitoes",0.004,,missing_in_image_read,mup_insecticide-01317,mup_insecticide,uses,,,third_read
+95,Cyphenothrin 5 % EC,Pest,Dosage (Per square meters),,missing_in_image_read,mup_insecticide-01315,mup_insecticide,uses,,,third_read
+95,Thermal fogging Indoor,"Anopheles stephensi, Culex quinquefasciatus and Aedes aegypti",0.01,,missing_in_image_read,mup_insecticide-01318,mup_insecticide,uses,,,third_read
+96,(continued),,,,missing_in_script,,mup_insecticide,uses,,,third_read
+96,(continued),"Anopheles stephensi, Culex quinquefasciatus and Aedes aegypti",70,,missing_in_image_read,mup_insecticide-01319,mup_insecticide,uses,,,third_read
+96,Cyfluthrin 00.025 % + Transfluthrin 00.04 % Aerosol,Ready to use,Ready to use,,value_differs,mup_insecticide-01325,mup_insecticide,uses,,,third_read
+96,Cyfluthrin 05 % EW,Ready to use,8.0 ml,,value_differs,mup_insecticide-01324,mup_insecticide,uses,,,third_read
+96,Cypermethrin 01 % Chalk,Ready to use household insecticide.,Ready to use household insecticide.,,value_differs,mup_insecticide-01323,mup_insecticide,uses,,,third_read
+96,Cypermethrin 01.00% Dust,Ready to use household insecticide.,Ready to use household insecticide.,,value_differs,mup_insecticide-01322,mup_insecticide,uses,,,third_read
+96,Cypermethrin 03 % Smoke Generator,Ready to use household insecticide.,Ready to use household insecticide.,,value_differs,mup_insecticide-01321,mup_insecticide,uses,,,third_read
+96,Cyphenothrin 07.20 % VP w/w (For use by pest control operator only),American Cockroaches & German Cockroaches,American Cockroaches & German Cockroaches,,value_differs,mup_insecticide-01320,mup_insecticide,uses,,,third_read
+96,Deltamethrin 1.0% SB (Anti- Insect Enamel) (Insecticidal Paint formulation),,,,missing_in_script,,mup_insecticide,uses,,,third_read
+96,Deltamethrin 1.0% SB (Anti- Insect Enamel) (Insecticidal Paint formulation),"Recommended for the control of Cockroaches, Houseflies, Mosquitoes and Ants in houses.","Recommended for the control of Cockroaches, Houseflies, Mosquitoes and Ants in houses.",,missing_in_image_read,mup_insecticide-01327,mup_insecticide,uses,,,third_read
+96,Transfluthrin 1 % w/w + Cypermethrin 0.2 % w/w Spray,Ready to use house hold,Ready to use house hold,,value_differs,mup_insecticide-01326,mup_insecticide,uses,,,third_read
+97,(continued),Adult Mosquitoes,-,,missing_in_image_read,mup_insecticide-01328,mup_insecticide,uses,,,third_read
+97,(continued),"For impregnation of polyester , nylon and cotton bed net",,,missing_in_script,,mup_insecticide,uses,,,third_read
+97,Deltamethrin 02.50 % WP,Grain and seeds in stacks,,,missing_in_script,,mup_insecticide,uses,,,third_read
+97,Deltamethrin 02.50 % WP,"Lesser grain borer Rice moth, Saw toothed grain beetle, Red flour beetle, Khapra beetle, Almond moth",-,,missing_in_image_read,mup_insecticide-01329,mup_insecticide,uses,,,third_read
+97,Deltamethrin 02.50 % WP,Rice weevil,-,,missing_in_image_read,mup_insecticide-01330,mup_insecticide,uses,,,third_read
+97,Deltamethrin 02.50 % WP,"Walls, Ceilings & Floor",,,missing_in_script,,mup_insecticide,uses,,,third_read
+97,Diflubenzuron 0.1% W/W Termite Bait to be used by pest control operators only,-,,,missing_in_script,,mup_insecticide,uses,,,third_read
+97,Diflubenzuron 0.1% W/W Termite Bait to be used by pest control operators only,Termites,Bait mixed with water in 1:2 ratio,,missing_in_image_read,mup_insecticide-01333,mup_insecticide,uses,,,third_read
+97,Diflubenzuron 02 % Tablets,Mosquitoes larvae,0.5-1.0 tablet in 40 liter water,,missing_in_image_read,mup_insecticide-01332,mup_insecticide,uses,,,third_read
+97,Diflubenzuron 02 % Tablets,Unused Coolers,,,missing_in_script,,mup_insecticide,uses,,,third_read
+97,Diflubenzuron 20 % + Deltamethrin 02% SC,House fly maggot,-,,missing_in_image_read,mup_insecticide-01334,mup_insecticide,uses,,,third_read
+97,Diflubenzuron 20 % + Deltamethrin 02% SC,Poultry Manure & kitchen garbage,,-,missing_in_script,,mup_insecticide,uses,,,third_read
+98,(continued),Clean surface water,,,missing_in_script,,mup_insecticide,uses,,,third_read
+98,(continued),House fly maggots control,05 liters water/10 m2,,missing_in_image_read,mup_insecticide-01338,mup_insecticide,uses,,,third_read
+98,(continued),"In poultry manure garbage, filth & dumping areas",,,missing_in_script,,mup_insecticide,uses,,,third_read
+98,(continued),Mosquitoes larvae,-,,missing_in_image_read,mup_insecticide-01335,mup_insecticide,uses,,,third_read
+98,(continued),Polluted surface water,,,missing_in_script,,mup_insecticide,uses,,,third_read
+98,(continued),"Sewage pits, Soak pits, Latrines, Septic tanks",,,missing_in_script,,mup_insecticide,uses,,,third_read
+98,D-Trans Allethrin 00.10 % + Permethrin 00.03 % + Imiprothrin 00.02 % Aerosol w/w (all Insect Killer Aerosol),Ready to use,"To control cockroaches, mosquitoes and house flies",,value_differs,mup_insecticide-01344,mup_insecticide,uses,,,third_read
+98,Deltamethrin 00.02 % + Allethrin 00.13 % w/w,Ready to use,"To control cockroaches, mosquitoes and flies",,value_differs,mup_insecticide-01342,mup_insecticide,uses,,,third_read
+98,Deltamethrin 00.05 % + Allethrin 00.04 % w/w EC,,,,missing_in_script,,mup_insecticide,uses,,,third_read
+98,Deltamethrin 00.05 % + Allethrin 00.04 % w/w EC,"Cockroaches, House flies, Mosquitoes",25 - 50,,missing_in_image_read,mup_insecticide-01340,mup_insecticide,uses,,,third_read
+98,Deltamethrin 00.50 % w/w Chalk,Ready to use household insecticide,"To control Cockroaches, ants and bedbugs",,value_differs,mup_insecticide-01343,mup_insecticide,uses,,,third_read
+98,Deltamethrin 02.50 % + D-trans allethrin 02 % w/w EC,,,,missing_in_script,,mup_insecticide,uses,,,third_read
+98,Deltamethrin 02.50 % + D-trans allethrin 02 % w/w EC,"Cockroach, Houseflies, Mosquitoes",25 - 50,,missing_in_image_read,mup_insecticide-01341,mup_insecticide,uses,,,third_read
+98,Dinotefuran 0.5% RB Gel,Ready to use house hold,Used for controlling American cockroach (Periplaneta americana) and German Cockroach (Blattella germanica),,value_differs,mup_insecticide-01339,mup_insecticide,uses,,,third_read
+99,Benzoate 00.10 % w/w Gel,,,,missing_in_script,,mup_insecticide,uses,,,third_read
+99,Benzoate 00.10 % w/w Gel,American Cockroach (Periplaneta americana),,,missing_in_image_read,mup_insecticide-01349,mup_insecticide,uses,,,third_read
+99,Benzoate 00.10 % w/w Gel,German Cockroach (Blattella germanica),,,missing_in_image_read,mup_insecticide-01350,mup_insecticide,uses,,,third_read
+99,D-Allethrin 21.97 % w/w Mosquito Mat.,"Open Area like Park, Garden and FarmHouses etc. only.",,,missing_in_script,,mup_insecticide,uses,,,third_read
+99,D-Allethrin 21.97 % w/w Mosquito Mat.,Used to control Adult Mosquitoes,,,missing_in_image_read,mup_insecticide-01348,mup_insecticide,uses,,,third_read
+100,(continued),,,,missing_in_script,,mup_insecticide,uses,,,third_read
+100,(continued),Bedbug (Cimex spp.),10,,missing_in_image_read,mup_insecticide-01351,mup_insecticide,uses,,,third_read
+100,Fipronil 00.03 % & 0.5 % Gel,Ready to use household insecticide,Used to control of German & American Cockroaches.,,value_differs,mup_insecticide-01352,mup_insecticide,uses,,,third_read
+100,Fipronil 00.05 % GEL,House hold,Common name of the pest,,value_differs,mup_insecticide-01353,mup_insecticide,uses,,,third_read
+100,Imiprothrin 00.05 % + Cypermethrin 01 % CL,Ready to use,Used for controlling cockroaches in houses.,,value_differs,mup_insecticide-01359,mup_insecticide,uses,,,third_read
+100,Imiprothrin 00.10 % + Cyphenothrin 00.13 % w/w,Ready to use,Used for controlling cockroaches in homes.,,value_differs,mup_insecticide-01357,mup_insecticide,uses,,,third_read
+100,Imiprothrin 00.70 % + Cypermethrin 00.20 % w/w Aerosol,Ready to use household insecticides,Used against Cockroaches.,,value_differs,mup_insecticide-01358,mup_insecticide,uses,,,third_read
+101,(continued),,,,missing_in_script,,mup_insecticide,uses,,,third_read
+101,(continued),"Pharaoh ant (Monomorium pharaonis), Small black ant (Monomorium indicum), Crazy ant (Paratrechina longicomis), Ghost ant (Tapinoma melanocephalum)",,,missing_in_image_read,mup_insecticide-01361,mup_insecticide,uses,,,third_read
+101,(continued),Species,,,missing_in_image_read,mup_insecticide-01360,mup_insecticide,uses,,,third_read
+101,Imidacloprid 21 % + Beta-cyfluthrin 10.50 % w/w SC,"Adult Mosquitoes (Aedes sp., Anopheles sp. and Culex sp.)",,,missing_in_image_read,mup_insecticide-01366,mup_insecticide,uses,,,third_read
+101,Imidacloprid 21 % + Beta-cyfluthrin 10.50 % w/w SC,"American Cockroaches, German Cockroaches",,,missing_in_image_read,mup_insecticide-01363,mup_insecticide,uses,,,third_read
+101,Imidacloprid 21 % + Beta-cyfluthrin 10.50 % w/w SC,Bed Bug,,,missing_in_image_read,mup_insecticide-01364,mup_insecticide,uses,,,third_read
+101,Imidacloprid 21 % + Beta-cyfluthrin 10.50 % w/w SC,"Hospitals, Houses, Commercial establishments, Hotels, Dormitories, Old age Homes, Hostels, etc.",,,missing_in_script,,mup_insecticide,uses,,,third_read
+101,Imidacloprid 21 % + Beta-cyfluthrin 10.50 % w/w SC,Housefly,,,missing_in_image_read,mup_insecticide-01365,mup_insecticide,uses,,,third_read
+101,Imidacloprid 21 % + Beta-cyfluthrin 10.50 % w/w SC,"Houses, Factories, Offices,Market places, Restaurants, Hotels, Shops, Ships, Hospital, Poultry, Diaries, Cattle sheds etc",,,missing_in_script,,mup_insecticide,uses,,,third_read
+101,Imidacloprid 21 % + Beta-cyfluthrin 10.50 % w/w SC,"Houses, factories, offices, market places, restaurants, hotels, shops, ships, hospitals etc.",,,missing_in_script,,mup_insecticide,uses,,,third_read
+101,Imidacloprid 21 % + Beta-cyfluthrin 10.50 % w/w SC,"Private Houses, Factories, Offices, Market places, Restaurants, Hotels, Shops, Ships, Hospital etc.",,,missing_in_script,,mup_insecticide,uses,,,third_read
+101,Lambda-cyhalothrin 02.43 % CS,,,,missing_in_script,,mup_insecticide,uses,,,third_read
+101,Lambda-cyhalothrin 02.43 % CS,Impregnation of bed nets,,,missing_in_image_read,mup_insecticide-01368,mup_insecticide,uses,,,third_read
+102,Indoor,"Anopheles stephensi, Culex quinquefasciatus, Aedes aegypti",0.01,,missing_in_image_read,mup_insecticide-01375,mup_insecticide,uses,,,third_read
+102,Lambda-cyhalothrin 02.43 % CS,,,,missing_in_script,,mup_insecticide,uses,,,third_read
+102,Lambda-cyhalothrin 02.43 % CS,"Adult mosquitoes, Adult house flies, Cockroaches",20 - 30 mg/m2,,missing_in_image_read,mup_insecticide-01370,mup_insecticide,uses,,,third_read
+102,Lambda-cyhalothrin 02.43 % CS,Cockroaches,1,,missing_in_image_read,mup_insecticide-01373,mup_insecticide,uses,,,third_read
+102,Lambda-cyhalothrin 02.43 % CS,"Housefly, Adult mosquitoes",0.004,,missing_in_image_read,mup_insecticide-01374,mup_insecticide,uses,,,third_read
+102,Lambda-cyhalothrin 02.43 % CS,Non-porous surfaces,,,missing_in_script,,mup_insecticide,uses,,,third_read
+102,Lambda-cyhalothrin 02.43 % CS,"Non-porous surfaces – Mosquitoes, House flies & Cockroaches",12.50,,missing_in_image_read,mup_insecticide-01371,mup_insecticide,uses,,,third_read
+102,Lambda-cyhalothrin 02.43 % CS,Porous surfaces,,,missing_in_script,,mup_insecticide,uses,,,third_read
+102,Lambda-cyhalothrin 02.43 % CS,Porous surfaces – Mosquitoes House flies & Cockroaches,25,,missing_in_image_read,mup_insecticide-01372,mup_insecticide,uses,,,third_read
+102,Lambda-cyhalothrin 02.43 % CS,to prevent attack from mosquitoes,,,missing_in_image_read,mup_insecticide-01369,mup_insecticide,uses,,,third_read
+102,Outdoor,"Anopheles stephensi, Culex quinquefasciatus, Aedes aegypti",70,,missing_in_image_read,mup_insecticide-01376,mup_insecticide,uses,,,third_read
+103,(continued),,,,missing_in_script,,mup_insecticide,uses,,,third_read
+103,German Cockroaches (Blattella germanica),"Anopheles stephensi, Culex quinquefasciatus, Aedes aegypti",0.01,,missing_in_image_read,mup_insecticide-01378,mup_insecticide,uses,,,third_read
+103,Malathion 02 % House Hold Spray,Ready to use,"To control of Bed, Bugs, Flies, Ants, Gnats, Mosquitoes, Moths and Cockroaches in houses.",,value_differs,mup_insecticide-01380,mup_insecticide,uses,,,third_read
+103,METOFLUTHRIN 0.14% w/w AEROSOL,This is ready to use aerosol insecticide,"Mosquito species (Anopheles stephensi, Aedes aegypti, and Culex quinquefasciatus) and housefly Musca domestica",,value_differs,mup_insecticide-01383,mup_insecticide,uses,,,third_read
+103,Metofluthrin 0.32 % Liquid Vaporizer,House hold,for Mosquitoes,,value_differs,mup_insecticide-01384,mup_insecticide,uses,,,third_read
+103,Metofluthrin 00.005 % (Mosquito Coil)-Min. 07 Hrs. Burning time,Ready to use household insecticide.,To control of mosquitoes in houses.,,value_differs,mup_insecticide-01381,mup_insecticide,uses,,,third_read
+103,Metofluthrin 00.005 % (Mosquito Coil)-Min.12 Hrs.,Ready to use household insecticide.,To control of mosquitoes in houses.,,value_differs,mup_insecticide-01382,mup_insecticide,uses,,,third_read
+103,Outdoor,"Anopheles stephensi, Culex quinquefasciatus, Aedes aegypti",70,,missing_in_image_read,mup_insecticide-01379,mup_insecticide,uses,,,third_read
+103,Outdoor,Houseflies (Musca domestica) Mosquito (Anopheles spp.),0.375 – 0.5 g a. i. per Litre water (15 – 20 mg. a. i. per square meter),,missing_in_image_read,mup_insecticide-01377,mup_insecticide,uses,,,third_read
+104,Metofluthrin 0.32 % Liquid Vaporizer (with 1% perfume),Household,"For mosquitoes (Anopheles stephensi, Aedes aegypti & Culex quinquefasciatus)",,value_differs,mup_insecticide-01385,mup_insecticide,uses,,,third_read
+104,Novaluron 10 % EC,Clean surface water,-,,value_differs,mup_insecticide-01386,mup_insecticide,uses,,,third_read
+104,Novaluron 10 % EC,Polluted water,-,,value_differs,mup_insecticide-01387,mup_insecticide,uses,,,third_read
+104,Permethrin 02.00% (Olyset @ Net) w/w for Import only,Ready to use household insecticides,"For control of mosquitoes both indoors and outdoors. After unpacking and before using the new bed net, keep it in and open place for 12 hrs away from the sunlight.",,value_differs,mup_insecticide-01388,mup_insecticide,uses,,,third_read
+104,Permethrin 2% w/w Aerosol (To be used in Aircraft only),Ready to use insecticides,For use inside aircraft prior to embarkation of passengers to control and prevent the spread of mosquitoes.,,value_differs,mup_insecticide-01389,mup_insecticide,uses,,,third_read
+104,Propetamphos 01 % Spray,Ready to use household insecticide,"To control of Cockroaches, Bed bugs, Flies, fleas, Mosquitoes & Silverfish.",,value_differs,mup_insecticide-01390,mup_insecticide,uses,,,third_read
+104,Propoxur 00.75 % + Cyfluthrin 00.025 % Aerosol,Ready to use household insecticide,"Cockroaches, Mosquitoes & Houseflies",,value_differs,mup_insecticide-01391,mup_insecticide,uses,,,third_read
+104,Propoxur 20 % EC,,,,missing_in_script,,mup_insecticide,uses,,,third_read
+104,Propoxur 20 % EC,"Flying insect- Mosquitoes, Files, Cockroaches , Bed bugs, Flash, Ticks crickets , Woodlice , Mite, Silver fish, Spider, Ants etc.",40,,missing_in_image_read,mup_insecticide-01392,mup_insecticide,uses,,,third_read
+105,(continued),Space spray in houses,01,,value_differs,mup_insecticide-01394,mup_insecticide,uses,,,third_read
+105,(continued),Spot spray in houses,01,,value_differs,mup_insecticide-01393,mup_insecticide,uses,,,third_read
+105,Prallethrin 00.04 % Coils (Min.11Hrs.),Ready to use household insecticide,Used to control mosquitoes in Houses,,value_differs,mup_insecticide-01399,mup_insecticide,uses,,,third_read
+105,Prallethrin 00.04 % Coils (Min.6 Hrs.),Ready to use household insecticide,Used to control mosquitoes in Houses,,value_differs,mup_insecticide-01400,mup_insecticide,uses,,,third_read
+105,Prallethrin 00.04 % w/w Mosquito Coil,Ready to use household insecticide.,Used to control of adult mosquitoes.,,value_differs,mup_insecticide-01404,mup_insecticide,uses,,,third_read
+105,Prallethrin 00.50 % w/w Mosquitoes Coil,Ready to use household insecticide.,Used to control of adult mosquitoes.,,value_differs,mup_insecticide-01402,mup_insecticide,uses,,,third_read
+105,Prallethrin 00.80 % w/w Red Mosquitoes Mat,Ready to use household insecticide.,Used to control of Mosquitoes.,,value_differs,mup_insecticide-01401,mup_insecticide,uses,,,third_read
+105,Prallethrin 01 % w/w Red Mosquitoes Mat,Ready to use household insecticide.,Used to control of adult mosquitoes,,value_differs,mup_insecticide-01398,mup_insecticide,uses,,,third_read
+105,Prallethrin 01.20 % Mat,Ready to use household insecticide.,Used to control of adult mosquitoes.,,value_differs,mup_insecticide-01403,mup_insecticide,uses,,,third_read
+105,Prallethrin 19 % w/w VP,Ready to use household insecticide.,Used to control of adult mosquitoes.,,value_differs,mup_insecticide-01405,mup_insecticide,uses,,,third_read
+105,Propoxur 01 % Spray,Ready to use household insecticide,"Used to control of Cockroaches, House flies and Adult Mosquitoes",,value_differs,mup_insecticide-01397,mup_insecticide,uses,,,third_read
+105,Propoxur 02 % Bait,Ready to use household insecticides,Used to control of Cockroaches and Flies.,,value_differs,mup_insecticide-01395,mup_insecticide,uses,,,third_read
+105,Pyrethrin 00.05 % + Malathion 01 %,Insects,,,missing_in_script,,mup_insecticide,uses,,,third_read
+105,Pyrethrin 00.20 % Spray,Ready to use household insecticide,"To control of Cockroaches, Houseflies, Mosquito and bugs",,value_differs,mup_insecticide-01396,mup_insecticide,uses,,,third_read
+106,Prallethrin 02.40 % w/w Liquid Vaporizer,Renofluthrin 0.025% w/w Mosquito Coil,,,missing_in_image_read,mup_insecticide-01407,mup_insecticide,uses,,,third_read
+106,Prallethrin 02.40 % w/w Liquid Vaporizer,Renofluthrin 1.0% W/W Incense Stick,,,missing_in_image_read,mup_insecticide-01408,mup_insecticide,uses,,,third_read
+106,Prallethrin 02.40 % w/w Liquid Vaporizer,Renofluthrin 1.5% W/W Liquid vaporizer,,,missing_in_image_read,mup_insecticide-01409,mup_insecticide,uses,,,third_read
+106,Renofluthrin 0.025% w/w Mosquito Coil,,,,missing_in_script,,mup_insecticide,uses,,,third_read
+106,Renofluthrin 1.0% W/W Incense Stick,,,,missing_in_script,,mup_insecticide,uses,,,third_read
+106,Renofluthrin 1.5% W/W Liquid vaporizer,,,,missing_in_script,,mup_insecticide,uses,,,third_read
+106,Thiamethoxam 00.01 % w/w Gel Bait,,,,missing_in_script,,mup_insecticide,uses,,,third_read
+106,Thiamethoxam 00.01 % w/w Gel Bait,Black Carpenter Ants (Camponotus spp.),,,missing_in_image_read,mup_insecticide-01411,mup_insecticide,uses,,,third_read
+107,Transfluthrin 01 % EU (Smoke generator),Use / recommendation,,,missing_in_script,,mup_insecticide,uses,,,third_read
+108,(continued),1,240,,missing_in_image_read,mup_insecticide-01423,mup_insecticide,uses,,,third_read
+108,(continued),2,12.5,,missing_in_image_read,mup_insecticide-01424,mup_insecticide,uses,,,third_read
+108,(continued),3,NA,,missing_in_image_read,mup_insecticide-01425,mup_insecticide,uses,,,third_read
+108,(continued),4,6.25,,missing_in_image_read,mup_insecticide-01426,mup_insecticide,uses,,,third_read
+108,(continued),5,20,,missing_in_image_read,mup_insecticide-01427,mup_insecticide,uses,,,third_read
+108,(continued),6,925,,missing_in_image_read,mup_insecticide-01428,mup_insecticide,uses,,,third_read
+108,(continued),7,"Fenitrothion is also recommended for the control of locust but only in scheduled desert area and public health but banned in agriculture.(refer copy of Gazette of India, S.O.706 (E) dated 03rd May, 2007)",,missing_in_image_read,mup_insecticide-01429,mup_insecticide,uses,,,third_read
+108,(continued),8,Powder formulations are approved (RC-413) for control of desert locust in Scheduled Desert Area: - Fenvalerate 0.4 % DP Malathion 5 % DP Quinalphos 1.5 % DP,,missing_in_image_read,mup_insecticide-01430,mup_insecticide,uses,,,third_read
+108,(continued),To be ready to use household insecticide,Adults,,missing_in_image_read,mup_insecticide-01422,mup_insecticide,uses,,,third_read
+2,Alpha Naphthyl Acetic Acid 4.5% SL (Na salt),Grapes,- -,-,value_differs,mup_pgr-00003,mup_pgr,uses,,,third_read
+2,Alpha Naphthyl Acetic Acid 4.5% SL (Na salt),Mango,- -,-,value_differs,mup_pgr-00002,mup_pgr,uses,,,third_read
+2,Alpha Naphthyl Acetic Acid 4.5% SL (Na salt),Pineapple,- -,-,value_differs,mup_pgr-00004,mup_pgr,uses,,,third_read
+3,(continued),,,-,missing_in_script,,mup_pgr,uses,,,third_read
+3,(continued),Pineapple,-,,missing_in_image_read,mup_pgr-00005,mup_pgr,uses,,,third_read
+4,Ethephon 20% WP,Mango,,NA,missing_in_script,,mup_pgr,uses,,,third_read
+7,(continued),,,,missing_in_script,,mup_pgr,uses,,,third_read
+7,(continued),Rice,,,missing_in_image_read,mup_pgr-00050,mup_pgr,uses,,,third_read
+10,"Paclobutrazol 23% SC (W/W) / (25% W/V) (Import Source:- PGR International Pty. Ltd., 4 Dairy road, Werribee Vic. 3030 Australia)",Mango,Make a round furrow about 5 to 10 cms deep at least 30 cm away from the trunk. Mix the recommended dose with about 5- 10 litres of clean water and apply to the furrow. Fill up with soil after application and irrigate once or twice a month subsequently,Waiting Period - NIL as the chemical is applied 8 months before harvest of fruits,value_differs,mup_pgr-00076,mup_pgr,uses,,,third_read
+11,(continued),Mango,,,missing_in_image_read,mup_pgr-00078,mup_pgr,uses,,,third_read
