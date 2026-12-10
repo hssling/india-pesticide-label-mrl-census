@@ -1,5 +1,7 @@
 # Registered but unregulated? A census of India's pesticide label claims against its legal residue limits
 
+Pre-registration (v0.1.0, analysis plan v1.0 frozen 10 December 2026): https://doi.org/10.5281/zenodo.25036275 (all versions: https://doi.org/10.5281/zenodo.25036274).
+
 Code and derived outputs for a study by Siddalingaiah H S.
 
 **Status:** in preparation. The analysis plan is released here before any outcome is analysed; that
