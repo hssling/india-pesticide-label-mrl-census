@@ -76,3 +76,72 @@ def test_actives_drop_trailing_concentration_numbers():
     from lmc.mup import actives_of
     assert actives_of("Novaluron 11.5 + Indoxacarb 4.5 SC") == ["Novaluron", "Indoxacarb"]
     assert actives_of("Flonicamid -20% WG") == ["Flonicamid"]
+
+
+@need
+def test_heading_in_second_cell_starts_a_new_product():
+    r = parse_mup(SRC / "mup_fungicide.pdf", "fungicide", pages=[83])
+    assert not r["pest_raw"].str.contains("Metiram").any()
+    tom = r[r["crop_raw"] == "Tomato"].iloc[0]
+    assert tom["product_raw"].startswith("Pyraclostrobin 10% + Metiram")
+
+
+@need
+def test_use_rows_mentioning_waiting_period_or_dosage_are_not_headers():
+    r = parse_mup(SRC / "mup_fungicide.pdf", "fungicide", pages=[83])
+    sed = r[r["product_raw"].str.startswith("Sedaxane")]
+    assert set(sed["crop_raw"]) == {"Rice", "Direct seeded rice"}
+    c = parse_mup(SRC / "mup_insecticide.pdf", "insecticide", pages=[19])
+    cy = c[c["product_raw"].str.startswith("CYANTRANILIPROLE")]
+    assert "Chilli" in set(cy["crop_raw"]) and (cy["crop_raw"] != "").all()
+
+
+@need
+def test_sub_header_rows_and_wrapped_value_lines_are_not_claims():
+    r = parse_mup(SRC / "mup_insecticide.pdf", "insecticide", pages=[48])
+    s = r[r["product_raw"].str.startswith("Sulfoxaflor")]
+    assert (s["crop_raw"] != "").all() and s[s["crop_raw"] == "Rice"].iloc[0]["waiting_period_days"] == 14
+    f = parse_mup(SRC / "mup_fungicide.pdf", "fungicide", pages=[83])
+    assert (f["crop_raw"] != "").all()
+
+
+@need
+def test_heading_with_a_note_cell_is_still_a_heading():
+    r = parse_mup(SRC / "mup_pgr.pdf", "pgr", pages=[4])
+    assert not r["crop_raw"].str.contains("%").any()
+    assert "Mango" in set(r[r["product_raw"].str.startswith("Ethephon 39")]["crop_raw"])
+
+
+@need
+def test_pest_is_read_from_the_pest_column():
+    r = parse_mup(SRC / "mup_fungicide.pdf", "fungicide", pages=[83])
+    assert r[r["crop_raw"] == "Rice"].iloc[0]["pest_raw"] != ""
+
+
+@need
+def test_crop_text_with_percent_is_not_a_product_heading():
+    for f, cls, pg, bad in [("mup_herbicide", "herbicide", 33, "Potato (Post-emergence"), ("mup_pgr", "pgr", 4, "15% berries"),
+                            ("mup_bio_insecticide", "bio_insecticide", 11, "WP @"),
+                            ("mup_bio_fungicide", "bio_fungicide", 2, "1. Major uses")]:
+        r = parse_mup(SRC / f"{f}.pdf", cls, pages=[pg])
+        assert not r["product_raw"].str.startswith(bad).any(), (f, pg)
+
+
+@need
+def test_other_column_header_rows_are_not_claims():
+    r = parse_mup(SRC / "mup_insecticide.pdf", "insecticide", pages=[4, 90, 91])
+    assert not r["crop_raw"].str.match(r"(?i)^(name of|common name|location|place of application|purpose)").any()
+
+
+@need
+def test_bracketed_product_heading_is_not_a_wrapped_crop():
+    r = parse_mup(SRC / "mup_fungicide.pdf", "fungicide", pages=[27])
+    assert "Chilli" in set(r[r["product_raw"].str.startswith("Pyriofenone")]["crop_raw"])
+    apple = r[r["crop_raw"] == "Apple"].iloc[0]
+    assert "Streptomycin" in apple["product_raw"] and "streptomycin" in " ".join(apple["actives"]).lower()
+
+
+@need
+def test_no_claim_without_a_crop():
+    r = parse_mup(SRC / "mup_insecticide.pdf", "insecticide", pages=[23, 97, 98, 101])
+    assert (r["crop_raw"] != "").all()

@@ -20,6 +20,20 @@ from lmc import REPO_ROOT
 CACHE = REPO_ROOT / "data_local" / "tables"
 SECTION = re.compile(r"\b(use|uses|combinations?|locust|household|public health)\b", re.I)
 HEADER_PHRASES = ("waiting period", "common name", "dosage", "dilution in", "a.i (gm)", "a.i. (g)", "name of crop")
+CROP_HEADERS = {"crop", "crops", "crop(s)", "name of crop", "name of the crop", "sr. no.", "s. no.", "s.no."}
+SUBHEADER = re.compile(r"^(a\.?\s?i\.?|formulation|water|dilution|dose|dosage|waiting|qty|quantity|\()", re.I)
+FORMULATION = re.compile(r"\b(?:EC|SC|SL|WP|WG|WDG|GR|DP|FS|ZC|CS|EW|OD|SE|ME|DS|WS|SP|SG|DF|WSP|GB|RB|AS|CG|"
+                         r"Tablet|Paste|Granules?)\b|\+")
+HEADER_FIRST = re.compile(r"(?i)^((?:crops?|crop\(s\))$|name of|common name|location|place of application|usage|use|"
+                          r"regime of application|purpose|target|insects?|sr\.?\s?no\.?|s\.?\s?no\.?)\b")
+
+
+def product_like(text: str) -> bool:
+    """A product heading: starts with a letter, prints a concentration ('N %' or 'N g/l') and a formulation code or a
+    '+' between actives; a note ('... @ 50 gm/sq.m') or a crop-stage text ('at 5-10 % emergence') is not."""
+    text = text.lstrip("( ")                                    # '(Streptomycin Sulphate 90% + ...) SP'
+    return (bool(re.match(r"[A-Za-z]", text)) and "@" not in text
+            and bool(re.search(r"\d\s*%|\d\s*(?:g|gm)\s*/\s*l\b", text)) and bool(FORMULATION.search(text)))
 WP = re.compile(r"(\d+)(?:\s*[-–]\s*\d+)?(?:\s*days?)?", re.I)
 ACTIVE_END = re.compile(
     r"(?<=[A-Za-z])\d[\d.]*\s*%|\s+[l\d][\d. ]*\s*%|\s+\d[\d.]*\s*(?:PPM|ppm)\b|\s+\d[\d.]*\s*(?:WP|EC|SC|GR|SL|WG|WDG|DP|CS|EW|OD|ME|FS|SG|ZC|SE|DF|G|P|"
@@ -46,8 +60,14 @@ def _page_rows(pdf: Path, page: int) -> list[list[tuple[str, float, float]]]:
 
 
 def _is_header(cells: list[tuple[str, float, float]]) -> bool:
-    low = " ".join(c[0] for c in cells).lower()
-    return any(w in low for w in HEADER_PHRASES) or [c[0].lower() for c in cells if c[0]] == ["crop"]
+    """A column header: its first cell names the crop (or serial) column, or it is a sub-header row (first cell
+    empty) whose cells are all column labels. A use row whose text mentions 'waiting period' is not a header."""
+    first = cells[0][0].lower()
+    if first in CROP_HEADERS or HEADER_FIRST.match(first):
+        return True
+    filled = [c[0].lower() for c in cells if c[0]]
+    return not first and bool(filled) and all(SUBHEADER.match(t) or any(h in t for h in HEADER_PHRASES)
+                                               for t in filled)
 
 
 def _wp_centre(pdf: Path, pages: list[int]) -> float | None:
@@ -69,7 +89,7 @@ def actives_of(product: str) -> list[str]:
     """'Acephate 50 % + Bifenthrin 10 % WDG' -> ['Acephate', 'Bifenthrin']."""
     out = []
     for part in re.split(r"\s\+\s|\+", product):
-        name = ACTIVE_END.split(" " + part.strip(), maxsplit=1)[0].strip(" ,")
+        name = ACTIVE_END.split(" " + part.strip().lstrip("( "), maxsplit=1)[0].strip(" ,")
         name = re.sub(r"\s+[-–]?\s*[\d.]+\s*%?\s*(?:[A-Z]{1,3})?$", "", name).strip(" ,-")   # 'Novaluron 11.5'
         name = re.sub(r"\s+[-–]$", "", name)
         if name:
@@ -102,9 +122,17 @@ def parse_mup(pdf: Path, pclass: str, pages: list[int] | None = None) -> pd.Data
                 wp_x = hit[0] if hit else wp_x
                 continue
             first = cells[0][0]
+            if len(filled) == 1 and filled[0] > 0:
+                only = cells[filled[0]][0]
+                if product_like(only):                          # heading set in the second column
+                    product, crop = only, ""
+                continue                                        # otherwise a wrapped line of another cell
+            if first and product_like(first) and filled != [0]:
+                product, crop = first, ""                       # heading with a note cell beside it
+                continue
             if filled == [0] and not re.search(r"[A-Za-z]", first):
                 continue                                        # stray punctuation cell
-            if filled == [0] and first.startswith("(") and crop:
+            if filled == [0] and first.startswith("(") and crop and not product_like(first):
                 crop = f"{crop} {first}"                          # crop name wrapped onto the next row or page
                 if out and out[-1]["product_raw"] == product:
                     for row in reversed(out):
@@ -114,19 +142,25 @@ def parse_mup(pdf: Path, pclass: str, pages: list[int] | None = None) -> pd.Data
                             row["crop_raw"] = crop
                 continue
             if filled == [0]:
-                if SECTION.search(first) and len(first.split()) <= 6 and not re.search(r"\d", first):
+                if re.match(r"^\d+\.\s", first) or (SECTION.search(first) and len(first.split()) <= 6
+                                                       and not re.search(r"\d", first)):
                     section = first
                 else:
                     product, crop = first, ""
                 continue
             if not product:
                 continue
-            crop = first or crop
             wp_cell = next((c for c in cells if wp_x is not None and c[1] <= wp_x <= c[2]), cells[-1])
             raw = wp_cell[0]
+            pest = next((c[0] for c in cells[1:3] if c[0]), "")
+            if not first and not pest and not raw:
+                continue                                        # a wrapped line of dose cells, not a new claim
+            crop = first or crop
+            if not crop:
+                continue                                        # sub-header lines before the first crop row
             if emit:
                 out.append({"pclass": pclass, "section": section, "product_raw": product, "actives": actives_of(product),
-                            "crop_raw": crop, "pest_raw": cells[1][0] if len(cells) > 1 else "",
+                            "crop_raw": crop, "pest_raw": pest,
                             "waiting_period_raw": raw, "waiting_period_days": wp_days(raw),
                             "pdf_page": pg})
     df = pd.DataFrame(out)
