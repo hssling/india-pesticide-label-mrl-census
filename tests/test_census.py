@@ -68,3 +68,23 @@ def test_one_row_per_pair_even_with_duplicate_claims():
     cl = claims(("x", "rice", "field_crop", "", "insecticide"), ("x", "rice", "field_crop", "", "insecticide"))
     out = classify(cl, mrls(("x", "rice", "field_crop", "", 1.0)), {"x"}, BANNED)
     assert len(out[(out["pesticide_key"] == "x") & (out["crop_key"] == "rice")]) == 1
+
+
+def test_prepare_claims_explodes_actives_and_crops_with_the_maps():
+    from lmc.census import prepare_claims
+    raw = pd.DataFrame([{"row_id": "r1", "pclass": "insecticide", "actives": "Acephate + Bifenthrin",
+                         "crop_raw": "Bhindi (Okra)", "section": ""},
+                        {"row_id": "r2", "pclass": "insecticide", "actives": "German Cockroaches",
+                         "crop_raw": "Bhindi (Okra)", "section": ""}])
+    out = prepare_claims(raw)
+    assert set(out["pesticide_key"]) == {"acephate", "bifenthrin"}
+    assert set(out["crop_key"]) == {"okra"} and set(out["stratum"]) == {"field_crop"}
+    assert "vegetables" in out.iloc[0]["groups"]
+
+
+def test_prepare_mrls_expands_residue_definitions():
+    from lmc.census import prepare_mrls
+    raw = pd.DataFrame([{"pesticide_raw": "Sum of benomyl and carbendazim expressed as carbendazim",
+                         "food_raw": "Brinjal", "mrl_mg_kg": 0.5}])
+    out = prepare_mrls(raw)
+    assert set(out["pesticide_key"]) == {"carbendazim", "benomyl"} and set(out["crop_key"]) == {"brinjal"}

@@ -64,3 +64,37 @@ def classify(claims: pd.DataFrame, mrls: pd.DataFrame, registered: set[str], ban
                      "stratum": r["stratum"], "pclass": "", "banned_category": ban.get(k[0], ""),
                      "registered_pesticide": k[0] in registered, "mrl_mg_kg": r["mrl_mg_kg"]})
     return pd.DataFrame(rows, columns=OUT_COLS)
+
+
+def prepare_claims(raw: pd.DataFrame) -> pd.DataFrame:
+    """Label-claim rows (outputs/label_claims_raw.csv) -> one row per active x crop key, via the frozen maps.
+    Actives of kind not_a_pesticide or garbled are left out (garbled ones are reported as source inconsistencies)."""
+    from lmc.names import crop_keys, crop_row, mrl_keys, pesticide_kind
+    out = []
+    for r in raw.to_dict("records"):
+        cr = crop_row(r["crop_raw"])
+        if cr is None:
+            continue
+        for name in [a.strip() for a in str(r["actives"]).split(" + ") if a.strip()]:
+            if pesticide_kind(name) not in ("active", "biological"):
+                continue
+            for pk in mrl_keys(name):
+                for ck in crop_keys(r["crop_raw"]):
+                    out.append({"row_id": r["row_id"], "pesticide_key": pk, "crop_key": ck, "stratum": cr["stratum"],
+                                "groups": cr["groups"], "pclass": r["pclass"]})
+    return pd.DataFrame(out, columns=["row_id", "pesticide_key", "crop_key", "stratum", "groups", "pclass"])
+
+
+def prepare_mrls(raw: pd.DataFrame) -> pd.DataFrame:
+    """MRL table rows -> one row per covered active x crop key, via the frozen maps."""
+    from lmc.names import crop_keys, crop_row, mrl_keys
+    out = []
+    for r in raw.to_dict("records"):
+        cr = crop_row(r["food_raw"])
+        if cr is None:
+            continue
+        for pk in mrl_keys(r["pesticide_raw"]):
+            for ck in crop_keys(r["food_raw"]):
+                out.append({"pesticide_key": pk, "crop_key": ck, "stratum": cr["stratum"],
+                            "processed_covers": cr["processed_covers"], "mrl_mg_kg": r["mrl_mg_kg"]})
+    return pd.DataFrame(out, columns=["pesticide_key", "crop_key", "stratum", "processed_covers", "mrl_mg_kg"])
