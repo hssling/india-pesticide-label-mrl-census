@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code, its outputs or its analysis plan, please cite it as below."
+title: "Registered but unregulated? A census of India's pesticide label claims against its legal residue limits"
+type: software
+version: "0.0.0"
+authors:
+  - family-names: "Siddalingaiah"
+    given-names: "H S"
+    orcid: "https://orcid.org/0000-0002-4771-8285"
+    affiliation: "Shridevi Institute of Medical Sciences and Research Hospital, Tumkur, Karnataka, India"
+license: MIT
+repository-code: "https://github.com/hssling/india-pesticide-label-mrl-census"
+keywords:
+  - "pesticides"
+  - "maximum residue limits"
+  - "food safety"
+  - "regulation"
+  - "CIB&RC"
+  - "FSSAI"
+  - "Codex"
+  - "India"
