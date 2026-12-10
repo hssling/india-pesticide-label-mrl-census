@@ -136,16 +136,16 @@ mup_insecticide-00133,insecticide,Agricultural Use,Carbofuran 03 % CG,Carbofuran
 mup_insecticide-00134,insecticide,Agricultural Use,Carbofuran 03 % CG,Carbofuran,French bean,Grey & Stem weevil,-,,11
 mup_insecticide-00135,insecticide,Agricultural Use,Carbofuran 03 % CG,Carbofuran,Pea,Shoot fly & Aphid,-,,11
 mup_insecticide-00136,insecticide,Agricultural Use,Carbofuran 03 % CG,Carbofuran,Tea,Cock chafer grub,-,,11
-mup_insecticide-00137,insecticide,Agricultural Use,Carbosulfan 06 % Granules,Carbosulfan,Rice (Paddy),"Stem borer, Gall midge, Green leaf hopper, Leaf folder",-,,11
-mup_insecticide-00138,insecticide,Agricultural Use,Carbosulfan 25% EC,Carbosulfan,Rice (Paddy),"Green leaf hopper, White Back Plant Hopper, Brown plant hopper, Gall midge, Stem borer, leaf folder",500 – 1000,500,11
-mup_insecticide-00139,insecticide,Agricultural Use,Carbosulfan 25% EC,Carbosulfan,Chilli,White aphid,500 – 1000,500,11
-mup_insecticide-00140,insecticide,Agricultural Use,Carbosulfan 25% EC,Carbosulfan,Cumin,"Aphid, Thrips",500,500,11
-mup_insecticide-00141,insecticide,Agricultural Use,Carbosulfan 25% EC,Carbosulfan,Brinjal,Fruit and Shoot borer,500,500,11
-mup_insecticide-00142,insecticide,Agricultural Use,Carbosulfan 25% EC,Carbosulfan,Cotton,"Aphid, Thrips",500,500,11
-mup_insecticide-00143,insecticide,Agricultural Use,Carbosulfan 25 % DS,Carbosulfan,Cotton,"Jassid, Aphids, Thrips",Not required,,11
+mup_insecticide-00137,insecticide,Agricultural Use,Carbosulfan 06 % Granules,Carbosulfan,Rice (Paddy),"Stem borer, Gall midge, Green leaf hopper, Leaf folder",3 7,37,11
+mup_insecticide-00138,insecticide,Agricultural Use,Carbosulfan 25% EC,Carbosulfan,Rice (Paddy),"Green leaf hopper, White Back Plant Hopper, Brown plant hopper, Gall midge, Stem borer, leaf folder",14,14,11
+mup_insecticide-00139,insecticide,Agricultural Use,Carbosulfan 25% EC,Carbosulfan,Chilli,White aphid,08,8,11
+mup_insecticide-00140,insecticide,Agricultural Use,Carbosulfan 25% EC,Carbosulfan,Cumin,"Aphid, Thrips",17,17,11
+mup_insecticide-00141,insecticide,Agricultural Use,Carbosulfan 25% EC,Carbosulfan,Brinjal,Fruit and Shoot borer,5,5,11
+mup_insecticide-00142,insecticide,Agricultural Use,Carbosulfan 25% EC,Carbosulfan,Cotton,"Aphid, Thrips",70,70,11
+mup_insecticide-00143,insecticide,Agricultural Use,Carbosulfan 25 % DS,Carbosulfan,Cotton,"Jassid, Aphids, Thrips",-,,11
 mup_insecticide-00144,insecticide,Agricultural Use,Cartap Hydrochloride 04 % Granules,Cartap Hydrochloride,Rice (Paddy),Stem borer,-,,12
 mup_insecticide-00145,insecticide,Agricultural Use,Cartap Hydrochloride 04 % Granules,Cartap Hydrochloride,Rice (Paddy),"Leaf folder, Whorl maggot",-,,12
-mup_insecticide-00146,insecticide,Agricultural Use,Cartap Hydrochloride 50 % SP,Cartap Hydrochloride,Rice (Paddy),"Stem borer, Leaf folder",500 – 1000,500,12
+mup_insecticide-00146,insecticide,Agricultural Use,Cartap Hydrochloride 50 % SP,Cartap Hydrochloride,Rice (Paddy),"Stem borer, Leaf folder",21,21,12
 mup_insecticide-00147,insecticide,Agricultural Use,Cartap Hydrochloride 75 % SG,Cartap Hydrochloride,Rice,"Yellow stem borer, Leaf folder",35-89,35,12
 mup_insecticide-00148,insecticide,Agricultural Use,Chlorantraniliprole 18.50 % SC,Chlorantraniliprole,Rice,"Stem borer, Leaf folder",47,47,12
 mup_insecticide-00149,insecticide,Agricultural Use,Chlorantraniliprole 18.50 % SC,Chlorantraniliprole,Cabbage,Diamond back moth,03,3,12
@@ -183,286 +183,286 @@ mup_insecticide-00180,insecticide,Agricultural Use,CHLORANTRANILIPROLE 47.85 % w
 mup_insecticide-00181,insecticide,Agricultural Use,CHLORANTRANILIPROLE 47.85 % w/w SC,CHLORANTRANILIPROLE,Groundnut,Tobacco caterpillar (Spodoptera litura) Groundnut leaf miner (Aproaerema modicella),34,34,14
 mup_insecticide-00182,insecticide,Agricultural Use,CHLORANTRANILIPROLE 47.85 % w/w SC,CHLORANTRANILIPROLE,Tomato,Tobacco caterpillar (Spodoptera litura) Fruit borer (Helicoverpa armigera),3,3,14
 mup_insecticide-00183,insecticide,Agricultural Use,CHLORANTRANILIPROLE 47.85 % w/w SC,CHLORANTRANILIPROLE,Green gram,Pod borer (Helicoverpa armigera) Tobacco caterpillar (Spodoptera litura) Green semilooper (Crysodeixis acuta) Spotted pod borer (Maruca testulalis),26,26,14
-mup_insecticide-00184,insecticide,Agricultural Use,Chlorantraniliprole 50% W/w FS,Chlorantraniliprole,Rice,"Yellow Stemborer (Scirpophaga incertulas), Leaf folder (Cnaphalocrocis medinalis)",Seed Dresser,,14
-mup_insecticide-00185,insecticide,Agricultural Use,Chlorantraniliprole 50% W/w FS,Chlorantraniliprole,Maize,Spotted Stemborer (Chilo,Seed,,14
-mup_insecticide-00186,insecticide,Agricultural Use,Chlorantraniliprole 50% W/w FS,Chlorantraniliprole,Maize,partellus),Dresser,,15
+mup_insecticide-00184,insecticide,Agricultural Use,Chlorantraniliprole 50% W/w FS,Chlorantraniliprole,Rice,"Yellow Stemborer (Scirpophaga incertulas), Leaf folder (Cnaphalocrocis medinalis)",-,,14
+mup_insecticide-00185,insecticide,Agricultural Use,Chlorantraniliprole 50% W/w FS,Chlorantraniliprole,Maize,Spotted Stemborer (Chilo,-,,14
+mup_insecticide-00186,insecticide,Agricultural Use,Chlorantraniliprole 50% W/w FS,Chlorantraniliprole,Maize,partellus),,,15
 mup_insecticide-00187,insecticide,Agricultural Use,Chlorantraniliprole 50% W/w FS,Chlorantraniliprole,Maize,Fall army worm (Spodoptera frugiperda),,,15
-mup_insecticide-00188,insecticide,Agricultural Use,Chlorfenapyr 10 % SC,Chlorfenapyr,Cabbage,Diamond back moth (Plutella xylostella),500,500,15
-mup_insecticide-00189,insecticide,Agricultural Use,Chlorfenapyr 10 % SC,Chlorfenapyr,Chilli,Mites (Polyphagotarsonemus latus),500,500,15
-mup_insecticide-00190,insecticide,Agricultural Use,Chlorfenapyr 240 g/L SC,Chlorfenapyr,Red gram,"Helicoverpa armigera, Maruca vitrata",500,500,15
-mup_insecticide-00191,insecticide,Agricultural Use,Chlorfenapyr 240 g/L SC,Chlorfenapyr,Cotton,Spodoptera litura and Thrips,500,500,15
-mup_insecticide-00192,insecticide,Agricultural Use,Chlorfenapyr 240 g/L SC,Chlorfenapyr,Chickpea,Pod borer (Helicoverpa armigera),500,500,15
-mup_insecticide-00193,insecticide,Agricultural Use,Chlorfenapyr 240 g/L SC,Chlorfenapyr,Brinjal,Fruit and Shoot Borer and Mites,500,500,15
-mup_insecticide-00194,insecticide,Agricultural Use,Chlorfenapyr 240 g/L SC,Chlorfenapyr,Chilli,"Mites, Thrips and Spodoptera litura",500,500,15
-mup_insecticide-00195,insecticide,Agricultural Use,Chlorfenapyr 240 g/L SC,Chlorfenapyr,Chilli,Helicoverpa armigera,500,500,15
-mup_insecticide-00196,insecticide,Agricultural Use,Chlorfenapyr 240 g/L SC,Chlorfenapyr,Soybean,Spodoptera litura and Green Semilooper,500,500,15
-mup_insecticide-00197,insecticide,Agricultural Use,Chlorfluazuron 05.40 % EC,Chlorfluazuron,Cabbage,"Diamond back moth, Tobacco leaf eating caterpillar",500,500,15
-mup_insecticide-00198,insecticide,Agricultural Use,Chlorfluazuron 05.40 % EC,Chlorfluazuron,Cotton,"American bollworm, Tobacco leaf eating caterpillar",500,500,15
-mup_insecticide-00199,insecticide,Agricultural Use,Chlorfluazuron 05.40 % EC,Chlorfluazuron,Soybean,"Fruit Borer (Helicoverpa amigera), Tobacco Caterpillar (Spodoptera litura)",500,500,15
-mup_insecticide-00200,insecticide,Agricultural Use,Chlorfluazuron 05.40 % EC,Chlorfluazuron,Chilli,"Fruit Borer (Helicoverpa amigera), Tobacco Caterpillar (Spodoptera litura)",500,500,15
-mup_insecticide-00201,insecticide,Agricultural Use,Chlorfluazuron 05.40 % EC,Chlorfluazuron,Tomato,"Fruit Borer (Helicoverpa amigera), Tobacco Caterpillar (Spodoptera litura)",500,500,15
-mup_insecticide-00202,insecticide,Agricultural Use,Chlorpyrifos 10 % Granules,Chlorpyrifos,Rice (Paddy),"Stem borer, Leaf folder, Gall midge",-,,16
-mup_insecticide-00203,insecticide,Agricultural Use,Chlorpyriphos 75 % w/w WG,Chlorpyriphos,Rice,Yellow stem borer (Scirpophaga 16incertulas),500 –1000,500,16
-mup_insecticide-00204,insecticide,Agricultural Use,Chlorpyrifos 19% ME,Chlorpyrifos,Paddy,Stem Borer,500,500,16
-mup_insecticide-00205,insecticide,Agricultural Use,Chlorpyrifos 20 % EC,Chlorpyrifos,Paddy (Rice),Hispa,500 –1000,500,16
-mup_insecticide-00206,insecticide,Agricultural Use,Chlorpyrifos 20 % EC,Chlorpyrifos,Paddy (Rice),Leaf folder,500 –1000,500,16
-mup_insecticide-00207,insecticide,Agricultural Use,Chlorpyrifos 20 % EC,Chlorpyrifos,Paddy (Rice),"Gall midge, Stem borer, Whorl maggot",500 –1000,500,16
-mup_insecticide-00208,insecticide,Agricultural Use,Chlorpyrifos 20 % EC,Chlorpyrifos,Beans,"Pod borer, Black bug",500 –1000,500,16
-mup_insecticide-00209,insecticide,Agricultural Use,Chlorpyrifos 20 % EC,Chlorpyrifos,Gram,Cut worm,500 –1000,500,16
-mup_insecticide-00210,insecticide,Agricultural Use,Chlorpyrifos 20 % EC,Chlorpyrifos,Sugarcane,Black bug,500 –1000,500,16
-mup_insecticide-00211,insecticide,Agricultural Use,Chlorpyrifos 20 % EC,Chlorpyrifos,Sugarcane,Early shoot & stalk borer,500 –1000,500,16
-mup_insecticide-00212,insecticide,Agricultural Use,Chlorpyrifos 20 % EC,Chlorpyrifos,Sugarcane,Pyrilla,500 –1000,500,16
-mup_insecticide-00213,insecticide,Agricultural Use,Chlorpyrifos 20 % EC,Chlorpyrifos,Cotton,"Aphid, Bollworm, Whitefly",500 –1000,500,16
-mup_insecticide-00214,insecticide,Agricultural Use,Chlorpyrifos 20 % EC,Chlorpyrifos,Cotton,Cut worm,500 –1000,500,16
-mup_insecticide-00215,insecticide,Agricultural Use,Chlorpyrifos 20 % EC,Chlorpyrifos,Groundnut,Aphid,500 –1000,500,16
-mup_insecticide-00216,insecticide,Agricultural Use,Chlorpyrifos 20 % EC,Chlorpyrifos,Groundnut,Root grub,500 –1000,500,16
-mup_insecticide-00217,insecticide,Agricultural Use,Chlorpyrifos 20 % EC,Chlorpyrifos,Mustard,Aphid,500 –1000,500,16
-mup_insecticide-00218,insecticide,Agricultural Use,Chlorpyrifos 20 % EC,Chlorpyrifos,Brinjal,Shoot & fruit borer,500 –1000,500,16
-mup_insecticide-00219,insecticide,Agricultural Use,Chlorpyrifos 20 % EC,Chlorpyrifos,Cabbage,Diamond back moth,500 –1000,500,16
-mup_insecticide-00220,insecticide,Agricultural Use,Chlorpyrifos 20 % EC,Chlorpyrifos,Onion,Root grub,500 –1000,500,16
-mup_insecticide-00221,insecticide,Agricultural Use,Chlorpyrifos 20 % EC,Chlorpyrifos,Apple,Aphid,1500 –2000,1500,16
-mup_insecticide-00222,insecticide,Agricultural Use,Chlorpyrifos 20 % EC,Chlorpyrifos,Ber,Leaf hopper,1500 –2000,1500,16
-mup_insecticide-00223,insecticide,Agricultural Use,Chlorpyrifos 20 % EC,Chlorpyrifos,Citrus,"Black citrus, Aphid",1500 –2000,1500,16
-mup_insecticide-00224,insecticide,Agricultural Use,Chlorpyrifos 20 % EC,Chlorpyrifos,Tobacco,Ground beetle,500 – 1000,500,16
-mup_insecticide-00225,insecticide,Agricultural Use,Chlorpyrifos 50 % EC,Chlorpyrifos,Rice (Paddy),"Stem borer, Leaf folder",500-1000,500,17
-mup_insecticide-00226,insecticide,Agricultural Use,Chlorpyrifos 50 % EC,Chlorpyrifos,Cotton,Bollworms,500-1000,500,17
-mup_insecticide-00227,insecticide,Agricultural Use,Chlorpyrifos 01.50 % DP,Chlorpyrifos,Paddy (Rice),"Stem borer, Green leaf hopper, Brown plant hopper, Leaf folder, Gall midge, Grass hopper",-,,17
-mup_insecticide-00228,insecticide,Agricultural Use,Chlorpyrifos 01.50 % DP,Chlorpyrifos,Bengal gram,Pod borer (Helicoverpa armigera),-,,17
-mup_insecticide-00229,insecticide,Agricultural Use,Chromafenozide 80 % WP,Chromafenozide,Paddy (Rice),"Leaf folder, Stem borer",500,500,17
-mup_insecticide-00230,insecticide,Agricultural Use,Clothianidin 0.5 % GR,Clothianidin,Okra,Jassids & White fly,--,,17
-mup_insecticide-00231,insecticide,Agricultural Use,Clothianidin 50 % WDG,Clothianidin,Rice (Paddy),Brown plant hopper,500,500,17
-mup_insecticide-00232,insecticide,Agricultural Use,Clothianidin 50 % WDG,Clothianidin,Cotton,Jassids,500,500,17
-mup_insecticide-00233,insecticide,Agricultural Use,Clothianidin 50 % WDG,Clothianidin,Cotton,Whitefly,500,500,17
-mup_insecticide-00234,insecticide,Agricultural Use,Clothianidin 50 % WDG,Clothianidin,Cotton (Soil drench),"Jassids, Aphids, Thrips, Whitefly",1000,1000,17
-mup_insecticide-00235,insecticide,Agricultural Use,Clothianidin 50 % WDG,Clothianidin,Sugarcane (Soil drench),Termite,1000,1000,17
-mup_insecticide-00236,insecticide,Agricultural Use,Clothianidin 50 % WDG,Clothianidin,Tea,Mosquito Bug (Helopeltis theiovora),500,500,17
-mup_insecticide-00237,insecticide,Agricultural Use,Clothianidin 50 % WDG,Clothianidin,Grapes (Soil drench),"Thrips, Jassids and Mealy Bugs",1000,1000,17
-mup_insecticide-00238,insecticide,Agricultural Use,Clothianidin 50 % WDG,Clothianidin,Groundnut (Soil Drench),White Grubs,1000,1000,17
+mup_insecticide-00188,insecticide,Agricultural Use,Chlorfenapyr 10 % SC,Chlorfenapyr,Cabbage,Diamond back moth (Plutella xylostella),07,7,15
+mup_insecticide-00189,insecticide,Agricultural Use,Chlorfenapyr 10 % SC,Chlorfenapyr,Chilli,Mites (Polyphagotarsonemus latus),05,5,15
+mup_insecticide-00190,insecticide,Agricultural Use,Chlorfenapyr 240 g/L SC,Chlorfenapyr,Red gram,"Helicoverpa armigera, Maruca vitrata",41,41,15
+mup_insecticide-00191,insecticide,Agricultural Use,Chlorfenapyr 240 g/L SC,Chlorfenapyr,Cotton,Spodoptera litura and Thrips,48,48,15
+mup_insecticide-00192,insecticide,Agricultural Use,Chlorfenapyr 240 g/L SC,Chlorfenapyr,Chickpea,Pod borer (Helicoverpa armigera),49,49,15
+mup_insecticide-00193,insecticide,Agricultural Use,Chlorfenapyr 240 g/L SC,Chlorfenapyr,Brinjal,Fruit and Shoot Borer and Mites,10,10,15
+mup_insecticide-00194,insecticide,Agricultural Use,Chlorfenapyr 240 g/L SC,Chlorfenapyr,Chilli,"Mites, Thrips and Spodoptera litura",7,7,15
+mup_insecticide-00195,insecticide,Agricultural Use,Chlorfenapyr 240 g/L SC,Chlorfenapyr,Chilli,Helicoverpa armigera,7,7,15
+mup_insecticide-00196,insecticide,Agricultural Use,Chlorfenapyr 240 g/L SC,Chlorfenapyr,Soybean,Spodoptera litura and Green Semilooper,21,21,15
+mup_insecticide-00197,insecticide,Agricultural Use,Chlorfluazuron 05.40 % EC,Chlorfluazuron,Cabbage,"Diamond back moth, Tobacco leaf eating caterpillar",07,7,15
+mup_insecticide-00198,insecticide,Agricultural Use,Chlorfluazuron 05.40 % EC,Chlorfluazuron,Cotton,"American bollworm, Tobacco leaf eating caterpillar",10,10,15
+mup_insecticide-00199,insecticide,Agricultural Use,Chlorfluazuron 05.40 % EC,Chlorfluazuron,Soybean,"Fruit Borer (Helicoverpa amigera), Tobacco Caterpillar (Spodoptera litura)",34,34,15
+mup_insecticide-00200,insecticide,Agricultural Use,Chlorfluazuron 05.40 % EC,Chlorfluazuron,Chilli,"Fruit Borer (Helicoverpa amigera), Tobacco Caterpillar (Spodoptera litura)",3,3,15
+mup_insecticide-00201,insecticide,Agricultural Use,Chlorfluazuron 05.40 % EC,Chlorfluazuron,Tomato,"Fruit Borer (Helicoverpa amigera), Tobacco Caterpillar (Spodoptera litura)",3,3,15
+mup_insecticide-00202,insecticide,Agricultural Use,Chlorpyrifos 10 % Granules,Chlorpyrifos,Rice (Paddy),"Stem borer, Leaf folder, Gall midge",30,30,16
+mup_insecticide-00203,insecticide,Agricultural Use,Chlorpyriphos 75 % w/w WG,Chlorpyriphos,Rice,Yellow stem borer (Scirpophaga 16incertulas),15,15,16
+mup_insecticide-00204,insecticide,Agricultural Use,Chlorpyrifos 19% ME,Chlorpyrifos,Paddy,Stem Borer,30,30,16
+mup_insecticide-00205,insecticide,Agricultural Use,Chlorpyrifos 20 % EC,Chlorpyrifos,Paddy (Rice),Hispa,-,,16
+mup_insecticide-00206,insecticide,Agricultural Use,Chlorpyrifos 20 % EC,Chlorpyrifos,Paddy (Rice),Leaf folder,-,,16
+mup_insecticide-00207,insecticide,Agricultural Use,Chlorpyrifos 20 % EC,Chlorpyrifos,Paddy (Rice),"Gall midge, Stem borer, Whorl maggot",-,,16
+mup_insecticide-00208,insecticide,Agricultural Use,Chlorpyrifos 20 % EC,Chlorpyrifos,Beans,"Pod borer, Black bug",-,,16
+mup_insecticide-00209,insecticide,Agricultural Use,Chlorpyrifos 20 % EC,Chlorpyrifos,Gram,Cut worm,-,,16
+mup_insecticide-00210,insecticide,Agricultural Use,Chlorpyrifos 20 % EC,Chlorpyrifos,Sugarcane,Black bug,-,,16
+mup_insecticide-00211,insecticide,Agricultural Use,Chlorpyrifos 20 % EC,Chlorpyrifos,Sugarcane,Early shoot & stalk borer,-,,16
+mup_insecticide-00212,insecticide,Agricultural Use,Chlorpyrifos 20 % EC,Chlorpyrifos,Sugarcane,Pyrilla,-,,16
+mup_insecticide-00213,insecticide,Agricultural Use,Chlorpyrifos 20 % EC,Chlorpyrifos,Cotton,"Aphid, Bollworm, Whitefly",-,,16
+mup_insecticide-00214,insecticide,Agricultural Use,Chlorpyrifos 20 % EC,Chlorpyrifos,Cotton,Cut worm,-,,16
+mup_insecticide-00215,insecticide,Agricultural Use,Chlorpyrifos 20 % EC,Chlorpyrifos,Groundnut,Aphid,-,,16
+mup_insecticide-00216,insecticide,Agricultural Use,Chlorpyrifos 20 % EC,Chlorpyrifos,Groundnut,Root grub,-,,16
+mup_insecticide-00217,insecticide,Agricultural Use,Chlorpyrifos 20 % EC,Chlorpyrifos,Mustard,Aphid,-,,16
+mup_insecticide-00218,insecticide,Agricultural Use,Chlorpyrifos 20 % EC,Chlorpyrifos,Brinjal,Shoot & fruit borer,-,,16
+mup_insecticide-00219,insecticide,Agricultural Use,Chlorpyrifos 20 % EC,Chlorpyrifos,Cabbage,Diamond back moth,-,,16
+mup_insecticide-00220,insecticide,Agricultural Use,Chlorpyrifos 20 % EC,Chlorpyrifos,Onion,Root grub,-,,16
+mup_insecticide-00221,insecticide,Agricultural Use,Chlorpyrifos 20 % EC,Chlorpyrifos,Apple,Aphid,-,,16
+mup_insecticide-00222,insecticide,Agricultural Use,Chlorpyrifos 20 % EC,Chlorpyrifos,Ber,Leaf hopper,-,,16
+mup_insecticide-00223,insecticide,Agricultural Use,Chlorpyrifos 20 % EC,Chlorpyrifos,Citrus,"Black citrus, Aphid",-,,16
+mup_insecticide-00224,insecticide,Agricultural Use,Chlorpyrifos 20 % EC,Chlorpyrifos,Tobacco,Ground beetle,-,,16
+mup_insecticide-00225,insecticide,Agricultural Use,Chlorpyrifos 50 % EC,Chlorpyrifos,Rice (Paddy),"Stem borer, Leaf folder",15,15,17
+mup_insecticide-00226,insecticide,Agricultural Use,Chlorpyrifos 50 % EC,Chlorpyrifos,Cotton,Bollworms,30,30,17
+mup_insecticide-00227,insecticide,Agricultural Use,Chlorpyrifos 01.50 % DP,Chlorpyrifos,Paddy (Rice),"Stem borer, Green leaf hopper, Brown plant hopper, Leaf folder, Gall midge, Grass hopper",07,7,17
+mup_insecticide-00228,insecticide,Agricultural Use,Chlorpyrifos 01.50 % DP,Chlorpyrifos,Bengal gram,Pod borer (Helicoverpa armigera),07,7,17
+mup_insecticide-00229,insecticide,Agricultural Use,Chromafenozide 80 % WP,Chromafenozide,Paddy (Rice),"Leaf folder, Stem borer",32,32,17
+mup_insecticide-00230,insecticide,Agricultural Use,Clothianidin 0.5 % GR,Clothianidin,Okra,Jassids & White fly,01,1,17
+mup_insecticide-00231,insecticide,Agricultural Use,Clothianidin 50 % WDG,Clothianidin,Rice (Paddy),Brown plant hopper,12,12,17
+mup_insecticide-00232,insecticide,Agricultural Use,Clothianidin 50 % WDG,Clothianidin,Cotton,Jassids,20,20,17
+mup_insecticide-00233,insecticide,Agricultural Use,Clothianidin 50 % WDG,Clothianidin,Cotton,Whitefly,20,20,17
+mup_insecticide-00234,insecticide,Agricultural Use,Clothianidin 50 % WDG,Clothianidin,Cotton (Soil drench),"Jassids, Aphids, Thrips, Whitefly",76,76,17
+mup_insecticide-00235,insecticide,Agricultural Use,Clothianidin 50 % WDG,Clothianidin,Sugarcane (Soil drench),Termite,310,310,17
+mup_insecticide-00236,insecticide,Agricultural Use,Clothianidin 50 % WDG,Clothianidin,Tea,Mosquito Bug (Helopeltis theiovora),05,5,17
+mup_insecticide-00237,insecticide,Agricultural Use,Clothianidin 50 % WDG,Clothianidin,Grapes (Soil drench),"Thrips, Jassids and Mealy Bugs",15,15,17
+mup_insecticide-00238,insecticide,Agricultural Use,Clothianidin 50 % WDG,Clothianidin,Groundnut (Soil Drench),White Grubs,62,62,17
 mup_insecticide-00239,insecticide,Agricultural Use,Coumatetralyl 0.75 % w/w Gel,Coumatetralyl,Indoor or outdoor,"Rats (Rattus rattus, Rattus norvegicus, Bandicota bengalensis, Bandicota indica,",-,,17
 mup_insecticide-00240,insecticide,Agricultural Use,Coumatetralyl 0.75 % w/w Gel,Coumatetralyl,Indoor,Mice,-,,18
 mup_insecticide-00241,insecticide,Agricultural Use,Coumatetralyl 0.0375 % Bait,Coumatetralyl,Indoor or outdoor,"Rats (Rattus rattus, Rattus norvegicus, Bandicota bengalensis, Bandicota indica, Tetra indica, Meriones hurrianae)",-,,18
 mup_insecticide-00242,insecticide,Agricultural Use,Coumatetralyl 0.0375 % Bait,Coumatetralyl,Indoor,Mice,-,,18
-mup_insecticide-00243,insecticide,Agricultural Use,Cyantraniliprole 10.26 % OD,Cyantraniliprole,Grapes,"Thrips (Scirtothrips dorsalis), Flea beetle (Scelodonta strigicollis)",1000,1000,18
-mup_insecticide-00244,insecticide,Agricultural Use,Cyantraniliprole 10.26 % OD,Cyantraniliprole,Pomegranate,"Thrips (Scirtothrips dorsalis), Pomegranate butterfly (Deudorixossypi18s)",1000,1000,18
-mup_insecticide-00245,insecticide,Agricultural Use,Cyantraniliprole 10.26 % OD,Cyantraniliprole,Pomegranate,"Whitefly (Siphoninus phillyreae), Aphids (Aphis punicae)",1000,1000,18
-mup_insecticide-00246,insecticide,Agricultural Use,Cyantraniliprole 10.26 % OD,Cyantraniliprole,Cabbage,"Cabbage Aphid (Brevicoryne brassicae), Mustard Aphid (Lipaphis erysimi), Diamond back moth (Plutella xylostella), Tobacco caterpillar (Spodoptera litura)",500,500,18
-mup_insecticide-00247,insecticide,Agricultural Use,Cyantraniliprole 10.26 % OD,Cyantraniliprole,Chilli,"Thrips (Scirtothrips dorsalis), Fruit borer (Helicoverpa armigera), Tobacco caterpillar (Spodoptera litura)",500,500,18
-mup_insecticide-00248,insecticide,Agricultural Use,Cyantraniliprole 10.26 % OD,Cyantraniliprole,Tomato,"Leaf miner (Liriomyza trifolii), Aphids (Aphis ossypi), Thrips (Thrips tabaci), Whitefly (Bemesia tabaci), Fruit borer (Helicoverpa armigera)",500,500,18
-mup_insecticide-00249,insecticide,Agricultural Use,Cyantraniliprole 10.26 % OD,Cyantraniliprole,Gherkins,"Leaf miner (Liriomyza trifolii), Red pumpkin beetle (Aulacophora foveicollis), Aphids (Aphis gossypi), Thrips (Thrips palmi), Whitefly (Bemesia tabaci), Pumpkin caterpillar (Diaphania indica), Fruit fly (Bactrocera cucurbitae)",500,500,18
-mup_insecticide-00250,insecticide,Agricultural Use,Cyantraniliprole 10.26 % OD,Cyantraniliprole,Okra,Whitefly- Bemisia tabaci Aphid- Aphis gossypii Shoot & fruit borer- Earias vitella Tobacco caterpillar- Spodoptera litura Fruit borer- Helicoverpa armigera,500,500,19
-mup_insecticide-00251,insecticide,Agricultural Use,Cyantraniliprole 10.26 % OD,Cyantraniliprole,Brinjal,Whitefly- Bemisia tabaci Shoot and fruit borer – Leucinodes orbonalis Aphids- Aphis gossypii Thrips- Thrips tabaci,500,500,19
-mup_insecticide-00252,insecticide,Agricultural Use,Cyantraniliprole 10.26 % OD,Cyantraniliprole,Cotton,Whitefly- Bemisia tabaci Aphids- Aphis gossypii Thrips- Thrips tabaci Tobacco caterpillar- Spodoptera litura Bollworms- Helicoverpa armigera & Earias vitella,500,500,19
-mup_insecticide-00253,insecticide,Agricultural Use,Cyantraniliprole 10.26 % OD,Cyantraniliprole,Bittergourd,Thrips- Thrips palmi White fly- Bemisia tabaci Aphids- Aphis gossypii Pumpkin Caterpillar- Diaphania indica Leaf miner- Liriomyza trifolii,500,500,19
-mup_insecticide-00254,insecticide,Agricultural Use,Cyantraniliprole 10.26 % OD,Cyantraniliprole,Ridgegourd,Thrips- Thrips palmi White fly- Bemisia tabaci Aphids- Aphis gossypii Pumpkin Caterpillar- Diaphania indica Leaf miner- Liriomyza trifolii,500,500,19
-mup_insecticide-00255,insecticide,Agricultural Use,Cyantraniliprole 10.26 % OD,Cyantraniliprole,Watermelon,Thrips- Thrips palmi White fly- Bemisia tabaci Aphids- Aphis gossypii Leaf miner- Liriomyza trifolii,500,500,19
-mup_insecticide-00256,insecticide,Agricultural Use,Cyantraniliprole 10.26 % OD,Cyantraniliprole,Potato,Thrips (Thrips tabaci) & Aphids (Aphis gossypii),500,500,19
-mup_insecticide-00257,insecticide,Agricultural Use,Cyantraniliprole 10.26 % OD,Cyantraniliprole,Capsicum,"Thrips (Scirtothrips dorsalis ), Tobacco caterpillar (Spodoptera litura) & Fruit borer (Helicoverpa armigera)",500,500,19
-mup_insecticide-00258,insecticide,Agricultural Use,Cyantraniliprole 10.26 % OD,Cyantraniliprole,Citrus,Citrus Psylla (Diaphorina citri) & Thrips (Scirtothrips dorsalis),500,500,19
-mup_insecticide-00259,insecticide,Agricultural Use,CYANTRANILIPROLE 18.41% w/w SC,CYANTRANILIPROLE,Chilli,"Thrips, , White fly, Tobacco caterpillar",10 L,,19
+mup_insecticide-00243,insecticide,Agricultural Use,Cyantraniliprole 10.26 % OD,Cyantraniliprole,Grapes,"Thrips (Scirtothrips dorsalis), Flea beetle (Scelodonta strigicollis)",05,5,18
+mup_insecticide-00244,insecticide,Agricultural Use,Cyantraniliprole 10.26 % OD,Cyantraniliprole,Pomegranate,"Thrips (Scirtothrips dorsalis), Pomegranate butterfly (Deudorixossypi18s)",05,5,18
+mup_insecticide-00245,insecticide,Agricultural Use,Cyantraniliprole 10.26 % OD,Cyantraniliprole,Pomegranate,"Whitefly (Siphoninus phillyreae), Aphids (Aphis punicae)",05,5,18
+mup_insecticide-00246,insecticide,Agricultural Use,Cyantraniliprole 10.26 % OD,Cyantraniliprole,Cabbage,"Cabbage Aphid (Brevicoryne brassicae), Mustard Aphid (Lipaphis erysimi), Diamond back moth (Plutella xylostella), Tobacco caterpillar (Spodoptera litura)",05,5,18
+mup_insecticide-00247,insecticide,Agricultural Use,Cyantraniliprole 10.26 % OD,Cyantraniliprole,Chilli,"Thrips (Scirtothrips dorsalis), Fruit borer (Helicoverpa armigera), Tobacco caterpillar (Spodoptera litura)",03,3,18
+mup_insecticide-00248,insecticide,Agricultural Use,Cyantraniliprole 10.26 % OD,Cyantraniliprole,Tomato,"Leaf miner (Liriomyza trifolii), Aphids (Aphis ossypi), Thrips (Thrips tabaci), Whitefly (Bemesia tabaci), Fruit borer (Helicoverpa armigera)",03,3,18
+mup_insecticide-00249,insecticide,Agricultural Use,Cyantraniliprole 10.26 % OD,Cyantraniliprole,Gherkins,"Leaf miner (Liriomyza trifolii), Red pumpkin beetle (Aulacophora foveicollis), Aphids (Aphis gossypi), Thrips (Thrips palmi), Whitefly (Bemesia tabaci), Pumpkin caterpillar (Diaphania indica), Fruit fly (Bactrocera cucurbitae)",05,5,18
+mup_insecticide-00250,insecticide,Agricultural Use,Cyantraniliprole 10.26 % OD,Cyantraniliprole,Okra,Whitefly- Bemisia tabaci Aphid- Aphis gossypii Shoot & fruit borer- Earias vitella Tobacco caterpillar- Spodoptera litura Fruit borer- Helicoverpa armigera,3,3,19
+mup_insecticide-00251,insecticide,Agricultural Use,Cyantraniliprole 10.26 % OD,Cyantraniliprole,Brinjal,Whitefly- Bemisia tabaci Shoot and fruit borer – Leucinodes orbonalis Aphids- Aphis gossypii Thrips- Thrips tabaci,3,3,19
+mup_insecticide-00252,insecticide,Agricultural Use,Cyantraniliprole 10.26 % OD,Cyantraniliprole,Cotton,Whitefly- Bemisia tabaci Aphids- Aphis gossypii Thrips- Thrips tabaci Tobacco caterpillar- Spodoptera litura Bollworms- Helicoverpa armigera & Earias vitella,7,7,19
+mup_insecticide-00253,insecticide,Agricultural Use,Cyantraniliprole 10.26 % OD,Cyantraniliprole,Bittergourd,Thrips- Thrips palmi White fly- Bemisia tabaci Aphids- Aphis gossypii Pumpkin Caterpillar- Diaphania indica Leaf miner- Liriomyza trifolii,5,5,19
+mup_insecticide-00254,insecticide,Agricultural Use,Cyantraniliprole 10.26 % OD,Cyantraniliprole,Ridgegourd,Thrips- Thrips palmi White fly- Bemisia tabaci Aphids- Aphis gossypii Pumpkin Caterpillar- Diaphania indica Leaf miner- Liriomyza trifolii,5,5,19
+mup_insecticide-00255,insecticide,Agricultural Use,Cyantraniliprole 10.26 % OD,Cyantraniliprole,Watermelon,Thrips- Thrips palmi White fly- Bemisia tabaci Aphids- Aphis gossypii Leaf miner- Liriomyza trifolii,5,5,19
+mup_insecticide-00256,insecticide,Agricultural Use,Cyantraniliprole 10.26 % OD,Cyantraniliprole,Potato,Thrips (Thrips tabaci) & Aphids (Aphis gossypii),12,12,19
+mup_insecticide-00257,insecticide,Agricultural Use,Cyantraniliprole 10.26 % OD,Cyantraniliprole,Capsicum,"Thrips (Scirtothrips dorsalis ), Tobacco caterpillar (Spodoptera litura) & Fruit borer (Helicoverpa armigera)",3,3,19
+mup_insecticide-00258,insecticide,Agricultural Use,Cyantraniliprole 10.26 % OD,Cyantraniliprole,Citrus,Citrus Psylla (Diaphorina citri) & Thrips (Scirtothrips dorsalis),5,5,19
+mup_insecticide-00259,insecticide,Agricultural Use,CYANTRANILIPROLE 18.41% w/w SC,CYANTRANILIPROLE,Chilli,"Thrips, , White fly, Tobacco caterpillar",80,80,19
 mup_insecticide-00260,insecticide,Agricultural Use,CYANTRANILIPROLE 18.41% w/w SC,CYANTRANILIPROLE,Chilli,8.75,,,19
-mup_insecticide-00261,insecticide,Agricultural Use,CYANTRANILIPROLE 18.41% w/w SC,CYANTRANILIPROLE,Capsicum,"Thrips, Aphid, White fly, Leaf miner, Tobacco caterpillar",10,10,19
-mup_insecticide-00262,insecticide,Agricultural Use,CYANTRANILIPROLE 18.41% w/w SC,CYANTRANILIPROLE,Tomato,"Thrips, Aphid, White fly, Leaf miner",10,10,20
-mup_insecticide-00263,insecticide,Agricultural Use,CYANTRANILIPROLE 18.41% w/w SC,CYANTRANILIPROLE,Cucumber,"Thrips, Aphid, White fly, Leaf miner, Cucumber Moth",50,50,20
-mup_insecticide-00264,insecticide,Agricultural Use,CYANTRANILIPROLE 18.41% w/w SC,CYANTRANILIPROLE,Watermelon,"Thrips, Aphid, White fly, Leaf miner",50,50,20
-mup_insecticide-00265,insecticide,Agricultural Use,Cyantraniliprole 48% w/w FS,Cyantraniliprole,Maize,Fall Army Worm,-,,20
+mup_insecticide-00261,insecticide,Agricultural Use,CYANTRANILIPROLE 18.41% w/w SC,CYANTRANILIPROLE,Capsicum,"Thrips, Aphid, White fly, Leaf miner, Tobacco caterpillar",61,61,19
+mup_insecticide-00262,insecticide,Agricultural Use,CYANTRANILIPROLE 18.41% w/w SC,CYANTRANILIPROLE,Tomato,"Thrips, Aphid, White fly, Leaf miner",75,75,20
+mup_insecticide-00263,insecticide,Agricultural Use,CYANTRANILIPROLE 18.41% w/w SC,CYANTRANILIPROLE,Cucumber,"Thrips, Aphid, White fly, Leaf miner, Cucumber Moth",42,42,20
+mup_insecticide-00264,insecticide,Agricultural Use,CYANTRANILIPROLE 18.41% w/w SC,CYANTRANILIPROLE,Watermelon,"Thrips, Aphid, White fly, Leaf miner",47,47,20
+mup_insecticide-00265,insecticide,Agricultural Use,Cyantraniliprole 48% w/w FS,Cyantraniliprole,Maize,Fall Army Worm,NA,,20
 mup_insecticide-00266,insecticide,Agricultural Use,Cyantraniliprole 48% w/w FS,Cyantraniliprole,Maize,Stem Borer,,,20
 mup_insecticide-00267,insecticide,Agricultural Use,Cyantraniliprole 48% w/w FS,Cyantraniliprole,Maize,Cut Worm,,,20
-mup_insecticide-00268,insecticide,Agricultural Use,Cyclaniliprole 9.3% W/W DC (Cyclaniliprole 10.0% W/V DC),Cyclaniliprole,Chick pea,Pod borer (Helicoverpa armigera),500,500,20
-mup_insecticide-00269,insecticide,Agricultural Use,Cyclaniliprole 9.3% W/W DC (Cyclaniliprole 10.0% W/V DC),Cyclaniliprole,Soybean,Tobacco caterpillar (Spodoptera litura) and green semi looper (Chrysodeixis acuta),500,500,20
-mup_insecticide-00270,insecticide,Agricultural Use,Cyclaniliprole 9.3% W/W DC (Cyclaniliprole 10.0% W/V DC),Cyclaniliprole,Maize,Fall armyworm (Spodoptera frugiperda),500,500,20
-mup_insecticide-00271,insecticide,Agricultural Use,Cyclaniliprole 9.3% W/W DC (Cyclaniliprole 10.0% W/V DC),Cyclaniliprole,Sugarcane,Early shoot borer (Chilo infuscatellus) and top borer (Scirpophaga excerptalis),500,500,20
-mup_insecticide-00272,insecticide,Agricultural Use,Cyclaniliprole 8.0 % SL,Cyclaniliprole,Rice,Stem borer and Leaf Folder,500,500,20
-mup_insecticide-00273,insecticide,Agricultural Use,Cyclobutrifluram 38.4% w/w SC (Import only),Cyclobutrifluram,Banana,Burrowing Nematode: Radopholus similis,1.2 L/ Plant,,20
-mup_insecticide-00274,insecticide,Agricultural Use,Cyclobutrifluram 38.4% w/w SC (Import only),Cyclobutrifluram,Okra,Root Knot Nematode (Meloidogyne incognita),1.2 L/ Plant,,20
-mup_insecticide-00275,insecticide,Agricultural Use,Cyclobutrifluram 38.4% w/w SC (Import only),Cyclobutrifluram,Cucumber,Root Knot Nematode (Meloidogyne incognita),50-100 ml/Plant,,20
-mup_insecticide-00276,insecticide,Agricultural Use,Cyclobutrifluram 38.4% w/w SC (Import only),Cyclobutrifluram,Tomato,Root Knot Nematode (Meloidogyne incognita),50-100 ml/Plant,,20
-mup_insecticide-00277,insecticide,Agricultural Use,Cyenopyrafen 30 % SC,Cyenopyrafen,Apple,Mite,1000,1000,20
-mup_insecticide-00278,insecticide,Agricultural Use,Cyenopyrafen 30 % SC,Cyenopyrafen,Chilli,Mite,400 – 600,400,20
-mup_insecticide-00279,insecticide,Agricultural Use,Cyenopyrafen 30 % SC,Cyenopyrafen,Rose,Mite (Tetranychus urticae),500,500,20
-mup_insecticide-00280,insecticide,Agricultural Use,Cyenopyrafen 30 % SC,Cyenopyrafen,Brinjal,Mite (Tetranychus urticae),500,500,20
-mup_insecticide-00281,insecticide,Agricultural Use,Cyflumetofen 20 % SC,Cyflumetofen,Tea,Red spider mite,400 – 500,400,21
-mup_insecticide-00282,insecticide,Agricultural Use,Cypermethrin 00.25% DP,Cypermethrin,Brinjal,Fruit & shoot borer,-,,21
-mup_insecticide-00283,insecticide,Agricultural Use,Cypermethrin 10 % EC,Cypermethrin,Cotton,"Spotted bollworm, American bollworm, Pink bollworm",150 – 1000,150,21
-mup_insecticide-00284,insecticide,Agricultural Use,Cypermethrin 10 % EC,Cypermethrin,Cabbage,Diamond back moth,100 – 400,100,21
-mup_insecticide-00285,insecticide,Agricultural Use,Cypermethrin 10 % EC,Cypermethrin,Okra (Bhindi),Fruit borer,150 – 400,150,21
-mup_insecticide-00286,insecticide,Agricultural Use,Cypermethrin 10 % EC,Cypermethrin,Brinjal,Fruit & shoot borer,150 – 400,150,21
-mup_insecticide-00287,insecticide,Agricultural Use,Cypermethrin 10 % EC,Cypermethrin,Wheat,Shoot fly,500 – 800,500,21
-mup_insecticide-00288,insecticide,Agricultural Use,Cypermethrin 10 % EC,Cypermethrin,Sunflower,Bihar hairy caterpillar,500 – 700,500,21
-mup_insecticide-00289,insecticide,Agricultural Use,Cypermethrin 25 % EC,Cypermethrin,Cotton,Bollworms,400 – 800,400,21
-mup_insecticide-00290,insecticide,Agricultural Use,Cypermethrin 25 % EC,Cypermethrin,Cotton,"Jassids, Thrips",200 – 300,200,21
-mup_insecticide-00291,insecticide,Agricultural Use,Cypermethrin 25 % EC,Cypermethrin,Bhindi (Okra),"Shoot & fruit borer, Jassids",500,500,21
-mup_insecticide-00292,insecticide,Agricultural Use,Cypermethrin 25 % EC,Cypermethrin,Brinjal,"Shoot & fruit borer, Jassids, Epilachna grub (Hadda beetle)",500,500,21
+mup_insecticide-00268,insecticide,Agricultural Use,Cyclaniliprole 9.3% W/W DC (Cyclaniliprole 10.0% W/V DC),Cyclaniliprole,Chick pea,Pod borer (Helicoverpa armigera),17,17,20
+mup_insecticide-00269,insecticide,Agricultural Use,Cyclaniliprole 9.3% W/W DC (Cyclaniliprole 10.0% W/V DC),Cyclaniliprole,Soybean,Tobacco caterpillar (Spodoptera litura) and green semi looper (Chrysodeixis acuta),41,41,20
+mup_insecticide-00270,insecticide,Agricultural Use,Cyclaniliprole 9.3% W/W DC (Cyclaniliprole 10.0% W/V DC),Cyclaniliprole,Maize,Fall armyworm (Spodoptera frugiperda),39,39,20
+mup_insecticide-00271,insecticide,Agricultural Use,Cyclaniliprole 9.3% W/W DC (Cyclaniliprole 10.0% W/V DC),Cyclaniliprole,Sugarcane,Early shoot borer (Chilo infuscatellus) and top borer (Scirpophaga excerptalis),107,107,20
+mup_insecticide-00272,insecticide,Agricultural Use,Cyclaniliprole 8.0 % SL,Cyclaniliprole,Rice,Stem borer and Leaf Folder,30,30,20
+mup_insecticide-00273,insecticide,Agricultural Use,Cyclobutrifluram 38.4% w/w SC (Import only),Cyclobutrifluram,Banana,Burrowing Nematode: Radopholus similis,-,,20
+mup_insecticide-00274,insecticide,Agricultural Use,Cyclobutrifluram 38.4% w/w SC (Import only),Cyclobutrifluram,Okra,Root Knot Nematode (Meloidogyne incognita),-,,20
+mup_insecticide-00275,insecticide,Agricultural Use,Cyclobutrifluram 38.4% w/w SC (Import only),Cyclobutrifluram,Cucumber,Root Knot Nematode (Meloidogyne incognita),-,,20
+mup_insecticide-00276,insecticide,Agricultural Use,Cyclobutrifluram 38.4% w/w SC (Import only),Cyclobutrifluram,Tomato,Root Knot Nematode (Meloidogyne incognita),-,,20
+mup_insecticide-00277,insecticide,Agricultural Use,Cyenopyrafen 30 % SC,Cyenopyrafen,Apple,Mite,15,15,20
+mup_insecticide-00278,insecticide,Agricultural Use,Cyenopyrafen 30 % SC,Cyenopyrafen,Chilli,Mite,07,7,20
+mup_insecticide-00279,insecticide,Agricultural Use,Cyenopyrafen 30 % SC,Cyenopyrafen,Rose,Mite (Tetranychus urticae),10,10,20
+mup_insecticide-00280,insecticide,Agricultural Use,Cyenopyrafen 30 % SC,Cyenopyrafen,Brinjal,Mite (Tetranychus urticae),10,10,20
+mup_insecticide-00281,insecticide,Agricultural Use,Cyflumetofen 20 % SC,Cyflumetofen,Tea,Red spider mite,05,5,21
+mup_insecticide-00282,insecticide,Agricultural Use,Cypermethrin 00.25% DP,Cypermethrin,Brinjal,Fruit & shoot borer,03,3,21
+mup_insecticide-00283,insecticide,Agricultural Use,Cypermethrin 10 % EC,Cypermethrin,Cotton,"Spotted bollworm, American bollworm, Pink bollworm",07,7,21
+mup_insecticide-00284,insecticide,Agricultural Use,Cypermethrin 10 % EC,Cypermethrin,Cabbage,Diamond back moth,07,7,21
+mup_insecticide-00285,insecticide,Agricultural Use,Cypermethrin 10 % EC,Cypermethrin,Okra (Bhindi),Fruit borer,03,3,21
+mup_insecticide-00286,insecticide,Agricultural Use,Cypermethrin 10 % EC,Cypermethrin,Brinjal,Fruit & shoot borer,03,3,21
+mup_insecticide-00287,insecticide,Agricultural Use,Cypermethrin 10 % EC,Cypermethrin,Wheat,Shoot fly,14,14,21
+mup_insecticide-00288,insecticide,Agricultural Use,Cypermethrin 10 % EC,Cypermethrin,Sunflower,Bihar hairy caterpillar,14,14,21
+mup_insecticide-00289,insecticide,Agricultural Use,Cypermethrin 25 % EC,Cypermethrin,Cotton,Bollworms,-,,21
+mup_insecticide-00290,insecticide,Agricultural Use,Cypermethrin 25 % EC,Cypermethrin,Cotton,"Jassids, Thrips",-,,21
+mup_insecticide-00291,insecticide,Agricultural Use,Cypermethrin 25 % EC,Cypermethrin,Bhindi (Okra),"Shoot & fruit borer, Jassids",03,3,21
+mup_insecticide-00292,insecticide,Agricultural Use,Cypermethrin 25 % EC,Cypermethrin,Brinjal,"Shoot & fruit borer, Jassids, Epilachna grub (Hadda beetle)",01,1,21
 mup_insecticide-00293,insecticide,Agricultural Use,Dazomet,Dazomet,Tobacco (Nursery),"Root knot nematode, Stunt nematode, Reni-form nematode",-,,21
-mup_insecticide-00294,insecticide,Agricultural Use,Dazomet,Dazomet,Tomato nursery,Root knot nematode,-,,21
-mup_insecticide-00295,insecticide,Agricultural Use,Dazomet,Dazomet,Floricultur e (Carnation & Gerbera),Root-knot nematode,,,21
-mup_insecticide-00296,insecticide,Agricultural Use,Deltamethrin 11% w/w EC,Deltamethrin,Cotton,Bollworms,400 – 600,400,21
-mup_insecticide-00297,insecticide,Agricultural Use,Deltamethrin 11% w/w EC,Deltamethrin,Rice (Paddy),"Stem borer, Leaf folder, Green leaf hopper, Whorl maggot",500,500,22
-mup_insecticide-00298,insecticide,Agricultural Use,Deltamethrin 11% w/w EC,Deltamethrin,Tea,Tea Thrips,400,400,22
-mup_insecticide-00299,insecticide,Agricultural Use,Deltamethrin 11% w/w EC,Deltamethrin,Rice,Leaf folder,500,500,22
-mup_insecticide-00300,insecticide,Agricultural Use,Deltamethrin 11% w/w EC,Deltamethrin,Tomato,Fruit borers,375 – 500,375,22
-mup_insecticide-00301,insecticide,Agricultural Use,Deltamethrin 11% w/w EC,Deltamethrin,Okra,Fruit Borers,375 – 500,375,22
-mup_insecticide-00302,insecticide,Agricultural Use,Deltamethrin 11% w/w EC,Deltamethrin,Chilli,Fruit borers,500,500,22
-mup_insecticide-00303,insecticide,Agricultural Use,Deltamethrin 11% w/w EC,Deltamethrin,Onion,Thrips,500,500,22
-mup_insecticide-00304,insecticide,Agricultural Use,Deltamethrin 25 % Tablet,Deltamethrin,Cotton,Bollworms,400 – 600,400,22
-mup_insecticide-00305,insecticide,Agricultural Use,Deltamethrin 01.80 % EC,Deltamethrin,Cotton,Bollworms,400 – 600,400,22
-mup_insecticide-00306,insecticide,Agricultural Use,Deltamethrin 01.80 % EC,Deltamethrin,Cotton,Sucking insects,400 – 600,400,22
-mup_insecticide-00307,insecticide,Agricultural Use,Deltamethrin 01.80 % EC,Deltamethrin,Rice (Paddy),"Stem borer, Leaf folder",500,500,22
-mup_insecticide-00308,insecticide,Agricultural Use,Deltamethrin 02.50 % WP,Deltamethrin,Wheat & Rice (Grain & seed in stacks),"Rice weevil, Leaser grain borer, Khapra beetle, Red flour beetle, Saw toothed grain beetle, Rice moth, Almond moth",1 litre/30 m2,,22
-mup_insecticide-00309,insecticide,Agricultural Use,Deltamethrin 02.50 % WP,Deltamethrin,"Walls, ceilings floors of Godowns","Rice weevil, Lesser grain borer, Khapra beetle, Red flour beetle, Saw toothed grain beetle, Rice moth, Almond moth",1.5-2.5 litre/50 m2,,22
+mup_insecticide-00294,insecticide,Agricultural Use,Dazomet,Dazomet,Tomato nursery,Root knot nematode,,,21
+mup_insecticide-00295,insecticide,Agricultural Use,Dazomet,Dazomet,Floricultur e (Carnation & Gerbera),Root-knot nematode,-,,21
+mup_insecticide-00296,insecticide,Agricultural Use,Deltamethrin 11% w/w EC,Deltamethrin,Cotton,Bollworms,30,30,21
+mup_insecticide-00297,insecticide,Agricultural Use,Deltamethrin 11% w/w EC,Deltamethrin,Rice (Paddy),"Stem borer, Leaf folder, Green leaf hopper, Whorl maggot",13,13,22
+mup_insecticide-00298,insecticide,Agricultural Use,Deltamethrin 11% w/w EC,Deltamethrin,Tea,Tea Thrips,15,15,22
+mup_insecticide-00299,insecticide,Agricultural Use,Deltamethrin 11% w/w EC,Deltamethrin,Rice,Leaf folder,13,13,22
+mup_insecticide-00300,insecticide,Agricultural Use,Deltamethrin 11% w/w EC,Deltamethrin,Tomato,Fruit borers,3,3,22
+mup_insecticide-00301,insecticide,Agricultural Use,Deltamethrin 11% w/w EC,Deltamethrin,Okra,Fruit Borers,3,3,22
+mup_insecticide-00302,insecticide,Agricultural Use,Deltamethrin 11% w/w EC,Deltamethrin,Chilli,Fruit borers,5,5,22
+mup_insecticide-00303,insecticide,Agricultural Use,Deltamethrin 11% w/w EC,Deltamethrin,Onion,Thrips,5,5,22
+mup_insecticide-00304,insecticide,Agricultural Use,Deltamethrin 25 % Tablet,Deltamethrin,Cotton,Bollworms,30,30,22
+mup_insecticide-00305,insecticide,Agricultural Use,Deltamethrin 01.80 % EC,Deltamethrin,Cotton,Bollworms,30,30,22
+mup_insecticide-00306,insecticide,Agricultural Use,Deltamethrin 01.80 % EC,Deltamethrin,Cotton,Sucking insects,30,30,22
+mup_insecticide-00307,insecticide,Agricultural Use,Deltamethrin 01.80 % EC,Deltamethrin,Rice (Paddy),"Stem borer, Leaf folder",07,7,22
+mup_insecticide-00308,insecticide,Agricultural Use,Deltamethrin 02.50 % WP,Deltamethrin,Wheat & Rice (Grain & seed in stacks),"Rice weevil, Leaser grain borer, Khapra beetle, Red flour beetle, Saw toothed grain beetle, Rice moth, Almond moth",-,,22
+mup_insecticide-00309,insecticide,Agricultural Use,Deltamethrin 02.50 % WP,Deltamethrin,"Walls, ceilings floors of Godowns","Rice weevil, Lesser grain borer, Khapra beetle, Red flour beetle, Saw toothed grain beetle, Rice moth, Almond moth",-,,22
 mup_insecticide-00310,insecticide,Agricultural Use,Deltamethrin 02.50 % WP,Deltamethrin,Public health,Mosquito,-,,22
-mup_insecticide-00311,insecticide,Agricultural Use,Deltamethrin 02.80 % EC,Deltamethrin,Cotton,Bollworm,400 – 600,400,22
-mup_insecticide-00312,insecticide,Agricultural Use,Deltamethrin 02.80 % EC,Deltamethrin,Cotton,Sucking Insects,400 – 600,400,22
-mup_insecticide-00313,insecticide,Agricultural Use,Deltamethrin 02.80 % EC,Deltamethrin,Tea,"Thrips, Caterpillar",400 – 600,400,22
-mup_insecticide-00314,insecticide,Agricultural Use,Deltamethrin 02.80 % EC,Deltamethrin,Tea,Leaf folder,400 – 600,400,22
-mup_insecticide-00315,insecticide,Agricultural Use,Deltamethrin 02.80 % EC,Deltamethrin,Tea,Lopper,400 – 600,400,22
-mup_insecticide-00316,insecticide,Agricultural Use,Deltamethrin 02.80 % EC,Deltamethrin,Bhindi (Okra),Shoot & fruit borer,400 – 600,400,22
-mup_insecticide-00317,insecticide,Agricultural Use,Deltamethrin 02.80 % EC,Deltamethrin,Bhindi (Okra),Jassid,400 – 600,400,23
-mup_insecticide-00318,insecticide,Agricultural Use,Deltamethrin 02.80 % EC,Deltamethrin,Groundnut,Leaf miner,400 – 600,400,23
-mup_insecticide-00319,insecticide,Agricultural Use,Deltamethrin 02.80 % EC,Deltamethrin,Mango,Hoppers,As per spray field requirement,,23
-mup_insecticide-00320,insecticide,Agricultural Use,Deltamethrin 02.80 % EC,Deltamethrin,Chilli,Fruit borer,400 – 600,400,23
-mup_insecticide-00321,insecticide,Agricultural Use,Deltamethrin 02.80 % EC,Deltamethrin,Brinjal,Shoot & Fruit Borer,500,500,23
-mup_insecticide-00322,insecticide,Agricultural Use,Deltamethrin 02.80 % EC,Deltamethrin,Red Gram (Arhar/Tur),Pod Borer & Pod Fly,500,500,23
+mup_insecticide-00311,insecticide,Agricultural Use,Deltamethrin 02.80 % EC,Deltamethrin,Cotton,Bollworm,-,,22
+mup_insecticide-00312,insecticide,Agricultural Use,Deltamethrin 02.80 % EC,Deltamethrin,Cotton,Sucking Insects,-,,22
+mup_insecticide-00313,insecticide,Agricultural Use,Deltamethrin 02.80 % EC,Deltamethrin,Tea,"Thrips, Caterpillar",03,3,22
+mup_insecticide-00314,insecticide,Agricultural Use,Deltamethrin 02.80 % EC,Deltamethrin,Tea,Leaf folder,03,3,22
+mup_insecticide-00315,insecticide,Agricultural Use,Deltamethrin 02.80 % EC,Deltamethrin,Tea,Lopper,03,3,22
+mup_insecticide-00316,insecticide,Agricultural Use,Deltamethrin 02.80 % EC,Deltamethrin,Bhindi (Okra),Shoot & fruit borer,01,1,22
+mup_insecticide-00317,insecticide,Agricultural Use,Deltamethrin 02.80 % EC,Deltamethrin,Bhindi (Okra),Jassid,01,1,23
+mup_insecticide-00318,insecticide,Agricultural Use,Deltamethrin 02.80 % EC,Deltamethrin,Groundnut,Leaf miner,03,3,23
+mup_insecticide-00319,insecticide,Agricultural Use,Deltamethrin 02.80 % EC,Deltamethrin,Mango,Hoppers,01,1,23
+mup_insecticide-00320,insecticide,Agricultural Use,Deltamethrin 02.80 % EC,Deltamethrin,Chilli,Fruit borer,05,5,23
+mup_insecticide-00321,insecticide,Agricultural Use,Deltamethrin 02.80 % EC,Deltamethrin,Brinjal,Shoot & Fruit Borer,03,3,23
+mup_insecticide-00322,insecticide,Agricultural Use,Deltamethrin 02.80 % EC,Deltamethrin,Red Gram (Arhar/Tur),Pod Borer & Pod Fly,10,10,23
 mup_insecticide-00323,insecticide,Agricultural Use,Deltamethrin 25% WDG,Deltamethrin,"Mosquitoes (Aedes aegypti, Anopheles stephensi, Culex quinquefasciatus) Housefly (Musca domestica) Cockroaches (Periplanata americana, blatella germinica), Bed Bugs (Cimex hemipterus)",Low,50,50,23
 mup_insecticide-00324,insecticide,Agricultural Use,Deltamethrin 25% WDG,Deltamethrin,"Mosquitoes (Aedes aegypti, Anopheles stephensi, Culex quinquefasciatus) Housefly (Musca domestica) Cockroaches (Periplanata americana, blatella germinica), Bed Bugs (Cimex hemipterus)",Moderate,50,50,23
 mup_insecticide-00325,insecticide,Agricultural Use,Deltamethrin 25% WDG,Deltamethrin,"Mosquitoes (Aedes aegypti, Anopheles stephensi, Culex quinquefasciatus) Housefly (Musca domestica) Cockroaches (Periplanata americana, blatella germinica), Bed Bugs (Cimex hemipterus)",High,50,50,23
-mup_insecticide-00326,insecticide,Agricultural Use,Diafenthiuron 47.80 % SC,Diafenthiuron,Cotton,"Whiteflies, Aphids, Thrips, Jassids",500,500,23
-mup_insecticide-00327,insecticide,Agricultural Use,Diafenthiuron 47.80 % SC,Diafenthiuron,Potato,"Whiteflies, Leaf hoppers, Mites",500,500,23
-mup_insecticide-00328,insecticide,Agricultural Use,Diafenthiuron 47.80 % SC,Diafenthiuron,Soyabean,"Whiteflies, mites",500,500,23
-mup_insecticide-00329,insecticide,Agricultural Use,Diafenthiuron 50 % WP,Diafenthiuron,Cotton,"Whiteflies, Aphids, Thrips, Jassids",500 – 1000,500,23
-mup_insecticide-00330,insecticide,Agricultural Use,Diafenthiuron 50 % WP,Diafenthiuron,Cabbage,Diamond back moth,500 – 750,500,23
-mup_insecticide-00331,insecticide,Agricultural Use,Diafenthiuron 50 % WP,Diafenthiuron,Chilli,Mites,500 – 750,500,23
-mup_insecticide-00332,insecticide,Agricultural Use,Diafenthiuron 50 % WP,Diafenthiuron,Brinjal,Whitefly,500 – 750,500,23
-mup_insecticide-00333,insecticide,Agricultural Use,Diafenthiuron 50 % WP,Diafenthiuron,Cardamom,"Thrips, Capsule borer",1000,1000,24
-mup_insecticide-00334,insecticide,Agricultural Use,Diafenthiuron 50 % WP,Diafenthiuron,Citrus,Mites,2-3 Liter/ ha.,,24
-mup_insecticide-00335,insecticide,Agricultural Use,Diafenthiuron 50 % WP,Diafenthiuron,Cotton,"Whiteflies, Aphids, Thrips, Jassids",500,500,24
-mup_insecticide-00336,insecticide,Agricultural Use,Diafenthiuron 50 % WP,Diafenthiuron,watermelon,Whiteflies and Red spider mites,500,500,24
-mup_insecticide-00337,insecticide,Agricultural Use,Diafenthiuron 50 % WP,Diafenthiuron,Okra,"Whiteflies, Red Spider mites and Jassids",500,500,24
-mup_insecticide-00338,insecticide,Agricultural Use,Diafenthiuron 50 % WP,Diafenthiuron,Tomato,Whiteflies and Red spider mites,500,500,24
-mup_insecticide-00339,insecticide,Agricultural Use,Diflubenzuron 25 % WP,Diflubenzuron,Cotton,Tobacco Caterpillar,500 – 1000,500,24
-mup_insecticide-00340,insecticide,Agricultural Use,Diflubenzuron 25 % WP,Diflubenzuron,Cotton,Bollworms,500 – 1000,500,24
-mup_insecticide-00341,insecticide,Agricultural Use,Dimethoate 30 % EC,Dimethoate,Bajra,Milky weed bug,500 -1 000,500,24
-mup_insecticide-00342,insecticide,Agricultural Use,Dimethoate 30 % EC,Dimethoate,Cotton,"Aphis, Jassids, Thrips",500 - 1000,500,24
+mup_insecticide-00326,insecticide,Agricultural Use,Diafenthiuron 47.80 % SC,Diafenthiuron,Cotton,"Whiteflies, Aphids, Thrips, Jassids",41,41,23
+mup_insecticide-00327,insecticide,Agricultural Use,Diafenthiuron 47.80 % SC,Diafenthiuron,Potato,"Whiteflies, Leaf hoppers, Mites",44,44,23
+mup_insecticide-00328,insecticide,Agricultural Use,Diafenthiuron 47.80 % SC,Diafenthiuron,Soyabean,"Whiteflies, mites",44,44,23
+mup_insecticide-00329,insecticide,Agricultural Use,Diafenthiuron 50 % WP,Diafenthiuron,Cotton,"Whiteflies, Aphids, Thrips, Jassids",21,21,23
+mup_insecticide-00330,insecticide,Agricultural Use,Diafenthiuron 50 % WP,Diafenthiuron,Cabbage,Diamond back moth,07,7,23
+mup_insecticide-00331,insecticide,Agricultural Use,Diafenthiuron 50 % WP,Diafenthiuron,Chilli,Mites,03,3,23
+mup_insecticide-00332,insecticide,Agricultural Use,Diafenthiuron 50 % WP,Diafenthiuron,Brinjal,Whitefly,03,3,23
+mup_insecticide-00333,insecticide,Agricultural Use,Diafenthiuron 50 % WP,Diafenthiuron,Cardamom,"Thrips, Capsule borer",07,7,24
+mup_insecticide-00334,insecticide,Agricultural Use,Diafenthiuron 50 % WP,Diafenthiuron,Citrus,Mites,30,30,24
+mup_insecticide-00335,insecticide,Agricultural Use,Diafenthiuron 50 % WP,Diafenthiuron,Cotton,"Whiteflies, Aphids, Thrips, Jassids",30,30,24
+mup_insecticide-00336,insecticide,Agricultural Use,Diafenthiuron 50 % WP,Diafenthiuron,watermelon,Whiteflies and Red spider mites,05,5,24
+mup_insecticide-00337,insecticide,Agricultural Use,Diafenthiuron 50 % WP,Diafenthiuron,Okra,"Whiteflies, Red Spider mites and Jassids",05,5,24
+mup_insecticide-00338,insecticide,Agricultural Use,Diafenthiuron 50 % WP,Diafenthiuron,Tomato,Whiteflies and Red spider mites,05,5,24
+mup_insecticide-00339,insecticide,Agricultural Use,Diflubenzuron 25 % WP,Diflubenzuron,Cotton,Tobacco Caterpillar,-,,24
+mup_insecticide-00340,insecticide,Agricultural Use,Diflubenzuron 25 % WP,Diflubenzuron,Cotton,Bollworms,-,,24
+mup_insecticide-00341,insecticide,Agricultural Use,Dimethoate 30 % EC,Dimethoate,Bajra,Milky weed bug,-,,24
+mup_insecticide-00342,insecticide,Agricultural Use,Dimethoate 30 % EC,Dimethoate,Cotton,"Aphis, Jassids, Thrips",24,24,24
 mup_insecticide-00343,insecticide,Agricultural Use,Dimethoate 30 % EC,Dimethoate,Cotton,Grey weevil,,,24
-mup_insecticide-00344,insecticide,Agricultural Use,Dimethoate 30 % EC,Dimethoate,Cauliflower,"Painted bug, Mustard Aphid",500 – 1000,500,24
-mup_insecticide-00345,insecticide,Agricultural Use,Dimethoate 30 % EC,Dimethoate,Maize,Stem borer,500 – 1000,500,24
-mup_insecticide-00346,insecticide,Agricultural Use,Dimethoate 30 % EC,Dimethoate,Maize,Shoot fly,500 – 1000,500,24
-mup_insecticide-00347,insecticide,Agricultural Use,Dimethoate 30 % EC,Dimethoate,Sorghum,Midge,500 – 1000,500,24
-mup_insecticide-00348,insecticide,Agricultural Use,Dimethoate 30 % EC,Dimethoate,Castor,"Jassids, Mites",500 – 1000,500,24
-mup_insecticide-00349,insecticide,Agricultural Use,Dimethoate 30 % EC,Dimethoate,Castor,Semi looper,500 – 1000,500,24
-mup_insecticide-00350,insecticide,Agricultural Use,Dimethoate 30 % EC,Dimethoate,Mustard,"Leaf minor, Aphid, Sawfly",500 – 1000,500,24
-mup_insecticide-00351,insecticide,Agricultural Use,Dimethoate 30 % EC,Dimethoate,Safflower,Aphid,500 – 1000,500,24
-mup_insecticide-00352,insecticide,Agricultural Use,Dimethoate 30 % EC,Dimethoate,Potato,Thrips,500 – 1000,500,24
-mup_insecticide-00353,insecticide,Agricultural Use,Dimethoate 30 % EC,Dimethoate,Potato,Aphid,500 – 1000,500,24
-mup_insecticide-00354,insecticide,Agricultural Use,Dimethoate 30 % EC,Dimethoate,Bhindi (okra),Aphid,500 – 1000,500,24
-mup_insecticide-00355,insecticide,Agricultural Use,Dimethoate 30 % EC,Dimethoate,Bhindi (okra),"Leaf hopper, Jassids",500 – 1000,500,24
-mup_insecticide-00356,insecticide,Agricultural Use,Dimethoate 30 % EC,Dimethoate,Brinjal,Jassids,500 – 1000,500,24
-mup_insecticide-00357,insecticide,Agricultural Use,Dimethoate 30 % EC,Dimethoate,Brinjal,Shoot borer,500 – 1000,500,24
-mup_insecticide-00358,insecticide,Agricultural Use,Dimethoate 30 % EC,Dimethoate,Rose,Scale,500 – 1000,500,24
-mup_insecticide-00359,insecticide,Agricultural Use,Dimethoate 30 % EC,Dimethoate,Rose,Thrips,500 – 1000,500,24
-mup_insecticide-00360,insecticide,Agricultural Use,DIMPROPYRIDAZ 120 g/l SL,DIMPROPYRIDAZ,Brinjal,White fly,500,500,24
-mup_insecticide-00361,insecticide,Agricultural Use,DIMPROPYRIDAZ 120 g/l SL,DIMPROPYRIDAZ,Brinjal,"Jassids, Aphids",500,500,24
-mup_insecticide-00362,insecticide,Agricultural Use,DIMPROPYRIDAZ 120 g/l SL,DIMPROPYRIDAZ,Cotton,White fly,500,500,25
-mup_insecticide-00363,insecticide,Agricultural Use,DIMPROPYRIDAZ 120 g/l SL,DIMPROPYRIDAZ,Cotton,"Jassids, Aphids",500,500,25
-mup_insecticide-00364,insecticide,Agricultural Use,DIMPROPYRIDAZ 120 g/l SL,DIMPROPYRIDAZ,Cucumber,White fly,500,500,25
-mup_insecticide-00365,insecticide,Agricultural Use,DIMPROPYRIDAZ 120 g/l SL,DIMPROPYRIDAZ,Cucumber,"Jassids, Aphids",500,500,25
-mup_insecticide-00366,insecticide,Agricultural Use,DIMPROPYRIDAZ 120 g/l SL,DIMPROPYRIDAZ,Tomato,"White fly, Jassids, Aphids",500,500,25
-mup_insecticide-00367,insecticide,Agricultural Use,DIMPROPYRIDAZ 120 g/l SL,DIMPROPYRIDAZ,Chilli,"White fly, Aphids",500,500,25
-mup_insecticide-00368,insecticide,Agricultural Use,Dinotefuran 20 % SG,Dinotefuran,Rice (Paddy),Brown plant hopper,500,500,25
-mup_insecticide-00369,insecticide,Agricultural Use,Dinotefuran 20 % SG,Dinotefuran,Cotton,"Whitefly, Jassids, Aphids & Thrips",500,500,25
-mup_insecticide-00370,insecticide,Agricultural Use,Dinotefuran 70 % WG,Dinotefuran,Cotton,"Aphids, Whitefly, Leaf Hopper",500,500,25
-mup_insecticide-00371,insecticide,Agricultural Use,Dinotefuran 70 % WG,Dinotefuran,Brinjal,"Jassids, Aphids and Whitefly",500,500,25
-mup_insecticide-00372,insecticide,Agricultural Use,Dinotefuran 70 % WG,Dinotefuran,Rice,"Brown Plant Hopper, White Backed Plant Hopper and Green leaf Hopper",500,500,25
-mup_insecticide-00373,insecticide,Agricultural Use,Emamectin benzoate 05 % SG,Emamectin benzoate,Cotton,Boll worms,500,500,25
-mup_insecticide-00374,insecticide,Agricultural Use,Emamectin benzoate 05 % SG,Emamectin benzoate,Okra (Bhindi),Fruit & Shoot Borer,500,500,25
-mup_insecticide-00375,insecticide,Agricultural Use,Emamectin benzoate 05 % SG,Emamectin benzoate,Cabbage,Diamond back moth,500,500,25
-mup_insecticide-00376,insecticide,Agricultural Use,Emamectin benzoate 05 % SG,Emamectin benzoate,Chilli,"Fruit borer, Thrips, Mites",500,500,25
-mup_insecticide-00377,insecticide,Agricultural Use,Emamectin benzoate 05 % SG,Emamectin benzoate,Brinjal,Fruit and Shoot borer,500,500,25
-mup_insecticide-00378,insecticide,Agricultural Use,Emamectin benzoate 05 % SG,Emamectin benzoate,Red gram (Arhar/Tur),Pod borer,500 – 750,500,25
-mup_insecticide-00379,insecticide,Agricultural Use,Emamectin benzoate 05 % SG,Emamectin benzoate,Chickpea,Pod borer,500,500,25
-mup_insecticide-00380,insecticide,Agricultural Use,Emamectin benzoate 05 % SG,Emamectin benzoate,Grapes,Thrips,500 – 1000,500,25
-mup_insecticide-00381,insecticide,Agricultural Use,Emamectin benzoate 05 % SG,Emamectin benzoate,Tea,Tea looper,500,500,25
-mup_insecticide-00382,insecticide,Agricultural Use,Emamectin benzoate 01.90 % EC,Emamectin benzoate,Cotton,Boll worms,500,500,25
-mup_insecticide-00383,insecticide,Agricultural Use,Emamectin benzoate 01.90 % EC,Emamectin benzoate,Chilli,"Fruit borer , Thrips",500,500,25
-mup_insecticide-00384,insecticide,Agricultural Use,Emamectin benzoate 01.90 % EC,Emamectin benzoate,Chick pea,Pod borer,500,500,25
-mup_insecticide-00385,insecticide,Agricultural Use,Emamectin benzoate 01.90 % EC,Emamectin benzoate,Paddy,Leaf folder & Hispa,500,500,26
-mup_insecticide-00386,insecticide,Agricultural Use,Emamectin benzoate 01.90 % EC,Emamectin benzoate,Soybean,"Green semi looper, pod borer, Girdle beetle & Tobacco caterpillar",500,500,26
-mup_insecticide-00387,insecticide,Agricultural Use,Ethion 50 % EC,Ethion,Tea,"Red spider mites, Purple mites, Yellow mite, Thrips, Scale",500 – 1000,500,26
-mup_insecticide-00388,insecticide,Agricultural Use,Ethion 50 % EC,Ethion,Cotton,Whitefly,500 – 1000,500,26
-mup_insecticide-00389,insecticide,Agricultural Use,Ethion 50 % EC,Ethion,Cotton,Bollworms,500 – 1000,500,26
-mup_insecticide-00390,insecticide,Agricultural Use,Ethion 50 % EC,Ethion,Chilli,Mites & thrips,500 – 1000,500,26
-mup_insecticide-00391,insecticide,Agricultural Use,Ethion 50 % EC,Ethion,Gram,Pod borer,500 – 1000,500,26
-mup_insecticide-00392,insecticide,Agricultural Use,Ethion 50 % EC,Ethion,Pigeon pea or Redgram (Arhar/Tur),Pod borer,500 – 1000,500,26
-mup_insecticide-00393,insecticide,Agricultural Use,Ethion 50 % EC,Ethion,Soybean,Girdle beetle & stem fly,500 – 1000,500,26
+mup_insecticide-00344,insecticide,Agricultural Use,Dimethoate 30 % EC,Dimethoate,Cauliflower,"Painted bug, Mustard Aphid",-,,24
+mup_insecticide-00345,insecticide,Agricultural Use,Dimethoate 30 % EC,Dimethoate,Maize,Stem borer,-,,24
+mup_insecticide-00346,insecticide,Agricultural Use,Dimethoate 30 % EC,Dimethoate,Maize,Shoot fly,-,,24
+mup_insecticide-00347,insecticide,Agricultural Use,Dimethoate 30 % EC,Dimethoate,Sorghum,Midge,-,,24
+mup_insecticide-00348,insecticide,Agricultural Use,Dimethoate 30 % EC,Dimethoate,Castor,"Jassids, Mites",-,,24
+mup_insecticide-00349,insecticide,Agricultural Use,Dimethoate 30 % EC,Dimethoate,Castor,Semi looper,-,,24
+mup_insecticide-00350,insecticide,Agricultural Use,Dimethoate 30 % EC,Dimethoate,Mustard,"Leaf minor, Aphid, Sawfly",-,,24
+mup_insecticide-00351,insecticide,Agricultural Use,Dimethoate 30 % EC,Dimethoate,Safflower,Aphid,-,,24
+mup_insecticide-00352,insecticide,Agricultural Use,Dimethoate 30 % EC,Dimethoate,Potato,Thrips,-,,24
+mup_insecticide-00353,insecticide,Agricultural Use,Dimethoate 30 % EC,Dimethoate,Potato,Aphid,-,,24
+mup_insecticide-00354,insecticide,Agricultural Use,Dimethoate 30 % EC,Dimethoate,Bhindi (okra),Aphid,-,,24
+mup_insecticide-00355,insecticide,Agricultural Use,Dimethoate 30 % EC,Dimethoate,Bhindi (okra),"Leaf hopper, Jassids",-,,24
+mup_insecticide-00356,insecticide,Agricultural Use,Dimethoate 30 % EC,Dimethoate,Brinjal,Jassids,-,,24
+mup_insecticide-00357,insecticide,Agricultural Use,Dimethoate 30 % EC,Dimethoate,Brinjal,Shoot borer,-,,24
+mup_insecticide-00358,insecticide,Agricultural Use,Dimethoate 30 % EC,Dimethoate,Rose,Scale,-,,24
+mup_insecticide-00359,insecticide,Agricultural Use,Dimethoate 30 % EC,Dimethoate,Rose,Thrips,-,,24
+mup_insecticide-00360,insecticide,Agricultural Use,DIMPROPYRIDAZ 120 g/l SL,DIMPROPYRIDAZ,Brinjal,White fly,3,3,24
+mup_insecticide-00361,insecticide,Agricultural Use,DIMPROPYRIDAZ 120 g/l SL,DIMPROPYRIDAZ,Brinjal,"Jassids, Aphids",,,24
+mup_insecticide-00362,insecticide,Agricultural Use,DIMPROPYRIDAZ 120 g/l SL,DIMPROPYRIDAZ,Cotton,White fly,31,31,25
+mup_insecticide-00363,insecticide,Agricultural Use,DIMPROPYRIDAZ 120 g/l SL,DIMPROPYRIDAZ,Cotton,"Jassids, Aphids",,,25
+mup_insecticide-00364,insecticide,Agricultural Use,DIMPROPYRIDAZ 120 g/l SL,DIMPROPYRIDAZ,Cucumber,White fly,3,3,25
+mup_insecticide-00365,insecticide,Agricultural Use,DIMPROPYRIDAZ 120 g/l SL,DIMPROPYRIDAZ,Cucumber,"Jassids, Aphids",,,25
+mup_insecticide-00366,insecticide,Agricultural Use,DIMPROPYRIDAZ 120 g/l SL,DIMPROPYRIDAZ,Tomato,"White fly, Jassids, Aphids",3,3,25
+mup_insecticide-00367,insecticide,Agricultural Use,DIMPROPYRIDAZ 120 g/l SL,DIMPROPYRIDAZ,Chilli,"White fly, Aphids",3,3,25
+mup_insecticide-00368,insecticide,Agricultural Use,Dinotefuran 20 % SG,Dinotefuran,Rice (Paddy),Brown plant hopper,21,21,25
+mup_insecticide-00369,insecticide,Agricultural Use,Dinotefuran 20 % SG,Dinotefuran,Cotton,"Whitefly, Jassids, Aphids & Thrips",15,15,25
+mup_insecticide-00370,insecticide,Agricultural Use,Dinotefuran 70 % WG,Dinotefuran,Cotton,"Aphids, Whitefly, Leaf Hopper",17,17,25
+mup_insecticide-00371,insecticide,Agricultural Use,Dinotefuran 70 % WG,Dinotefuran,Brinjal,"Jassids, Aphids and Whitefly",7,7,25
+mup_insecticide-00372,insecticide,Agricultural Use,Dinotefuran 70 % WG,Dinotefuran,Rice,"Brown Plant Hopper, White Backed Plant Hopper and Green leaf Hopper",32,32,25
+mup_insecticide-00373,insecticide,Agricultural Use,Emamectin benzoate 05 % SG,Emamectin benzoate,Cotton,Boll worms,10,10,25
+mup_insecticide-00374,insecticide,Agricultural Use,Emamectin benzoate 05 % SG,Emamectin benzoate,Okra (Bhindi),Fruit & Shoot Borer,05,5,25
+mup_insecticide-00375,insecticide,Agricultural Use,Emamectin benzoate 05 % SG,Emamectin benzoate,Cabbage,Diamond back moth,03,3,25
+mup_insecticide-00376,insecticide,Agricultural Use,Emamectin benzoate 05 % SG,Emamectin benzoate,Chilli,"Fruit borer, Thrips, Mites",03,3,25
+mup_insecticide-00377,insecticide,Agricultural Use,Emamectin benzoate 05 % SG,Emamectin benzoate,Brinjal,Fruit and Shoot borer,03,3,25
+mup_insecticide-00378,insecticide,Agricultural Use,Emamectin benzoate 05 % SG,Emamectin benzoate,Red gram (Arhar/Tur),Pod borer,14,14,25
+mup_insecticide-00379,insecticide,Agricultural Use,Emamectin benzoate 05 % SG,Emamectin benzoate,Chickpea,Pod borer,14,14,25
+mup_insecticide-00380,insecticide,Agricultural Use,Emamectin benzoate 05 % SG,Emamectin benzoate,Grapes,Thrips,05,5,25
+mup_insecticide-00381,insecticide,Agricultural Use,Emamectin benzoate 05 % SG,Emamectin benzoate,Tea,Tea looper,01,1,25
+mup_insecticide-00382,insecticide,Agricultural Use,Emamectin benzoate 01.90 % EC,Emamectin benzoate,Cotton,Boll worms,15,15,25
+mup_insecticide-00383,insecticide,Agricultural Use,Emamectin benzoate 01.90 % EC,Emamectin benzoate,Chilli,"Fruit borer , Thrips",03,3,25
+mup_insecticide-00384,insecticide,Agricultural Use,Emamectin benzoate 01.90 % EC,Emamectin benzoate,Chick pea,Pod borer,14,14,25
+mup_insecticide-00385,insecticide,Agricultural Use,Emamectin benzoate 01.90 % EC,Emamectin benzoate,Paddy,Leaf folder & Hispa,48,48,26
+mup_insecticide-00386,insecticide,Agricultural Use,Emamectin benzoate 01.90 % EC,Emamectin benzoate,Soybean,"Green semi looper, pod borer, Girdle beetle & Tobacco caterpillar",20,20,26
+mup_insecticide-00387,insecticide,Agricultural Use,Ethion 50 % EC,Ethion,Tea,"Red spider mites, Purple mites, Yellow mite, Thrips, Scale",03,3,26
+mup_insecticide-00388,insecticide,Agricultural Use,Ethion 50 % EC,Ethion,Cotton,Whitefly,-,,26
+mup_insecticide-00389,insecticide,Agricultural Use,Ethion 50 % EC,Ethion,Cotton,Bollworms,25,25,26
+mup_insecticide-00390,insecticide,Agricultural Use,Ethion 50 % EC,Ethion,Chilli,Mites & thrips,05,5,26
+mup_insecticide-00391,insecticide,Agricultural Use,Ethion 50 % EC,Ethion,Gram,Pod borer,21,21,26
+mup_insecticide-00392,insecticide,Agricultural Use,Ethion 50 % EC,Ethion,Pigeon pea or Redgram (Arhar/Tur),Pod borer,21,21,26
+mup_insecticide-00393,insecticide,Agricultural Use,Ethion 50 % EC,Ethion,Soybean,Girdle beetle & stem fly,30,30,26
 mup_insecticide-00394,insecticide,Agricultural Use,Ethofenoprox 10 % EC,Ethofenoprox,Rice,"Brown plant hopper, Green leaf hopper, Stem borer, Leaf folder, Gall midge, Whorl maggot, White backed plant hopper",15,15,26
 mup_insecticide-00395,insecticide,Agricultural Use,Ethylene dichloride + Carbon tetrachloride (3:1),Ethylene dichloride + Carbon tetrachloride,Stored whole cereals Millets Pulses,"Rice weevil, Lesser grain Borer, Khapra Beetle, Rust red flour beetle, Pulse beetle, Dried fruit Beetle",Partial aeration For at least 1 hr. followed by 24 hr. complete Aeration waiting period of 24 hr.,,26
 mup_insecticide-00396,insecticide,Agricultural Use,Ethylene dichloride + Carbon tetrachloride (3:1),Ethylene dichloride + Carbon tetrachloride,Godown fumigation,"Rice weevil, Lesser grain",Partial aeration For at least 1,,26
 mup_insecticide-00397,insecticide,Agricultural Use,Ethylene dichloride + Carbon tetrachloride (3:1),Ethylene dichloride + Carbon tetrachloride,Godown fumigation,"Borer, Khapra Beetle, Rust red flour beetle, Pulse beetle, Dried fruit Beetle",hr. followed by 24 hr. complete Aeration waiting period of 24 hr.,,27
-mup_insecticide-00398,insecticide,Agricultural Use,Etoxazole 10 % SC,Etoxazole,Brinjal,Red spider mite,400 – 500,400,27
-mup_insecticide-00399,insecticide,Agricultural Use,Etoxazole 10 % SC,Etoxazole,Tea,Red spider mite,400,400,27
-mup_insecticide-00400,insecticide,Agricultural Use,Etoxazole 10 % SC,Etoxazole,Apple,European Red Spider Mite,1000,1000,27
-mup_insecticide-00401,insecticide,Agricultural Use,Fenazaquin 10 % EC,Fenazaquin,Tea,"Red spider mite, Pink Mite, Purple mite",400 – 600,400,27
-mup_insecticide-00402,insecticide,Agricultural Use,Fenazaquin 10 % EC,Fenazaquin,Tea,Scarlet mite,400 – 600,400,27
-mup_insecticide-00403,insecticide,Agricultural Use,Fenazaquin 10 % EC,Fenazaquin,Chilli,Yellow mite,400 – 600,400,27
-mup_insecticide-00404,insecticide,Agricultural Use,Fenazaquin 10 % EC,Fenazaquin,Apple,"Red spider mite, Two spotted mite",1000,1000,27
-mup_insecticide-00405,insecticide,Agricultural Use,Fenazaquin 10 % EC,Fenazaquin,Okra (Bhindi),Red spider mite,500,500,27
-mup_insecticide-00406,insecticide,Agricultural Use,Fenazaquin 10 % EC,Fenazaquin,Brinjal,Red spider mite,500,500,27
-mup_insecticide-00407,insecticide,Agricultural Use,Fenazaquin 10 % EC,Fenazaquin,Tomato,Two spotted spider mite,500,500,27
-mup_insecticide-00408,insecticide,Agricultural Use,Fenazaquin 18.3 % SC,Fenazaquin,Brinjal,Red spider mite,400 – 500,400,27
-mup_insecticide-00409,insecticide,Agricultural Use,Fenazaquin 18.3 % SC,Fenazaquin,Tea,Red spider Mite (Oligonychus coffeae),400,400,27
-mup_insecticide-00410,insecticide,Agricultural Use,Fenazaquin 18.3 % SC,Fenazaquin,Apple,European Red mite,1000,1000,27
-mup_insecticide-00411,insecticide,Agricultural Use,Fenazaquin 18.3 % SC,Fenazaquin,Chilli,Yellow Mite (Polyphagotarsonemus latus),500,500,27
-mup_insecticide-00412,insecticide,Agricultural Use,Fenazaquin 18.3 % SC,Fenazaquin,Okra,Red Spider Mite (Tetranychus urticae),500,500,27
-mup_insecticide-00413,insecticide,Agricultural Use,Fenazaquin 18.3 % SC,Fenazaquin,Tomato,Two Spotted Spider Mite (Tetranychus spp),500,500,27
-mup_insecticide-00414,insecticide,Agricultural Use,Fenmezoditiaz 200g/L SC,Fenmezoditiaz,Rice,"Brown Plant Hopper (Nilaparvata lugens), White Backed Plant Hopper (Sogatella",500,500,27
-mup_insecticide-00415,insecticide,Agricultural Use,Fenobucarb (BPMC) 50 % EC,Fenobucarb,Rice,"Brown plant hopper, Green leaf hopper",500,500,28
-mup_insecticide-00416,insecticide,Agricultural Use,Fenpropathrin 10 % EC,Fenpropathrin,Cotton,"Pink boll worm, Spotted boll worm, American boll worm",750 –1000,750,28
-mup_insecticide-00417,insecticide,Agricultural Use,Fenpropathrin 30 % EC,Fenpropathrin,Cotton,"Pink boll worm, Spotted boll worm, American boll worm, White fly",750 – 1000,750,28
-mup_insecticide-00418,insecticide,Agricultural Use,Fenpropathrin 30 % EC,Fenpropathrin,Chilli,"Thrips, Whitefly, Mites",750 – 1000,750,28
-mup_insecticide-00419,insecticide,Agricultural Use,Fenpropathrin 30 % EC,Fenpropathrin,Brinjal,"Whitefly, Shoot and Fruit borer, Mites",750 – 1000,750,28
-mup_insecticide-00420,insecticide,Agricultural Use,Fenpropathrin 30 % EC,Fenpropathrin,Okra (Bhindi),"Whitefly, Shoot and Fruit borer, Mites",750 – 1000,750,28
-mup_insecticide-00421,insecticide,Agricultural Use,Fenpropathrin 30 % EC,Fenpropathrin,Tea,Mites,400 – 500,400,28
-mup_insecticide-00422,insecticide,Agricultural Use,Fenpropathrin 30 % EC,Fenpropathrin,Paddy (Rice),"Yellow stem borer, Leaf folder",500,500,28
-mup_insecticide-00423,insecticide,Agricultural Use,Fenpyroximate 05 % EC,Fenpyroximate,Tea,"Red spider mite, Pink Mite, Purple mite",400 – 500,400,28
-mup_insecticide-00424,insecticide,Agricultural Use,Fenpyroximate 05 % EC,Fenpyroximate,Chilli,Yellow mite,300 – 500,300,28
-mup_insecticide-00425,insecticide,Agricultural Use,Fenpyroximate 05 % EC,Fenpyroximate,Cotton,"Jassids, Mites",500,500,28
-mup_insecticide-00426,insecticide,Agricultural Use,Fenpyroximate 05 % EC,Fenpyroximate,Coconut,Eriophyid mites,As required,,28
-mup_insecticide-00427,insecticide,Agricultural Use,Fenpyroximate 05 % EC,Fenpyroximate,Coconut,Eriophyid mites,As required,,28
-mup_insecticide-00428,insecticide,Agricultural Use,Fenpyroximate 05 % SC,Fenpyroximate,Chilli,Yellow mite,500 – 750,500,28
-mup_insecticide-00429,insecticide,Agricultural Use,Fenpyroximate 05 % SC,Fenpyroximate,Tea,"Red spider mite, Pink mite, Purple mite",400,400,28
-mup_insecticide-00430,insecticide,Agricultural Use,Fenpropathrin 10% EW,Fenpropathrin,Rice,Stem borer (Scirpophaga incertulas) and leaf folder (Cnaphalocrocis medinalis),5000,5000,29
-mup_insecticide-00431,insecticide,Agricultural Use,Fenvalerate 20 % EC,Fenvalerate,Cauliflower,"Diamond back moth, American boll worm, Aphids, Jassids",600 – 750,600,29
-mup_insecticide-00432,insecticide,Agricultural Use,Fenvalerate 20 % EC,Fenvalerate,Cotton,Boll worm,700 – 900,700,29
-mup_insecticide-00433,insecticide,Agricultural Use,Fenvalerate 20 % EC,Fenvalerate,Cotton,"Aphids, Jassids, Thrips",250 – 400,250,29
-mup_insecticide-00434,insecticide,Agricultural Use,Fenvalerate 20 % EC,Fenvalerate,Brinjal,"Shoot & fruit borer, Aphids",600 – 800,600,29
-mup_insecticide-00435,insecticide,Agricultural Use,Fenvalerate 20 % EC,Fenvalerate,Okra (Bhindi),"Shoot & fruit borer, Jassids",600 – 750,600,29
+mup_insecticide-00398,insecticide,Agricultural Use,Etoxazole 10 % SC,Etoxazole,Brinjal,Red spider mite,05,5,27
+mup_insecticide-00399,insecticide,Agricultural Use,Etoxazole 10 % SC,Etoxazole,Tea,Red spider mite,05,5,27
+mup_insecticide-00400,insecticide,Agricultural Use,Etoxazole 10 % SC,Etoxazole,Apple,European Red Spider Mite,43,43,27
+mup_insecticide-00401,insecticide,Agricultural Use,Fenazaquin 10 % EC,Fenazaquin,Tea,"Red spider mite, Pink Mite, Purple mite",07,7,27
+mup_insecticide-00402,insecticide,Agricultural Use,Fenazaquin 10 % EC,Fenazaquin,Tea,Scarlet mite,07,7,27
+mup_insecticide-00403,insecticide,Agricultural Use,Fenazaquin 10 % EC,Fenazaquin,Chilli,Yellow mite,10,10,27
+mup_insecticide-00404,insecticide,Agricultural Use,Fenazaquin 10 % EC,Fenazaquin,Apple,"Red spider mite, Two spotted mite",30,30,27
+mup_insecticide-00405,insecticide,Agricultural Use,Fenazaquin 10 % EC,Fenazaquin,Okra (Bhindi),Red spider mite,07,7,27
+mup_insecticide-00406,insecticide,Agricultural Use,Fenazaquin 10 % EC,Fenazaquin,Brinjal,Red spider mite,07,7,27
+mup_insecticide-00407,insecticide,Agricultural Use,Fenazaquin 10 % EC,Fenazaquin,Tomato,Two spotted spider mite,07,7,27
+mup_insecticide-00408,insecticide,Agricultural Use,Fenazaquin 18.3 % SC,Fenazaquin,Brinjal,Red spider mite,10,10,27
+mup_insecticide-00409,insecticide,Agricultural Use,Fenazaquin 18.3 % SC,Fenazaquin,Tea,Red spider Mite (Oligonychus coffeae),07,7,27
+mup_insecticide-00410,insecticide,Agricultural Use,Fenazaquin 18.3 % SC,Fenazaquin,Apple,European Red mite,30,30,27
+mup_insecticide-00411,insecticide,Agricultural Use,Fenazaquin 18.3 % SC,Fenazaquin,Chilli,Yellow Mite (Polyphagotarsonemus latus),10,10,27
+mup_insecticide-00412,insecticide,Agricultural Use,Fenazaquin 18.3 % SC,Fenazaquin,Okra,Red Spider Mite (Tetranychus urticae),7,7,27
+mup_insecticide-00413,insecticide,Agricultural Use,Fenazaquin 18.3 % SC,Fenazaquin,Tomato,Two Spotted Spider Mite (Tetranychus spp),7,7,27
+mup_insecticide-00414,insecticide,Agricultural Use,Fenmezoditiaz 200g/L SC,Fenmezoditiaz,Rice,"Brown Plant Hopper (Nilaparvata lugens), White Backed Plant Hopper (Sogatella",37,37,27
+mup_insecticide-00415,insecticide,Agricultural Use,Fenobucarb (BPMC) 50 % EC,Fenobucarb,Rice,"Brown plant hopper, Green leaf hopper",30,30,28
+mup_insecticide-00416,insecticide,Agricultural Use,Fenpropathrin 10 % EC,Fenpropathrin,Cotton,"Pink boll worm, Spotted boll worm, American boll worm",14,14,28
+mup_insecticide-00417,insecticide,Agricultural Use,Fenpropathrin 30 % EC,Fenpropathrin,Cotton,"Pink boll worm, Spotted boll worm, American boll worm, White fly",14,14,28
+mup_insecticide-00418,insecticide,Agricultural Use,Fenpropathrin 30 % EC,Fenpropathrin,Chilli,"Thrips, Whitefly, Mites",0 7,7,28
+mup_insecticide-00419,insecticide,Agricultural Use,Fenpropathrin 30 % EC,Fenpropathrin,Brinjal,"Whitefly, Shoot and Fruit borer, Mites",1 0,10,28
+mup_insecticide-00420,insecticide,Agricultural Use,Fenpropathrin 30 % EC,Fenpropathrin,Okra (Bhindi),"Whitefly, Shoot and Fruit borer, Mites",0 7,7,28
+mup_insecticide-00421,insecticide,Agricultural Use,Fenpropathrin 30 % EC,Fenpropathrin,Tea,Mites,0 7,7,28
+mup_insecticide-00422,insecticide,Agricultural Use,Fenpropathrin 30 % EC,Fenpropathrin,Paddy (Rice),"Yellow stem borer, Leaf folder",3 0,30,28
+mup_insecticide-00423,insecticide,Agricultural Use,Fenpyroximate 05 % EC,Fenpyroximate,Tea,"Red spider mite, Pink Mite, Purple mite",07,7,28
+mup_insecticide-00424,insecticide,Agricultural Use,Fenpyroximate 05 % EC,Fenpyroximate,Chilli,Yellow mite,07,7,28
+mup_insecticide-00425,insecticide,Agricultural Use,Fenpyroximate 05 % EC,Fenpyroximate,Cotton,"Jassids, Mites",15,15,28
+mup_insecticide-00426,insecticide,Agricultural Use,Fenpyroximate 05 % EC,Fenpyroximate,Coconut,Eriophyid mites,-,,28
+mup_insecticide-00427,insecticide,Agricultural Use,Fenpyroximate 05 % EC,Fenpyroximate,Coconut,Eriophyid mites,-,,28
+mup_insecticide-00428,insecticide,Agricultural Use,Fenpyroximate 05 % SC,Fenpyroximate,Chilli,Yellow mite,03,3,28
+mup_insecticide-00429,insecticide,Agricultural Use,Fenpyroximate 05 % SC,Fenpyroximate,Tea,"Red spider mite, Pink mite, Purple mite",07,7,28
+mup_insecticide-00430,insecticide,Agricultural Use,Fenpropathrin 10% EW,Fenpropathrin,Rice,Stem borer (Scirpophaga incertulas) and leaf folder (Cnaphalocrocis medinalis),58,58,29
+mup_insecticide-00431,insecticide,Agricultural Use,Fenvalerate 20 % EC,Fenvalerate,Cauliflower,"Diamond back moth, American boll worm, Aphids, Jassids",07,7,29
+mup_insecticide-00432,insecticide,Agricultural Use,Fenvalerate 20 % EC,Fenvalerate,Cotton,Boll worm,07,7,29
+mup_insecticide-00433,insecticide,Agricultural Use,Fenvalerate 20 % EC,Fenvalerate,Cotton,"Aphids, Jassids, Thrips",07,7,29
+mup_insecticide-00434,insecticide,Agricultural Use,Fenvalerate 20 % EC,Fenvalerate,Brinjal,"Shoot & fruit borer, Aphids",05,5,29
+mup_insecticide-00435,insecticide,Agricultural Use,Fenvalerate 20 % EC,Fenvalerate,Okra (Bhindi),"Shoot & fruit borer, Jassids",07,7,29
 mup_insecticide-00436,insecticide,Agricultural Use,Fenvalerate 02 % Conc.,Fenvalerate,Cotton,"Spotted & Spiny, Pink American, Egyptian boll worm",-,,29
-mup_insecticide-00437,insecticide,Agricultural Use,Fenvalerate 00.40 % DP,Fenvalerate,Cotton,"Spotted Bollworm, Pink Bollworm",-,,29
-mup_insecticide-00438,insecticide,Agricultural Use,Fipronil 0.6% w/w WG,Fipronil,Rice,Yellow stem borer (Scirpophaga incertulas),Direct Broadcasting,,29
-mup_insecticide-00439,insecticide,Agricultural Use,Fipronil 0.6% w/w WG,Fipronil,Sugarcane,Early shoot borer (Chilo infuscatellus) and Termites (Odontotermes obesus),Direct Broadcasting,,29
-mup_insecticide-00440,insecticide,Agricultural Use,Fipronil 05 % SC,Fipronil,Rice,"Stem borer, Brown plant hopper, Green leaf hopper, Rice leaf hopper, Rice Gall midge, Whorl maggot, White backed plant hopper",500,500,29
-mup_insecticide-00441,insecticide,Agricultural Use,Fipronil 05 % SC,Fipronil,Cabbage,Diamond back moth,500,500,29
-mup_insecticide-00442,insecticide,Agricultural Use,Fipronil 05 % SC,Fipronil,Chilli,"Thrips, Aphids, Fruit borers",500,500,29
-mup_insecticide-00443,insecticide,Agricultural Use,Fipronil 05 % SC,Fipronil,Sugarcane,Early shoot borer & Root borer,500,500,30
-mup_insecticide-00444,insecticide,Agricultural Use,Fipronil 05 % SC,Fipronil,Cotton,"Aphid, Jassid, Thrips, White fly",500,500,30
-mup_insecticide-00445,insecticide,Agricultural Use,Fipronil 05 % SC,Fipronil,Cotton,Boll worms,500,500,30
-mup_insecticide-00446,insecticide,Agricultural Use,Fipronil 18.87 % w/w SC,Fipronil,Cotton,Thrips,375 – 500,375,30
-mup_insecticide-00447,insecticide,Agricultural Use,Fipronil 18.87 % w/w SC,Fipronil,Chilli,"Thrips, Aphids, Helicoverpa armigera",500,500,30
-mup_insecticide-00448,insecticide,Agricultural Use,Fipronil 18.87 % w/w SC,Fipronil,Rice,"Stem Borer, Leaf Folder , Brown Plant Hopper",500,500,30
-mup_insecticide-00449,insecticide,Agricultural Use,Fipronil 02.92 % EC,Fipronil,Pre-construction (Building),Termite,01,1,30
-mup_insecticide-00450,insecticide,Agricultural Use,Fipronil 02.92 % EC,Fipronil,Post-construction (Building),Termite,01,1,30
-mup_insecticide-00451,insecticide,Agricultural Use,Fipronil 00.30 % GR,Fipronil,Rice,"Stem borer, Brown plant hopper, Green leaf hopper Rice leaf hopper, Rice gall midge, Whorl maggot, White backed plant hopper",-,,30
-mup_insecticide-00452,insecticide,Agricultural Use,Fipronil 00.30 % GR,Fipronil,Sugarcane,"Early shoot borer, Root borer",-,,30
-mup_insecticide-00453,insecticide,Agricultural Use,Fipronil 00.30 % GR,Fipronil,Wheat,Termites,-,,30
-mup_insecticide-00454,insecticide,Agricultural Use,Fipronil 00.60 % w/w GR,Fipronil,Rice,Stem borer & Leaf folder,-,,30
-mup_insecticide-00455,insecticide,Agricultural Use,Fipronil 00.60 % w/w GR,Fipronil,Sugarcane,"Early shoot borer, Termite",-,,30
-mup_insecticide-00456,insecticide,Agricultural Use,Fipronil 00.60 % w/w GR,Fipronil,Wheat,"Pink Stem borer, Armyworm",-,,30
-mup_insecticide-00457,insecticide,Agricultural Use,Fipronil 00.60 % w/w GR,Fipronil,Wheat,Termite,-,,30
-mup_insecticide-00458,insecticide,Agricultural Use,Fipronil 80 % WG,Fipronil,Rice,"Stem borer, Leaf folder",375 – 500,375,30
-mup_insecticide-00459,insecticide,Agricultural Use,Fipronil 80 % WG,Fipronil,Grapes,Thrips,750 – 1000,750,30
-mup_insecticide-00460,insecticide,Agricultural Use,Fipronil 80 % WG,Fipronil,Onion,Thrips,500,500,30
-mup_insecticide-00461,insecticide,Agricultural Use,Fipronil 80 % WG,Fipronil,Cabbage,Diamond back moth,500,500,30
-mup_insecticide-00462,insecticide,Agricultural Use,Fipronil 80 % WG,Fipronil,Chilli,Thrips,500,500,30
-mup_insecticide-00463,insecticide,Agricultural Use,Fipronil 80 % WG,Fipronil,Cotton,Thrips (Thrips tabaci),375-500,375,31
+mup_insecticide-00437,insecticide,Agricultural Use,Fenvalerate 00.40 % DP,Fenvalerate,Cotton,"Spotted Bollworm, Pink Bollworm",07,7,29
+mup_insecticide-00438,insecticide,Agricultural Use,Fipronil 0.6% w/w WG,Fipronil,Rice,Yellow stem borer (Scirpophaga incertulas),49,49,29
+mup_insecticide-00439,insecticide,Agricultural Use,Fipronil 0.6% w/w WG,Fipronil,Sugarcane,Early shoot borer (Chilo infuscatellus) and Termites (Odontotermes obesus),238,238,29
+mup_insecticide-00440,insecticide,Agricultural Use,Fipronil 05 % SC,Fipronil,Rice,"Stem borer, Brown plant hopper, Green leaf hopper, Rice leaf hopper, Rice Gall midge, Whorl maggot, White backed plant hopper",32,32,29
+mup_insecticide-00441,insecticide,Agricultural Use,Fipronil 05 % SC,Fipronil,Cabbage,Diamond back moth,07,7,29
+mup_insecticide-00442,insecticide,Agricultural Use,Fipronil 05 % SC,Fipronil,Chilli,"Thrips, Aphids, Fruit borers",07,7,29
+mup_insecticide-00443,insecticide,Agricultural Use,Fipronil 05 % SC,Fipronil,Sugarcane,Early shoot borer & Root borer,270,270,30
+mup_insecticide-00444,insecticide,Agricultural Use,Fipronil 05 % SC,Fipronil,Cotton,"Aphid, Jassid, Thrips, White fly",06,6,30
+mup_insecticide-00445,insecticide,Agricultural Use,Fipronil 05 % SC,Fipronil,Cotton,Boll worms,07,7,30
+mup_insecticide-00446,insecticide,Agricultural Use,Fipronil 18.87 % w/w SC,Fipronil,Cotton,Thrips,21,21,30
+mup_insecticide-00447,insecticide,Agricultural Use,Fipronil 18.87 % w/w SC,Fipronil,Chilli,"Thrips, Aphids, Helicoverpa armigera",5,5,30
+mup_insecticide-00448,insecticide,Agricultural Use,Fipronil 18.87 % w/w SC,Fipronil,Rice,"Stem Borer, Leaf Folder , Brown Plant Hopper",46,46,30
+mup_insecticide-00449,insecticide,Agricultural Use,Fipronil 02.92 % EC,Fipronil,Pre-construction (Building),Termite,IS:6313 - 2001 (Part-2),,30
+mup_insecticide-00450,insecticide,Agricultural Use,Fipronil 02.92 % EC,Fipronil,Post-construction (Building),Termite,IS:6313 -2001 (Part-3),,30
+mup_insecticide-00451,insecticide,Agricultural Use,Fipronil 00.30 % GR,Fipronil,Rice,"Stem borer, Brown plant hopper, Green leaf hopper Rice leaf hopper, Rice gall midge, Whorl maggot, White backed plant hopper",32,32,30
+mup_insecticide-00452,insecticide,Agricultural Use,Fipronil 00.30 % GR,Fipronil,Sugarcane,"Early shoot borer, Root borer",09,9,30
+mup_insecticide-00453,insecticide,Agricultural Use,Fipronil 00.30 % GR,Fipronil,Wheat,Termites,91,91,30
+mup_insecticide-00454,insecticide,Agricultural Use,Fipronil 00.60 % w/w GR,Fipronil,Rice,Stem borer & Leaf folder,65,65,30
+mup_insecticide-00455,insecticide,Agricultural Use,Fipronil 00.60 % w/w GR,Fipronil,Sugarcane,"Early shoot borer, Termite",229,229,30
+mup_insecticide-00456,insecticide,Agricultural Use,Fipronil 00.60 % w/w GR,Fipronil,Wheat,"Pink Stem borer, Armyworm",106,106,30
+mup_insecticide-00457,insecticide,Agricultural Use,Fipronil 00.60 % w/w GR,Fipronil,Wheat,Termite,117,117,30
+mup_insecticide-00458,insecticide,Agricultural Use,Fipronil 80 % WG,Fipronil,Rice,"Stem borer, Leaf folder",19,19,30
+mup_insecticide-00459,insecticide,Agricultural Use,Fipronil 80 % WG,Fipronil,Grapes,Thrips,10,10,30
+mup_insecticide-00460,insecticide,Agricultural Use,Fipronil 80 % WG,Fipronil,Onion,Thrips,15,15,30
+mup_insecticide-00461,insecticide,Agricultural Use,Fipronil 80 % WG,Fipronil,Cabbage,Diamond back moth,15,15,30
+mup_insecticide-00462,insecticide,Agricultural Use,Fipronil 80 % WG,Fipronil,Chilli,Thrips,5,5,30
+mup_insecticide-00463,insecticide,Agricultural Use,Fipronil 80 % WG,Fipronil,Cotton,Thrips (Thrips tabaci),14,14,31
 mup_insecticide-00464,insecticide,Agricultural Use,Flocoumafen 0.005% Block Bait (Strom),Flocoumafen,"For rodent control in field , storage and crops like rice, soybean and coconut)","Rattus rattus, Bandicota bengalensis, Tatera indica, Mus musculus",NA,,31
 mup_insecticide-00465,insecticide,Agricultural Use,Flonicamid 50 % WG,Flonicamid,Rice,"Brown plant hopper, White backed plant hopper, Green leaf hopper",36,36,31
 mup_insecticide-00466,insecticide,Agricultural Use,Flonicamid 50 % WG,Flonicamid,Cotton,"Aphids, Jassids, Thrips & Whiteflies",25,25,31
@@ -641,18 +641,18 @@ mup_insecticide-00638,insecticide,Agricultural Use,Lufenuron 05.40 % EC,Lufenuro
 mup_insecticide-00639,insecticide,Agricultural Use,Lufenuron 05.40 % EC,Lufenuron,Black gram,Pod borer,10,10,39
 mup_insecticide-00640,insecticide,Agricultural Use,Lufenuron 05.40 % EC,Lufenuron,Chilli,Fruit borer,05,5,39
 mup_insecticide-00641,insecticide,Agricultural Use,Malathion 05 % DP,Malathion,Paddy (Rice),Rice Hispa,-,,40
-mup_insecticide-00642,insecticide,Agricultural Use,Malathion 50.00% EC,Malathion,Paddy (Rice),Rice Hispa,-,,40
-mup_insecticide-00643,insecticide,Agricultural Use,Malathion 50.00% EC,Malathion,Cabbage,Mustard aphid,-,,40
-mup_insecticide-00644,insecticide,Agricultural Use,Metaflumizone 22 % SC,Metaflumizone,Cabbage,Diamond back moth,03,3,40
+mup_insecticide-00642,insecticide,Agricultural Use,Malathion 50.00% EC,Malathion,Paddy (Rice),Rice Hispa,500- 1000,500,40
+mup_insecticide-00643,insecticide,Agricultural Use,Malathion 50.00% EC,Malathion,Cabbage,Mustard aphid,500 – 1000,500,40
+mup_insecticide-00644,insecticide,Agricultural Use,Metaflumizone 22 % SC,Metaflumizone,Cabbage,Diamond back moth,500,500,40
 mup_insecticide-00645,insecticide,Agricultural Use,Metaldehyde 2.5% DP,Metaldehyde,"Citrus, Rubber, Paddy (Rice), Tea, Vegetables","Snails, Slugs, Giant, African snails",Available in ready to use 2.5% Dust,,40
-mup_insecticide-00646,insecticide,Agricultural Use,Methoxyfenozide 21.8 % w/w SC,Methoxyfenozide,Groundnut,Leaf eating caterpillar (Spodopotera litura),26,26,40
-mup_insecticide-00647,insecticide,Agricultural Use,Methoxyfenozide 21.8 % w/w SC,Methoxyfenozide,Groundnut,Groundnut leaf minor (Aproaerema modicella),,,40
-mup_insecticide-00648,insecticide,Agricultural Use,Methoxyfenozide 21.8 % w/w SC,Methoxyfenozide,Groundnut,Pod borer (Helicoverpa armigera),,,40
-mup_insecticide-00649,insecticide,Agricultural Use,Methoxyfenozide 21.8 % w/w SC,Methoxyfenozide,Sugarcane,Early shoot borer (Chilo infuscatellus),161,161,40
-mup_insecticide-00650,insecticide,Agricultural Use,Methyl Bromide 98 % w/w,Methyl Bromide,"Stored Whole Cereals and Seed, Millet, Pulses","Rice Weevil, Lesser Grain Bore, Khapra Beetle, Rust Red Flour Beetle, Saw Drug Store Beetle",As when residues not to exceed 25 ppm,,40
-mup_insecticide-00651,insecticide,Agricultural Use,Methyl Bromide 98 % w/w,Methyl Bromide,Milled Products: Flour,"Khapra Beetle, Rust Red Flour Beetle, Lesser grain borer",As when residues not to exceed 25 ppm,,40
-mup_insecticide-00652,insecticide,Agricultural Use,Methyl Bromide 98 % w/w,Methyl Bromide,"Dry Fruits, Nuts Spices & Oil Seeds",Rust Red Flour Beetle,As when residues not to exceed 25 ppm,,40
-mup_insecticide-00653,insecticide,Agricultural Use,Milbemectin 01 % EC,Milbemectin,Rose,"Two spotted, Spider mite",05,5,40
+mup_insecticide-00646,insecticide,Agricultural Use,Methoxyfenozide 21.8 % w/w SC,Methoxyfenozide,Groundnut,Leaf eating caterpillar (Spodopotera litura),500,500,40
+mup_insecticide-00647,insecticide,Agricultural Use,Methoxyfenozide 21.8 % w/w SC,Methoxyfenozide,Groundnut,Groundnut leaf minor (Aproaerema modicella),500,500,40
+mup_insecticide-00648,insecticide,Agricultural Use,Methoxyfenozide 21.8 % w/w SC,Methoxyfenozide,Groundnut,Pod borer (Helicoverpa armigera),500,500,40
+mup_insecticide-00649,insecticide,Agricultural Use,Methoxyfenozide 21.8 % w/w SC,Methoxyfenozide,Sugarcane,Early shoot borer (Chilo infuscatellus),500,500,40
+mup_insecticide-00650,insecticide,Agricultural Use,Methyl Bromide 98 % w/w,Methyl Bromide,"Stored Whole Cereals and Seed, Millet, Pulses","Rice Weevil, Lesser Grain Bore, Khapra Beetle, Rust Red Flour Beetle, Saw Drug Store Beetle",6-8 hours waiting Period 24 hrs.,,40
+mup_insecticide-00651,insecticide,Agricultural Use,Methyl Bromide 98 % w/w,Methyl Bromide,Milled Products: Flour,"Khapra Beetle, Rust Red Flour Beetle, Lesser grain borer",12-24 hrs waiting Period 72 hrs,,40
+mup_insecticide-00652,insecticide,Agricultural Use,Methyl Bromide 98 % w/w,Methyl Bromide,"Dry Fruits, Nuts Spices & Oil Seeds",Rust Red Flour Beetle,24 hrs waiting Period 72 hrs,,40
+mup_insecticide-00653,insecticide,Agricultural Use,Milbemectin 01 % EC,Milbemectin,Rose,"Two spotted, Spider mite",1000,1000,40
 mup_insecticide-00654,insecticide,Agricultural Use,Milbemectin 01 % EC,Milbemectin,Chilli,"Yellow , White mite",07,7,41
 mup_insecticide-00655,insecticide,Agricultural Use,Monocrotophos 15 % SG,Monocrotophos,Cotton,"Aphids, Jassids, Thrips, Whiteflies",58,58,41
 mup_insecticide-00656,insecticide,Agricultural Use,Nitenpyram 25% w/w SP,Nitenpyram,Cotton,Jassids and Whiteflies,92,92,41
@@ -1807,8 +1807,8 @@ mup_fungicide-00373,fungicide,1. Fungicides single product formulations use,(Str
 mup_fungicide-00374,fungicide,1. Fungicides single product formulations use,(Streptomycin Sulphate 9% + Tetracycline Hydrochloride 1%) SP,Streptomycin Sulphate + Tetracycline Hydrochloride,Apple,Fire blight,-,,31
 mup_fungicide-00375,fungicide,1. Fungicides single product formulations use,(Streptomycin Sulphate 9% + Tetracycline Hydrochloride 1%) SP,Streptomycin Sulphate + Tetracycline Hydrochloride,Beans,Halo blight,-,,31
 mup_fungicide-00376,fungicide,1. Fungicides single product formulations use,(Streptomycin Sulphate 9% + Tetracycline Hydrochloride 1%) SP,Streptomycin Sulphate + Tetracycline Hydrochloride,Citrus,Citrus canker,-,,31
-mup_fungicide-00377,fungicide,1. Fungicides single product formulations use,(Streptomycin Sulphate 9% + Tetracycline Hydrochloride 1%) SP,Streptomycin Sulphate + Tetracycline Hydrochloride,Cotton,"Seedling blight, angular leaf spot or black arm disease",,,32
-mup_fungicide-00378,fungicide,1. Fungicides single product formulations use,(Streptomycin Sulphate 9% + Tetracycline Hydrochloride 1%) SP,Streptomycin Sulphate + Tetracycline Hydrochloride,Potato,"Blackleg and soft rot, bacterial brown wilt or ring or The bangle Disease of potato",,,32
+mup_fungicide-00377,fungicide,1. Fungicides single product formulations use,(Streptomycin Sulphate 9% + Tetracycline Hydrochloride 1%) SP,Streptomycin Sulphate + Tetracycline Hydrochloride,Cotton,"Seedling blight, angular leaf spot or black arm disease",Seed treatment: seed born infection can be eliminated by soaking the seeds in 40 – 5- ppm solution for a period of 2hrs. Spray: Streptocyclin 25-40 ppm to be sprayed trice before flowering. After flowering 20 days after 2nd spray For prevention of accompanying fungal infection use copper fungicide with Streptocyclin,,32
+mup_fungicide-00378,fungicide,1. Fungicides single product formulations use,(Streptomycin Sulphate 9% + Tetracycline Hydrochloride 1%) SP,Streptomycin Sulphate + Tetracycline Hydrochloride,Potato,"Blackleg and soft rot, bacterial brown wilt or ring or The bangle Disease of potato",Seeds treatment: Prior to planting soak potato seed tubers in Streptocyclin 40 to 100 ppm solution for half an hour. Spray: Two to,,32
 mup_fungicide-00379,fungicide,1. Fungicides single product formulations use,(Streptomycin Sulphate 9% + Tetracycline Hydrochloride 1%) SP,Streptomycin Sulphate + Tetracycline Hydrochloride,Tobacco,Wildfire,-,,33
 mup_fungicide-00380,fungicide,1. Fungicides single product formulations use,(Streptomycin Sulphate 9% + Tetracycline Hydrochloride 1%) SP,Streptomycin Sulphate + Tetracycline Hydrochloride,Paddy (Rice),Bacterial Leaf blight,-,,33
 mup_fungicide-00381,fungicide,1. Fungicides single product formulations use,(Streptomycin Sulphate 9% + Tetracycline Hydrochloride 1%) SP,Streptomycin Sulphate + Tetracycline Hydrochloride,Tomato/Chilli es,Bacterial Leaf spot,-,,34
@@ -3255,9 +3255,9 @@ mup_bio_fungicide-00014,bio_fungicide,1. Major uses of Bio-Fungicides,Bacillus s
 mup_bio_fungicide-00015,bio_fungicide,1. Major uses of Bio-Fungicides,"Pseudomonas fluorescens 2.0% AS (Strain No. IPL/PS-01, Accession No. MTCC 5727)",Pseudomonas fluorescens,Paddy,Bacterial leaf blight(Xanthomonas oryzae pv. oryzae),NIL,,3
 mup_bio_fungicide-00016,bio_fungicide,1. Major uses of Bio-Fungicides,"Pseudomonas fluorescens 2.0% AS (Strain No. IPL/PS-01, Accession No. MTCC 5727)",Pseudomonas fluorescens,Paddy,,NIL,,4
 mup_bio_fungicide-00017,bio_fungicide,1. Major uses of Bio-Fungicides,"Bacillus subtilis 2.0% AS (Strain No. IPL/BS-09, Accession No. MTCC 5728)",Bacillus subtilis,Paddy,Bacterial leaf blight(Xanthomonas oryzae pv. oryzae),NIL NIL,,4
-mup_bio_fungicide-00018,bio_fungicide,1. Major uses of Bio-Fungicides,Bacillus subtilis 1.50% AS ( MTCC Accession no. 5786),Bacillus subtilis,Grapes,Powdery mildew (Erysiphe necator),,,5
-mup_bio_fungicide-00019,bio_fungicide,1. Major uses of Bio-Fungicides,Pseudomonas fluorescens 0.5% WP (TNAU Strain Accession No. ITCC BE 0005),Pseudomonas fluorescens,Groundnut,Late leaf spot,,,5
-mup_bio_fungicide-00020,bio_fungicide,1. Major uses of Bio-Fungicides,Pseudomonas fluorescens 0.5% WP (TNAU Strain Accession No. ITCC BE 0005),Pseudomonas fluorescens,Groundnut,-,,,5
+mup_bio_fungicide-00018,bio_fungicide,1. Major uses of Bio-Fungicides,Bacillus subtilis 1.50% AS ( MTCC Accession no. 5786),Bacillus subtilis,Grapes,Powdery mildew (Erysiphe necator),Bacillus subtilis 1.50% AS is applied as foliar spray and soil spray @ 2 ml/litre of water. The product has to be used with activator provided. Shake the bottle well. Mix the contents of Bacillus subtilis 1.50% AS activator bottles with Bacillus subtilis 1.50% AS in a clean vessel. For 1 Ltr packing add 10 g activator (2 bottles of 5 g each). Mix thoroughly and spray. The product can be applied at 15 days interval. Thorough coverage is essential for optimum result.,,5
+mup_bio_fungicide-00019,bio_fungicide,1. Major uses of Bio-Fungicides,Pseudomonas fluorescens 0.5% WP (TNAU Strain Accession No. ITCC BE 0005),Pseudomonas fluorescens,Groundnut,Late leaf spot,Seed Treatment: Mix the required quantity of seeds with the required quantity of Pseudomonas fluorescens 0.5% WP formulation and ensure uniform coating. Shade dry and sow the seeds,,5
+mup_bio_fungicide-00020,bio_fungicide,1. Major uses of Bio-Fungicides,Pseudomonas fluorescens 0.5% WP (TNAU Strain Accession No. ITCC BE 0005),Pseudomonas fluorescens,Groundnut,-,Soil Treatment: 01 kg of Pseudomonas fluorescens 0.5% WP spread uniformly over 1 hectare of land,,5
 mup_bio_fungicide-00021,bio_fungicide,1. Major uses of Bio-Fungicides,Pseudomonas fluorescens 0.5% WP (TNAU Strain Accession No. ITCC BE 0005),Pseudomonas fluorescens,Rice,Leaf and neck blast (Pyriculari a oryzae),Nil,,6
 mup_bio_fungicide-00022,bio_fungicide,1. Major uses of Bio-Fungicides,Pseudomonas fluorescens 0.5% WP (TNAU Strain Accession No. ITCC BE 0005),Pseudomonas fluorescens,Rice,-,-,,6
 mup_bio_fungicide-00023,bio_fungicide,1. Major uses of Bio-Fungicides,Pseudomonas fluorescens 0.5% WP (TNAU Strain Accession No. ITCC BE 0005),Pseudomonas fluorescens,Rice,-,-,,6
@@ -3292,40 +3292,41 @@ mup_bio_fungicide-00051,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderm
 mup_bio_fungicide-00052,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP,Trichoderma viride,"Pulses (Cowpea, Mung bean, Urdbean)",Root rot,Nil,,10
 mup_bio_fungicide-00053,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP,Trichoderma viride,Chilli,Damping off,Nil,,10
 mup_bio_fungicide-00054,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 0.5% WP,Trichoderma viride,Tomato,Wilt (Fusarium oxysporum),-,,10
-mup_bio_fungicide-00055,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.50% WP (T Stanes Tv-1 Strain Accession No. MTCC 5170),Trichoderma viride,Groundnut,Seedling wilt,,,11
-mup_bio_fungicide-00056,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.50% WP (T Stanes Tv-1 Strain Accession No. MTCC 5170),Trichoderma viride,Wheat,Loose smut,,,11
-mup_bio_fungicide-00057,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.50% WP (T Stanes Tv-1 Strain Accession No. MTCC 5170),Trichoderma viride,Chilli,Root wilt,,,11
-mup_bio_fungicide-00058,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP (TNAU Strain Accession No. ITCC 6914),Trichoderma viride,Cowpea,Root Rot,Nil,,12
-mup_bio_fungicide-00059,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP (TNAU Strain Accession No. ITCC 6914),Trichoderma viride,Cowpea,,Nil,,12
-mup_bio_fungicide-00060,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP with 62.5 kg FYM and broadcast uniformly over a hectare of land and irrigate the field immediately,Trichoderma viride,Chili seedlings,Damping off (Pythium aphanidermatu m),Nil,,13
-mup_bio_fungicide-00061,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP with 62.5 kg FYM and broadcast uniformly over a hectare of land and irrigate the field immediately,Trichoderma viride,Urd bean,Root rot (Macrophomina phaseolina),Nil,,13
-mup_bio_fungicide-00062,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP with 62.5 kg FYM and broadcast uniformly over a hectare of land and irrigate the field immediately,Trichoderma viride,Pigeon pea,Root rot (Macrophomina phaseolina),Nil,,13
-mup_bio_fungicide-00063,bio_fungicide,1. Major uses of Bio-Fungicides,"Trichoderma viride 1.0% WP (Strain T-14 in house isolate of M/s Indore Biotech Inputs & Research (P) Ltd., Indore)",Trichoderma viride,Chickpea,Wilt (Fusarium oxysporum),,,14
-mup_bio_fungicide-00064,bio_fungicide,1. Major uses of Bio-Fungicides,"Trichoderma viride 1.0% WP (Strain T-14 in house isolate of M/s Indore Biotech Inputs & Research (P) Ltd., Indore)",Trichoderma viride,Paddy,Sheath blight (Rhizoctoni asolani),,,14
-mup_bio_fungicide-00065,bio_fungicide,1. Major uses of Bio-Fungicides,"Trichoderma viride 1.5% LF (Strain No. TV-1, Accession No. MTCC 5170)",Trichoderma viride,Tomato,Root wilt (Fusarium oxysporum f.sp.,Dilution in water-,,14
-mup_bio_fungicide-00066,bio_fungicide,1. Major uses of Bio-Fungicides,"Trichoderma viride 1.5% LF (Strain No. TV-1, Accession No. MTCC 5170)",Trichoderma viride,Tomato,lycopersici),500 liter/ha,,15
-mup_bio_fungicide-00067,bio_fungicide,1. Major uses of Bio-Fungicides,"Trichoderma viride 1.5% WP (Strain No. IIHR-TV-5, Accession No. ITCC 6889)",Trichoderma viride,Tomato,Wilt (Fusarium oxysporum),Treat the seed with Trichoderma viride1.5% WP @ 20 gm/kg of seeds & treat the nursery beds with the Trichoderma viride 1.5% WP @ 50 gm/sq.m and apply Trichoderma viride 1.5% WP @ 5 kg/ha enriched FYM* @ 5 tons/ha to the soil before transplanting.,,15
-mup_bio_fungicide-00068,bio_fungicide,1. Major uses of Bio-Fungicides,"Trichoderma viride 1.5% WP (Strain No. IIHR-TV-5, Accession No. ITCC 6889)",Trichoderma viride,Brinjal,Wilt (Fusarium solani),Treat the seed with Trichoderma viride 1.5% WP @ 20 gm/kg of seeds & treat the nursery beds with the Trichoderma viride 1.5% WP @ 50 gm/sq.m and apply Trichoderma viride 1.5% WP @ 5 kg/ha enriched FYM*@5tons/ha to the soil before transplanting.,,15
-mup_bio_fungicide-00069,bio_fungicide,1. Major uses of Bio-Fungicides,"Trichoderma viride 1.5% WP (Strain No. IIHR-TV-5, Accession No. ITCC 6889)",Trichoderma viride,Carrot,Root rot (Sclerotium rolfsii),Treat the seed with Trichoderma viride 1.5% WP @ 20 gm/kg of seeds and apply Trichoderma viride 1.5% WP @ 5 kg/ha enriched FYM* @ 5 tons/ha to the soil before sowing.,,15
-mup_bio_fungicide-00070,bio_fungicide,1. Major uses of Bio-Fungicides,"Trichoderma viride 1.5% WP (Strain No. IIHR-TV-5, Accession No. ITCC 6889)",Trichoderma viride,Okra,Wilt (Fusarium oxysporum ),Treat the seed with Trichoderma viride 1.5% WP @ 20 gm/kg of seeds and apply Trichoderma viride 1.5% WP @ 5 kg/ha enriched FYM* @ 5 tons/ha to the soil before sowing.,,15
-mup_bio_fungicide-00071,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP(IPL/VT/101),Trichoderma viride,Cauliflower r,Stalk rot (Sclerotinia sclerotiorum),,,15
-mup_bio_fungicide-00072,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP(IPL/VT/101),Trichoderma viride,Cauliflower r,-,,,15
-mup_bio_fungicide-00073,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP with 62.5 kg FYM and broadcast uniformly over a hectare of land and irrigate the field immediately,Trichoderma viride,Brinjal,"Root Rot/ Wilt/ Damping off (Rhizoctonia bataticola, Sclerotium rolfsii, Fusarium oxysporum, Rhizoctonia solani)",,,16
-mup_bio_fungicide-00074,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP with 62.5 kg FYM and broadcast uniformly over a hectare of land and irrigate the field immediately,Trichoderma viride,Brinjal,-,,,16
-mup_bio_fungicide-00075,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP with 62.5 kg FYM and broadcast uniformly over a hectare of land and irrigate the field immediately,Trichoderma viride,Brinjal,-,,,16
-mup_bio_fungicide-00076,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP with 62.5 kg FYM and broadcast uniformly over a hectare of land and irrigate the field immediately,Trichoderma viride,Brinjal,-,,,16
-mup_bio_fungicide-00077,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP with 62.5 kg FYM and broadcast uniformly over a hectare of land and irrigate the field immediately,Trichoderma viride,Cabbage,Root rot/Collar rot (Rhizoctonia solani),,,17
-mup_bio_fungicide-00078,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP with 62.5 kg FYM and broadcast uniformly over a hectare of land and irrigate the field immediately,Trichoderma viride,Cabbage,-,,,17
-mup_bio_fungicide-00079,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP,Trichoderma viride,Tomato,"Seedling wilt (Fusarium oxysporum), Damping off (Pythium aphanidermatum, Rhizoctonia solani)",-,,17
-mup_bio_fungicide-00080,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP,Trichoderma viride,Tomato,-,-,,17
-mup_bio_fungicide-00081,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP,Trichoderma viride,Bengal gram,"Seedling wilt (Fusarium oxysporum), Damping off (Pythium",-,,17
-mup_bio_fungicide-00082,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP,Trichoderma viride,Bengal gram,-,-,,18
-mup_bio_fungicide-00083,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP,Trichoderma viride,Sunflower,"Seed rot (Sclerotium rolfsii), Root rot (Sclerotium rolfsii)",,,18
-mup_bio_fungicide-00084,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP,Trichoderma viride,Sunflower,-,,,18
-mup_bio_fungicide-00085,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP (TNAU Strain Accession No. ITCC 6914),Trichoderma viride,Pigeon pea,Root rot (Macrophomina phaseolina),-,,18
-mup_bio_fungicide-00086,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP (TNAU Strain Accession No. ITCC 6914),Trichoderma viride,Urd bean,Root rot (Macrophomina phaseolina),-,,18
-mup_bio_fungicide-00087,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 5.0% SC (Strain Accession No. ITCC 7111),Trichoderma viride,Chilli (Nursery ),Damping off (Pythium aphanidermatu m),Nil,,19
-mup_bio_fungicide-00088,bio_fungicide,1. Major uses of Bio-Fungicides,"Trichoderma harzianum 2.0% AS (Strain No. IPL/VT/102, Accession No. ITCC 6893)",Trichoderma harzianum,Paddy,Bakane (Foot rot) (Fusarium moniliforme),Nil,,19
-mup_bio_fungicide-00089,bio_fungicide,1. Major uses of Bio-Fungicides,"Trichoderma harzianum 2.0% AS (Strain No. IPL/VT/102, Accession No. ITCC 6893)",Trichoderma harzianum,Paddy,-,Nil,,19
-mup_bio_fungicide-00090,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 5.0% Liquid Formulation (Accession no. NAIMCC-F-03034),Trichoderma viride,Rice,Brown spot (Cochliobolus miyabeanus),-,,19
-mup_bio_fungicide-00091,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 5.0% Liquid Formulation (Accession no. NAIMCC-F-03034),Trichoderma viride,Pea,Powdery mildew,-,,20
+mup_bio_fungicide-00055,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.50% WP (T Stanes Tv-1 Strain Accession No. MTCC 5170),Trichoderma viride,Groundnut,Seedling wilt,"Seed Treatment: Mix required quantity of seeds with the required quantity of Trichoderma viride1.50% WP and ensure uniform coating, shade dry and sow. Soil Application: Mix 2.5 kg Trichoderma viride1.50% with 100 kg of properly decomposed farmyard manure and spread uniformly over a hectare of land.",,11
+mup_bio_fungicide-00056,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.50% WP (T Stanes Tv-1 Strain Accession No. MTCC 5170),Trichoderma viride,Wheat,Loose smut,"Seed Treatment: Mix required quantity of seeds with the required quantity of Trichoderma viride1.50% WP and ensure uniform coating, shade dry and sow.",,11
+mup_bio_fungicide-00057,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.50% WP (T Stanes Tv-1 Strain Accession No. MTCC 5170),Trichoderma viride,Chilli,Root wilt,"Seed Treatment: Mix required quantity of seeds with the required quantity of Trichoderma viride1.50% WP and ensure uniform coating, shade dry and sow.",,11
+mup_bio_fungicide-00058,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.50% WP (T Stanes Tv-1 Strain Accession No. MTCC 5170),Trichoderma viride,Chilli,,Seedling dip treatment: Dip roots of the seedlings for 20 minutes at the time of transplanting. Soil Application:Mix 3.0 kg Trichoderma viride1.50% with 100 kg of properly decomposed farmyard manure and spread uniformly over a hectare of land at the time of crop transplanting and at the time of flowering.,,12
+mup_bio_fungicide-00059,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP (TNAU Strain Accession No. ITCC 6914),Trichoderma viride,Cowpea,Root Rot,Nil,,12
+mup_bio_fungicide-00060,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP (TNAU Strain Accession No. ITCC 6914),Trichoderma viride,Cowpea,,Nil,,12
+mup_bio_fungicide-00061,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP with 62.5 kg FYM and broadcast uniformly over a hectare of land and irrigate the field immediately,Trichoderma viride,Chili seedlings,Damping off (Pythium aphanidermatu m),Nil,,13
+mup_bio_fungicide-00062,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP with 62.5 kg FYM and broadcast uniformly over a hectare of land and irrigate the field immediately,Trichoderma viride,Urd bean,Root rot (Macrophomina phaseolina),Nil,,13
+mup_bio_fungicide-00063,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP with 62.5 kg FYM and broadcast uniformly over a hectare of land and irrigate the field immediately,Trichoderma viride,Pigeon pea,Root rot (Macrophomina phaseolina),Nil,,13
+mup_bio_fungicide-00064,bio_fungicide,1. Major uses of Bio-Fungicides,"Trichoderma viride 1.0% WP (Strain T-14 in house isolate of M/s Indore Biotech Inputs & Research (P) Ltd., Indore)",Trichoderma viride,Chickpea,Wilt (Fusarium oxysporum),,,14
+mup_bio_fungicide-00065,bio_fungicide,1. Major uses of Bio-Fungicides,"Trichoderma viride 1.0% WP (Strain T-14 in house isolate of M/s Indore Biotech Inputs & Research (P) Ltd., Indore)",Trichoderma viride,Paddy,Sheath blight (Rhizoctoni asolani),,,14
+mup_bio_fungicide-00066,bio_fungicide,1. Major uses of Bio-Fungicides,"Trichoderma viride 1.5% LF (Strain No. TV-1, Accession No. MTCC 5170)",Trichoderma viride,Tomato,Root wilt (Fusarium oxysporum f.sp.,Dilution in water-,,14
+mup_bio_fungicide-00067,bio_fungicide,1. Major uses of Bio-Fungicides,"Trichoderma viride 1.5% LF (Strain No. TV-1, Accession No. MTCC 5170)",Trichoderma viride,Tomato,lycopersici),500 liter/ha,,15
+mup_bio_fungicide-00068,bio_fungicide,1. Major uses of Bio-Fungicides,"Trichoderma viride 1.5% WP (Strain No. IIHR-TV-5, Accession No. ITCC 6889)",Trichoderma viride,Tomato,Wilt (Fusarium oxysporum),Treat the seed with Trichoderma viride1.5% WP @ 20 gm/kg of seeds & treat the nursery beds with the Trichoderma viride 1.5% WP @ 50 gm/sq.m and apply Trichoderma viride 1.5% WP @ 5 kg/ha enriched FYM* @ 5 tons/ha to the soil before transplanting.,,15
+mup_bio_fungicide-00069,bio_fungicide,1. Major uses of Bio-Fungicides,"Trichoderma viride 1.5% WP (Strain No. IIHR-TV-5, Accession No. ITCC 6889)",Trichoderma viride,Brinjal,Wilt (Fusarium solani),Treat the seed with Trichoderma viride 1.5% WP @ 20 gm/kg of seeds & treat the nursery beds with the Trichoderma viride 1.5% WP @ 50 gm/sq.m and apply Trichoderma viride 1.5% WP @ 5 kg/ha enriched FYM*@5tons/ha to the soil before transplanting.,,15
+mup_bio_fungicide-00070,bio_fungicide,1. Major uses of Bio-Fungicides,"Trichoderma viride 1.5% WP (Strain No. IIHR-TV-5, Accession No. ITCC 6889)",Trichoderma viride,Carrot,Root rot (Sclerotium rolfsii),Treat the seed with Trichoderma viride 1.5% WP @ 20 gm/kg of seeds and apply Trichoderma viride 1.5% WP @ 5 kg/ha enriched FYM* @ 5 tons/ha to the soil before sowing.,,15
+mup_bio_fungicide-00071,bio_fungicide,1. Major uses of Bio-Fungicides,"Trichoderma viride 1.5% WP (Strain No. IIHR-TV-5, Accession No. ITCC 6889)",Trichoderma viride,Okra,Wilt (Fusarium oxysporum ),Treat the seed with Trichoderma viride 1.5% WP @ 20 gm/kg of seeds and apply Trichoderma viride 1.5% WP @ 5 kg/ha enriched FYM* @ 5 tons/ha to the soil before sowing.,,15
+mup_bio_fungicide-00072,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP(IPL/VT/101),Trichoderma viride,Cauliflower r,Stalk rot (Sclerotinia sclerotiorum),"Seed Treatment: Make a thin paste of required quantity of Trichoderma viride 1.0% WP with minimum volume of water and coat the seeds uniformly, shade dry the seeds just before sowing",,15
+mup_bio_fungicide-00073,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP(IPL/VT/101),Trichoderma viride,Cauliflower r,-,Soil Treatment: Mix 2.5 kg of,,15
+mup_bio_fungicide-00074,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP with 62.5 kg FYM and broadcast uniformly over a hectare of land and irrigate the field immediately,Trichoderma viride,Brinjal,"Root Rot/ Wilt/ Damping off (Rhizoctonia bataticola, Sclerotium rolfsii, Fusarium oxysporum, Rhizoctonia solani)","Seed Treatment: Make a thin paste of required quantity of Trichoderma viride 1.0% WP with minimum volume of water and coat the seeds uniformly, shade dry the seeds just before sowing",,16
+mup_bio_fungicide-00075,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP with 62.5 kg FYM and broadcast uniformly over a hectare of land and irrigate the field immediately,Trichoderma viride,Brinjal,-,Nursery Treatment: Mix 250 gm of Trichoderma viride 1.0% WP in 50 litres of water and drench the soil in 400 sq.m area,,16
+mup_bio_fungicide-00076,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP with 62.5 kg FYM and broadcast uniformly over a hectare of land and irrigate the field immediately,Trichoderma viride,Brinjal,-,Seedling Root dip Treatment: Mix 10 gm of Trichoderma viride 1.0% WP in one liter of water and dip the Brinjal seedling root for 15 minutes,,16
+mup_bio_fungicide-00077,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP with 62.5 kg FYM and broadcast uniformly over a hectare of land and irrigate the field immediately,Trichoderma viride,Brinjal,-,Soil Treatment: Mix 2.5 kg of Trichoderma viride 1.0% WP with 62.5 kg FYM and broadcast,,16
+mup_bio_fungicide-00078,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP with 62.5 kg FYM and broadcast uniformly over a hectare of land and irrigate the field immediately,Trichoderma viride,Cabbage,Root rot/Collar rot (Rhizoctonia solani),,,17
+mup_bio_fungicide-00079,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP with 62.5 kg FYM and broadcast uniformly over a hectare of land and irrigate the field immediately,Trichoderma viride,Cabbage,-,,,17
+mup_bio_fungicide-00080,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP,Trichoderma viride,Tomato,"Seedling wilt (Fusarium oxysporum), Damping off (Pythium aphanidermatum, Rhizoctonia solani)",-,,17
+mup_bio_fungicide-00081,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP,Trichoderma viride,Tomato,-,-,,17
+mup_bio_fungicide-00082,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP,Trichoderma viride,Bengal gram,"Seedling wilt (Fusarium oxysporum), Damping off (Pythium",-,,17
+mup_bio_fungicide-00083,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP,Trichoderma viride,Bengal gram,-,-,,18
+mup_bio_fungicide-00084,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP,Trichoderma viride,Sunflower,"Seed rot (Sclerotium rolfsii), Root rot (Sclerotium rolfsii)",,,18
+mup_bio_fungicide-00085,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP,Trichoderma viride,Sunflower,-,,,18
+mup_bio_fungicide-00086,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP (TNAU Strain Accession No. ITCC 6914),Trichoderma viride,Pigeon pea,Root rot (Macrophomina phaseolina),-,,18
+mup_bio_fungicide-00087,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 1.0% WP (TNAU Strain Accession No. ITCC 6914),Trichoderma viride,Urd bean,Root rot (Macrophomina phaseolina),-,,18
+mup_bio_fungicide-00088,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 5.0% SC (Strain Accession No. ITCC 7111),Trichoderma viride,Chilli (Nursery ),Damping off (Pythium aphanidermatu m),Nil,,19
+mup_bio_fungicide-00089,bio_fungicide,1. Major uses of Bio-Fungicides,"Trichoderma harzianum 2.0% AS (Strain No. IPL/VT/102, Accession No. ITCC 6893)",Trichoderma harzianum,Paddy,Bakane (Foot rot) (Fusarium moniliforme),Nil,,19
+mup_bio_fungicide-00090,bio_fungicide,1. Major uses of Bio-Fungicides,"Trichoderma harzianum 2.0% AS (Strain No. IPL/VT/102, Accession No. ITCC 6893)",Trichoderma harzianum,Paddy,-,Nil,,19
+mup_bio_fungicide-00091,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 5.0% Liquid Formulation (Accession no. NAIMCC-F-03034),Trichoderma viride,Rice,Brown spot (Cochliobolus miyabeanus),-,,19
+mup_bio_fungicide-00092,bio_fungicide,1. Major uses of Bio-Fungicides,Trichoderma viride 5.0% Liquid Formulation (Accession no. NAIMCC-F-03034),Trichoderma viride,Pea,Powdery mildew,-,,20

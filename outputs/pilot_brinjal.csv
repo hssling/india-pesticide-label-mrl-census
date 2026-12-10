@@ -1,0 +1,67 @@
+pesticide_key,crop_key,category,mrl_basis,stratum,pclass,banned_category,registered_pesticide,mrl_mg_kg
+afidopyropen,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+broflanilide,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+carbofuran,brinjal,registered_with_mrl,group,field_crop,insecticide,restricted,True,0.1
+carbosulfan,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+chlorantraniliprole,brinjal,registered_with_mrl,crop,field_crop,insecticide,,True,0.6
+chlorfenapyr,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+chlorpyrifos,brinjal,registered_with_mrl,group,field_crop,insecticide,restricted,True,0.2
+cyantraniliprole,brinjal,registered_with_mrl,crop,field_crop,insecticide,,True,0.06
+cyenopyrafen,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+cypermethrin,brinjal,registered_with_mrl,crop,field_crop,insecticide,restricted,True,0.2
+deltamethrin,brinjal,registered_with_mrl,crop,field_crop,insecticide,,True,0.3
+diafenthiuron,brinjal,registered_with_mrl,crop,field_crop,insecticide,,True,1.0
+dimethoate,brinjal,registered_with_mrl,group,field_crop,insecticide,restricted,True,2.0
+dimpropyridaz,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+dinotefuran,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+emamectin benzoate,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+etoxazole,brinjal,registered_with_mrl,crop,field_crop,insecticide,,True,0.2
+fenazaquin,brinjal,registered_with_mrl,crop,field_crop,insecticide,,True,0.01
+fenpropathrin,brinjal,registered_with_mrl,crop,field_crop,insecticide,,True,0.2
+fenvalerate,brinjal,registered_with_mrl,crop,field_crop,insecticide,,True,2.0
+flonicamid,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+flubendiamide,brinjal,registered_with_mrl,crop,field_crop,insecticide,,True,0.1
+diflovidazin,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+fluxametamide,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+hexythiazox,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+isocycloseram,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+lambda-cyhalothrin,brinjal,registered_with_mrl,crop,field_crop,insecticide,,True,0.2
+phosalone,brinjal,registered_with_mrl,group,field_crop,insecticide,,True,1.0
+propargite,brinjal,registered_with_mrl,crop,field_crop,insecticide,,True,2.0
+pyriproxyfen,brinjal,registered_with_mrl,crop,field_crop,insecticide,,True,0.02
+pyridaben,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+spinetoram,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+spinosad,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+spiromesifen,brinjal,registered_with_mrl,crop,field_crop,insecticide,,True,0.5
+thiacloprid,brinjal,registered_with_mrl,crop,field_crop,insecticide,,True,0.7
+thiodicarb,brinjal,registered_with_mrl,crop,field_crop,insecticide,,True,0.05
+thiamethoxam,brinjal,registered_with_mrl,crop,field_crop,insecticide,,True,0.3
+beta-cyfluthrin,brinjal,registered_with_mrl,crop,field_crop,insecticide,,True,0.2
+imidacloprid,brinjal,registered_with_mrl,crop,field_crop,insecticide,,True,0.2
+novaluron,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+clothianidin,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+quinalphos,brinjal,registered_no_mrl,none,field_crop,insecticide,restricted,True,
+lufenuron,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+abamectin,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+bifenthrin,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+profenofos,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+fenpyroximate,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+spirotetramat,brinjal,registered_with_mrl,crop,field_crop,insecticide,,True,1.0
+tetraniliprole,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+tolfenpyrad,brinjal,registered_no_mrl,none,field_crop,insecticide,,True,
+captan,brinjal,registered_with_mrl,group,field_crop,fungicide,,True,15.0
+carbendazim,brinjal,registered_with_mrl,group,field_crop,fungicide,,True,0.5
+zineb,brinjal,registered_no_mrl,none,field_crop,fungicide,,True,
+tebuconazole,brinjal,registered_no_mrl,none,field_crop,fungicide,,True,
+trifloxystrobin,brinjal,registered_no_mrl,none,field_crop,fungicide,,True,
+chlormequat chloride,brinjal,registered_with_mrl,crop,field_crop,pgr,,True,0.1
+gibberellic acid,brinjal,registered_no_mrl,none,field_crop,pgr,,True,
+mepiquat chloride,brinjal,registered_no_mrl,none,field_crop,pgr,,True,
+azadirachtin,brinjal,,none,field_crop,bio_insecticide,,True,
+lecanicillium lecanii,brinjal,,none,field_crop,bio_insecticide,,True,
+metarhizium anisopliae,brinjal,,none,field_crop,bio_insecticide,,True,
+pseudomonas fluorescens,brinjal,,none,field_crop,bio_insecticide,,True,
+trichoderma harzianum,brinjal,,none,field_crop,bio_insecticide,,True,
+trichoderma viride,brinjal,,none,field_crop,bio_insecticide,,True,
+verticillium chlamydosporium,brinjal,,none,field_crop,bio_insecticide,,True,
+paecilomyces lilacinus,brinjal,,none,field_crop,bio_insecticide,,True,

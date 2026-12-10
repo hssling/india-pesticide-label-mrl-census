@@ -659,7 +659,7 @@ Trichlorfon,cib_banned;fssai_mrl,8,parent: Trichlorfon | food Food grains | p37
 Trichloro acetic acid,cib_banned,0,
 Trichoderma harzianum,cib_registered;label_claim:bio_fungicide;label_claim:bio_insecticide,26,Trichoderma harzianum 1.0% WP (Strain No. IIHR-TH-2 Accessions No. ITCC 6888) | crop Tomato | p10
 Trichoderma reesei,label_claim:bio_fungicide,2,Trichoderma reesei 3.0% WP (CSR-T-3 Strain Accession No. NAIMCC-SF-0030) | crop Banana | p10
-Trichoderma viride,cib_registered;label_claim:bio_fungicide;label_claim:bio_insecticide,45,Trichoderma viride 1.5% WP (Strain No. IIHR-TV-5 Accessions No. ITCC 6889) | crop Tomato | p11
+Trichoderma viride,cib_registered;label_claim:bio_fungicide;label_claim:bio_insecticide,46,Trichoderma viride 1.5% WP (Strain No. IIHR-TV-5 Accessions No. ITCC 6889) | crop Tomato | p11
 Tricyclazole,cib_registered;fssai_mrl;label_claim:fungicide,15,Tricyclazole75%WP | crop Paddy (Rice) | p42
 Tridemorph,cib_banned;fssai_mrl,3,parent: Tridemorph | food Wheat | p38
 Trifloxystrobin,cib_registered;fssai_mrl;label_claim:fungicide,54,Fluopyram 21.37% w/w + Trifloxystrobin 21.37% w/w SC | crop Onion | p64

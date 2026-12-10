@@ -107,13 +107,17 @@ def split_commodities(crop_raw: str) -> list[str]:
 def parse_mup(pdf: Path, pclass: str, pages: list[int] | None = None) -> pd.DataFrame:
     n = len(fitz.open(pdf))
     pages = pages or list(range(1, n + 1))
-    wp_x = _wp_centre(pdf, list(range(1, min(n, 6) + 1))) or _wp_centre(pdf, pages)
     out, product, section, crop = [], "", "", ""
     # a product heading may sit on an earlier page than its first use rows: prime the state from up to 3 pages back
     primer = list(range(max(1, pages[0] - 3), pages[0]))
     for pg in primer + pages:
         emit = pg not in primer
-        for cells in _page_rows(pdf, pg):
+        page = _page_rows(pdf, pg)
+        # waiting-period column: the header on this page if printed, else the page's right-most populated column
+        hdr = [(x0 + x1) / 2 for row in page for t, x0, x1 in row if "waiting" in t.lower() and x0 >= 0]
+        right = max((x0 for row in page for t, x0, x1 in row if t and x0 >= 0), default=None)
+        wp_x = hdr[0] if hdr else (right + 5 if right is not None else None)
+        for cells in page:
             filled = [i for i, c in enumerate(cells) if c[0]]
             if not filled:
                 continue
@@ -150,7 +154,7 @@ def parse_mup(pdf: Path, pclass: str, pages: list[int] | None = None) -> pd.Data
                 continue
             if not product:
                 continue
-            wp_cell = next((c for c in cells if wp_x is not None and c[1] <= wp_x <= c[2]), cells[-1])
+            wp_cell = next((c for c in cells if wp_x is not None and c[1] <= wp_x <= c[2]), ("", -1.0, -1.0))
             raw = wp_cell[0]
             pest = next((c[0] for c in cells[1:3] if c[0]), "")
             if not first and not pest and not raw:

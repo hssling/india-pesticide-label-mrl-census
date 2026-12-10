@@ -145,3 +145,15 @@ def test_bracketed_product_heading_is_not_a_wrapped_crop():
 def test_no_claim_without_a_crop():
     r = parse_mup(SRC / "mup_insecticide.pdf", "insecticide", pages=[23, 97, 98, 101])
     assert (r["crop_raw"] != "").all()
+
+
+@need
+def test_waiting_period_column_is_found_on_each_page():
+    # parse a run of pages, as the full extraction does: a header seen on an earlier page must not fix the column
+    run = parse_mup(SRC / "mup_insecticide.pdf", "insecticide", pages=list(range(2, 25)))
+    r = run[run["pdf_page"] == 11]
+    cs = r[r["product_raw"].str.startswith("Carbosulfan 25% EC")].drop_duplicates("crop_raw").set_index("crop_raw")["waiting_period_raw"]
+    assert (cs["Chilli"], cs["Cotton"], cs["Cumin"]) == ("08", "70", "17")
+    r = run[run["pdf_page"] == 24]
+    dm = r[r["product_raw"].str.startswith("Dimethoate 30 % EC")].drop_duplicates("crop_raw").set_index("crop_raw")["waiting_period_raw"]
+    assert dm["Cotton"] == "24" and dm["Brinjal"] == "-"

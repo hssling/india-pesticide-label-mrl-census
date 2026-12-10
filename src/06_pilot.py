@@ -68,6 +68,9 @@ ban = rd(D / "banned_pesticides.csv")
 from lmc.names import mrl_keys  # noqa: E402
 ban = pd.DataFrame([(k_, c_) for n, c_ in zip(ban["name_raw"], ban["category"]) for k_ in mrl_keys(n)],
                    columns=["pesticide_key", "category"])
-cls = classify(pc[pc["crop_key"] == "brinjal"], pm[pm["crop_key"] == "brinjal"], reg, ban)
+bc = pc[pc["crop_key"] == "brinjal"]
+groups = {g for gs in bc["groups"] for g in gs.split(";") if g}
+cls = classify(bc, pm[pm["crop_key"].isin({"brinjal"} | groups)], reg, ban)   # group MRLs can cover brinjal
+cls = cls[cls["crop_key"] == "brinjal"]
 cls.to_csv(O / "pilot_brinjal.csv", index=False)
 print("brinjal pairs by category:", cls.groupby(["category", "mrl_basis"]).size().to_dict())

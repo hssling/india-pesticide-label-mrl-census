@@ -48,9 +48,9 @@ goes to docs/DEVIATIONS.md with its date and whether any result had been seen.
 
 ## 3. Units, universe and strata
 
-- Unit of extraction: one use row of a CIB&RC list (product heading, crop, pest, doses, waiting period); 3,330 rows at
+- Unit of extraction: one use row of a CIB&RC list (product heading, crop, pest, doses, waiting period); 3,331 rows at
   10 Dec 2026 (insecticides 1,431; fungicides 1,061; herbicides 438; plant growth regulators 116; bio-insecticides
-  192; bio-fungicides 92).
+  192; bio-fungicides 93).
 - Unit of analysis: pesticide x crop key pair. Each active of a combination product is a separate claim; a crop cell
   naming several commodities gives one claim per commodity.
 - Pesticide classes: `insecticide`, `fungicide`, `herbicide`, `pgr`, `bio_insecticide`, `bio_fungicide`.
@@ -121,7 +121,13 @@ goes to docs/DEVIATIONS.md with its date and whether any result had been seen.
   page 9 of the FSSAI compendium version II; the counts of rows, products and names reported in this plan; the list of
   pages and rows that motivated parser fixes (tests/test_mup.py).
 - Pilot (Task 8): second read of a seeded sample of brinjal pages (8 of 68 use-list pages, 4 of 14 MRL pages) and the
-  classifier run on brinjal only. Pilot result: PENDING (second-read agents stopped on a usage limit on 10 Dec 2026).
+  classifier run on brinjal only. Pilot result (10 Dec 2026): the two reads agreed on every row both found (313 of 313: 190 MRL rows and 123 use rows);
+  3 rows were found by one read only (a stray header line and two public-health rows outside the census). The pilot
+  found one parser defect, fixed before the freeze with a test pinned to the pages: when no waiting-period header was
+  printed on a page the parser had used a column position carried from an earlier page and read the dilution column
+  (for example '500 - 1000') as the waiting period (insecticide pp 11, 12, 24, 31); the column is now located on each
+  page. Brinjal (classifier on brinjal only): 58 registered food pairs; 27 with an MRL (21 for brinjal, 6 through an
+  FSSAI group); 31 registered without an MRL; 8 biological pairs counted apart.
 
 ## 9. Display items and reporting
 
@@ -136,7 +142,7 @@ goes to docs/DEVIATIONS.md with its date and whether any result had been seen.
 | File | Role | SHA-256 |
 |---|---|---|
 | src/lmc/census.py | category rules | 9fd10c64177b1f3570825f398ee4da00464dfd3a1d363323f2334a88b58b7a3f |
-| src/lmc/mup.py | CIB&RC major-uses parser | 7cf7f291a0ec971a86290f2f34701ab7646eadd52bc9e6f6c09d87532ff15886 |
+| src/lmc/mup.py | CIB&RC major-uses parser | 378f0e9247282ca21c49509020e600bb71f50fbbc1266647d53b3cb2c90252b2 |
 | src/lmc/mrl.py | FSSAI MRL table and as-at rule | 4d922510887ee59dbf25816d630d8ef9f617ce3aa66df4aa5d3b1d55e071850b |
 | src/lmc/lists.py | registered and banned lists | 08f728e3e399fb87a223a8d5fd4a4c8757d8f9c4f3bb30932fbe551db340961a |
 | src/lmc/names.py | map lookups | f6b03770eae12c9130c741a5dccac7aaceb7b734fe83011b6946afdd6777056d |
