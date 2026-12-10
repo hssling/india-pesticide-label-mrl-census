@@ -1,0 +1,35 @@
+{
+ "title": "Registered but unregulated? A census of India's pesticide label claims against its legal residue limits - analysis plan, extraction pipeline and pilot",
+ "upload_type": "software",
+ "version": "0.1.0",
+ "publication_date": "2026-12-10",
+ "access_right": "open",
+ "license": "mit",
+ "creators": [
+  {
+   "name": "Siddalingaiah, H S",
+   "affiliation": "Shridevi Institute of Medical Sciences and Research Hospital, Tumkur, Karnataka, India",
+   "orcid": "0000-0002-4771-8285"
+  }
+ ],
+ "keywords": [
+  "pesticides",
+  "maximum residue limits",
+  "food safety",
+  "regulation",
+  "CIB&RC",
+  "FSSAI",
+  "Codex",
+  "pre-registration",
+  "India"
+ ],
+ "description": "<p>Version 0.1.0: the pre-registered analysis plan (docs/ANALYSIS_PLAN.md v1.0, frozen 10 December 2026) for a census of every pesticide-crop label claim registered by India's Central Insecticides Board and Registration Committee (CIB&RC; 'Major uses of pesticides' lists up to 30.09.2026) against the maximum residue limits of the Food Safety and Standards (Contaminants, Toxins and Residues) Regulations 2011, regulation 2.3.1, as at the same date.</p><p>Contents: the source register (SHA-256 per document); parsers for the CIB&RC lists and the FSSAI MRL table with tests pinned to the source pages; the frozen pesticide and crop name maps; the frozen pair classifier; the two-read extraction harness and its pilot (one crop). No census count other than the pilot crop had been computed when this version was deposited. Later changes are logged in docs/DEVIATIONS.md.</p><p>Code: MIT licence; derived data: CC BY 4.0. Source documents are not redistributed.</p>",
+ "related_identifiers": [
+  {
+   "identifier": "https://github.com/hssling/india-pesticide-label-mrl-census/tree/v0.1.0",
+   "relation": "isSupplementTo",
+   "resource_type": "software",
+   "scheme": "url"
+  }
+ ]
+}

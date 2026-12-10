@@ -2,7 +2,8 @@ cff-version: 1.2.0
 message: "If you use this code, its outputs or its analysis plan, please cite it as below."
 title: "Registered but unregulated? A census of India's pesticide label claims against its legal residue limits"
 type: software
-version: "0.0.0"
+version: "0.1.0"
+date-released: "2026-12-10"
 authors:
   - family-names: "Siddalingaiah"
     given-names: "H S"
