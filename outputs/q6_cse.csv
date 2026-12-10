@@ -1,0 +1,107 @@
+pesticide,pesticide_key,crop_raw,crop_key,status_now
+Mancozeb,mancozeb,Onions,onion,now_mrl
+Mancozeb,mancozeb,Ginger,ginger,not_registered_now
+Mancozeb,mancozeb,Sugarbeat,sugar beet,not_registered_now
+Mancozeb,mancozeb,Cauliflower,cauliflower,now_mrl
+Mancozeb,mancozeb,Cumin,cumin,now_mrl
+Mancozeb,mancozeb,Tobacco,tobacco,not_registered_now
+Mancozeb,mancozeb,Mustard,mustard,now_mrl
+Mancozeb,mancozeb,Black pepper,black pepper,now_mrl
+Mancozeb,mancozeb,Cucumber,cucumber,now_mrl
+Methyl Parathion,parathion-methyl,Paddy,rice,not_registered_now
+Methyl Parathion,parathion-methyl,Cotton,cottonseed,not_registered_now
+Methyl Parathion,parathion-methyl,Black gram,black gram,not_registered_now
+Methyl Parathion,parathion-methyl,Green gram,green gram,not_registered_now
+Methyl Parathion,parathion-methyl,Soybean,soybean,not_registered_now
+Methyl Parathion,parathion-methyl,Mustard,mustard,not_registered_now
+Methyl Parathion,parathion-methyl,Groundnut,groundnut,not_registered_now
+Cypermethrin,cypermethrin,Sugarcane,sugarcane,still_no_mrl
+Cypermethrin,cypermethrin,Rice,rice,now_mrl
+Carbendazim,carbendazim,Tapioca,cassava,now_mrl
+Carbendazim,carbendazim,Jute,jute,not_registered_now
+Carbendazim,carbendazim,Walnut,walnut,now_mrl
+Carbendazim,carbendazim,Rose,ornamental,not_registered_now
+Monocrotophos,monocrotophos,Sugarcane,sugarcane,not_registered_now
+Monocrotophos,monocrotophos,Castor,castor,not_registered_now
+Monocrotophos,monocrotophos,Mustard,mustard,not_registered_now
+Monocrotophos,monocrotophos,Cardamom,cardamom,not_registered_now
+Malathion,malathion,Soybean,soybean,not_registered_now
+Malathion,malathion,Castor,castor,not_registered_now
+Malathion,malathion,Cotton,cottonseed,not_registered_now
+Malathion,malathion,Mustard,mustard,not_registered_now
+Malathion,malathion,Sunflower,sunflower,not_registered_now
+Quinalphos,quinalphos,Sugarcane,sugarcane,not_registered_now
+Quinalphos,quinalphos,Sorghum,sorghum,not_registered_now
+Quinalphos,quinalphos,Okra,okra,still_no_mrl
+Quinalphos,quinalphos,Cotton,cottonseed,now_mrl
+Quinalphos,quinalphos,Brinjal,brinjal,still_no_mrl
+Quinalphos,quinalphos,Tomato,tomato,still_no_mrl
+Quinalphos,quinalphos,Tur,pigeon pea,now_mrl
+Quinalphos,quinalphos,Groundnut,groundnut,still_no_mrl
+Quinalphos,quinalphos,Wheat,wheat,still_no_mrl
+Quinalphos,quinalphos,Bengal gram,chickpea,now_mrl
+Quinalphos,quinalphos,Black gram,black gram,still_no_mrl
+Quinalphos,quinalphos,Red gram,pigeon pea,now_mrl
+Quinalphos,quinalphos,French bean,french bean,still_no_mrl
+Quinalphos,quinalphos,Soybean,soybean,now_mrl
+Quinalphos,quinalphos,Jute,jute,not_registered_now
+Quinalphos,quinalphos,Mustard,mustard,still_no_mrl
+Quinalphos,quinalphos,Sesamum,sesame,still_no_mrl
+Quinalphos,quinalphos,Cabbage,cabbage,not_registered_now
+Quinalphos,quinalphos,Cauliflower,cauliflower,now_mrl
+Quinalphos,quinalphos,Onion,onion,not_registered_now
+Quinalphos,quinalphos,Apple,apple,still_no_mrl
+Quinalphos,quinalphos,Banana,banana,still_no_mrl
+Quinalphos,quinalphos,Citrus fruits,group:citrus,now_mrl
+Quinalphos,quinalphos,Mango,mango,not_registered_now
+Quinalphos,quinalphos,Pomegranate,pomegranate,still_no_mrl
+Quinalphos,quinalphos,Coffee,coffee,not_registered_now
+Quinalphos,quinalphos,Gram,chickpea,now_mrl
+Quinalphos,quinalphos,Safflower,safflower,still_no_mrl
+Acephate,acephate,Rice,rice,now_mrl
+Triazophos,triazophos,Brinjal,brinjal,not_registered_now
+"2,4 – D","2,4-d",Sugarcane,sugarcane,now_mrl
+Captan,captan,Rose,ornamental,not_registered_now
+Captan,captan,Paddy,rice,now_mrl
+Captan,captan,Tobacco,tobacco,not_registered_now
+Zineb,zineb,Tobacco,tobacco,not_registered_now
+Zineb,zineb,Onion,onion,still_no_mrl
+Zineb,zineb,Brinjal,brinjal,still_no_mrl
+Zineb,zineb,Cauliflower,cauliflower,still_no_mrl
+Zineb,zineb,Cumin,cumin,still_no_mrl
+Paraquat Dichloride,paraquat,Tea,tea,now_mrl
+Paraquat Dichloride,paraquat,Rubber,rubber,not_registered_now
+Paraquat Dichloride,paraquat,Aquatic weeds,aquatic weeds,not_registered_now
+Dichlorvos,dichlorvos,Soybean,soybean,not_registered_now
+Dichlorvos,dichlorvos,Sugarcane,sugarcane,not_registered_now
+Dichlorvos,dichlorvos,Castor,castor,not_registered_now
+Dichlorvos,dichlorvos,Groundnut,groundnut,not_registered_now
+Dichlorvos,dichlorvos,Mustard,mustard,not_registered_now
+Dichlorvos,dichlorvos,Sunflower,sunflower,not_registered_now
+Dichlorvos,dichlorvos,Cashew,cashew,not_registered_now
+Dimethoate,dimethoate,Bajra,pearl millet,still_no_mrl
+Dimethoate,dimethoate,Maize,maize,still_no_mrl
+Dimethoate,dimethoate,Sorghum,sorghum,still_no_mrl
+Dimethoate,dimethoate,Red gram,pigeon pea,not_registered_now
+Dimethoate,dimethoate,Cotton,cottonseed,still_no_mrl
+Dimethoate,dimethoate,Castor,castor,not_registered_now
+Dimethoate,dimethoate,Groundnut,groundnut,not_registered_now
+Dimethoate,dimethoate,Mustard,mustard,now_mrl
+Dimethoate,dimethoate,Safflower,safflower,still_no_mrl
+Dimethoate,dimethoate,Rose,ornamental,not_registered_now
+Chlorpyrifos,chlorpyrifos,Sugarcane,sugarcane,still_no_mrl
+Chlorpyrifos,chlorpyrifos,Groundnut,groundnut,still_no_mrl
+Chlorpyrifos,chlorpyrifos,Mustard,mustard,still_no_mrl
+Phosalone,phosalone,Barley,barley,still_no_mrl
+Phosalone,phosalone,Paddy,rice,not_registered_now
+Phosalone,phosalone,Sorghum,sorghum,still_no_mrl
+Phosalone,phosalone,Cotton,cottonseed,not_registered_now
+Phosalone,phosalone,Jute,jute,not_registered_now
+Phosalone,phosalone,Groundnut,groundnut,not_registered_now
+Phosalone,phosalone,Tea,tea,still_no_mrl
+Phosalone,phosalone,Mustard,mustard,not_registered_now
+Carbofuran,carbofuran,Jute,jute,not_registered_now
+Carbofuran,carbofuran,Sugarcane,sugarcane,now_mrl
+Carbofuran,carbofuran,Cotton,cottonseed,not_registered_now
+Carbofuran,carbofuran,Tea,tea,still_no_mrl
+Carbofuran,carbofuran,Sweet pepper,capsicum,not_registered_now
