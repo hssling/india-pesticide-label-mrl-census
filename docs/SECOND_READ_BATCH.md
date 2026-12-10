@@ -1,6 +1,9 @@
 # Second read (one page per call; model claude-opus-5-5)
 
 Repository root: `D:/AI Book and Content Writer/One_Health_Nutrition_AMR_Manuscript/nexus_studies/code/india-pesticide-label-mrl-census`
+Phase 2 (full read): use `outputs/second_read_manifest_full.csv` in step 1 instead of the pilot manifest; you may be
+given several row numbers: read them one at a time, one page image per Read call, writing each page's CSV before
+opening the next image.
 
 1. Open `outputs/second_read_manifest.csv` and take ONLY the row number you were given (row 1 = first data row after
    the header). It names `source_id`, `pdf_page`, `layout` (`uses` or `mrl`) and `image`.
