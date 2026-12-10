@@ -1,0 +1,114 @@
+level,key,registered_food,with_mrl,no_mrl,pct_no_mrl,with_mrl_group_basis,biological,mrl_not_registered
+overall,all,1690,774,916,54.2,110,108,136
+stratum,field_crop,1674,772,902,53.9,110,108,136
+stratum,stored_product,16,2,14,87.5,0,0,0
+pclass,bio_fungicide,0,0,0,,0,47,0
+pclass,bio_insecticide,0,0,0,,0,74,0
+pclass,fungicide,719,312,407,56.6,53,0,0
+pclass,herbicide,239,123,116,48.5,8,0,0
+pclass,insecticide,699,343,356,50.9,50,1,0
+pclass,pgr,77,26,51,66.2,0,0,0
+crop,rice,157,89,68,43.3,9,10,8
+crop,cottonseed,111,62,49,44.1,0,8,5
+crop,chilli,103,54,49,47.6,4,6,14
+crop,tomato,93,34,59,63.4,3,12,3
+crop,grape,89,45,44,49.4,3,2,4
+crop,soybean,83,35,48,57.8,1,1,5
+crop,wheat,64,39,25,39.1,2,2,14
+crop,potato,69,30,39,56.5,3,1,9
+crop,groundnut,64,21,43,67.2,2,2,5
+crop,brinjal,58,27,31,53.4,6,8,0
+crop,maize,61,24,37,60.7,7,2,3
+crop,tea,54,29,25,46.3,0,2,4
+crop,okra,48,22,26,54.2,3,9,2
+crop,apple,55,28,27,49.1,7,0,3
+crop,cabbage,36,23,13,36.1,4,6,1
+crop,sugarcane,41,16,25,61.0,0,0,1
+crop,cucumber,34,8,26,76.5,0,3,3
+crop,mango,36,17,19,52.8,1,0,3
+crop,onion,37,14,23,62.2,1,1,1
+crop,chickpea,28,11,17,60.7,4,7,0
+crop,black gram,33,15,18,54.5,2,1,1
+crop,pigeon pea,26,13,13,50.0,1,4,2
+crop,group:citrus,25,11,14,56.0,5,1,3
+crop,pomegranate,26,8,18,69.2,2,0,0
+crop,banana,19,7,12,63.2,2,3,2
+crop,cumin,23,8,15,65.2,0,1,0
+crop,cauliflower,15,7,8,53.3,2,4,1
+crop,mustard,15,7,8,53.3,1,0,2
+crop,green gram,15,3,12,80.0,1,1,1
+crop,sorghum,15,8,7,46.7,7,0,1
+crop,coffee,12,3,9,75.0,0,0,4
+crop,pea,9,4,5,55.6,3,1,2
+crop,cardamom,7,2,5,71.4,0,1,3
+crop,sunflower,6,3,3,50.0,1,1,1
+crop,watermelon,7,1,6,85.7,0,0,0
+crop,cherry,4,2,2,50.0,0,0,3
+crop,gherkin,6,5,1,16.7,0,0,0
+crop,coconut,4,0,4,100.0,0,1,1
+crop,bean,6,2,4,66.7,2,0,0
+crop,pearl millet,6,3,3,50.0,2,0,0
+crop,cluster bean,5,1,4,80.0,1,0,0
+crop,carrot,0,0,0,,0,4,1
+crop,black pepper,4,2,2,50.0,0,0,1
+crop,bitter gourd,5,1,4,80.0,0,0,0
+crop,barley,5,3,2,40.0,3,0,0
+crop,safflower,4,2,2,50.0,1,0,1
+crop,sugar beet,2,1,1,50.0,0,0,3
+crop,group:food grains,5,1,4,80.0,0,0,0
+crop,mandarin,3,3,0,0.0,3,0,1
+crop,peach,3,1,2,66.7,1,0,1
+crop,sesame,3,0,3,100.0,0,0,1
+crop,cowpea,2,1,1,50.0,1,1,0
+crop,guava,2,2,0,0.0,2,0,1
+crop,papaya,1,1,0,0.0,0,1,1
+crop,pineapple,2,2,0,0.0,0,0,1
+crop,turmeric,2,0,2,100.0,0,0,1
+crop,acid lime,2,2,0,0.0,0,1,0
+crop,plum,1,0,1,100.0,0,0,1
+crop,pear,1,0,1,100.0,0,0,1
+crop,group:spices,2,0,2,100.0,0,0,0
+crop,bottle gourd,2,2,0,0.0,0,0,0
+crop,ber,2,2,0,0.0,2,0,0
+crop,areca nut,0,0,0,,0,0,2
+crop,cashew,2,0,2,100.0,0,0,0
+crop,ginger,2,0,2,100.0,0,0,0
+crop,group:nuts,2,0,2,100.0,0,0,0
+crop,group:dry fruits,2,0,2,100.0,0,0,0
+crop,cucurbits,2,1,1,50.0,1,0,0
+crop,garlic,2,0,2,100.0,0,0,0
+crop,french bean,2,1,1,50.0,1,0,0
+crop,group:oil seeds,2,0,2,100.0,0,0,0
+crop,kidney bean,2,0,2,100.0,0,0,0
+crop,mint,2,1,1,50.0,0,0,0
+crop,cassava,1,1,0,0.0,1,0,0
+crop,capsicum,1,0,1,100.0,0,0,0
+crop,betel leaf,1,0,1,100.0,0,0,0
+crop,group:leafy vegetables,0,0,0,,0,0,1
+crop,finger millet,1,1,0,0.0,1,0,0
+crop,coriander,1,0,1,100.0,0,0,0
+crop,grapefruit,1,0,1,100.0,0,0,0
+crop,group:processed food,1,0,1,100.0,0,0,0
+crop,melon,0,0,0,,0,0,1
+crop,group:vegetables,1,0,1,100.0,0,0,0
+crop,ridge gourd,1,0,1,100.0,0,0,0
+crop,poppy,1,0,1,100.0,0,0,0
+crop,squash,0,0,0,,0,0,1
+crop,strawberry,0,0,0,,0,0,1
+crop,sweet orange,1,1,0,0.0,0,0,0
+crop,walnut,1,1,0,0.0,1,0,0
+fssai_group,group:citrus,6,6,0,0.0,3,1,1
+fssai_group,group:dry fruits,3,1,2,66.7,1,0,0
+fssai_group,group:food grains,429,215,214,49.9,43,29,32
+fssai_group,group:food grains except rice,272,126,146,53.7,34,19,24
+fssai_group,group:fruits,280,133,147,52.5,28,8,27
+fssai_group,group:fruits and vegetables,817,371,446,54.6,64,64,64
+fssai_group,group:nuts,3,1,2,66.7,1,0,2
+fssai_group,group:oil seeds,286,130,156,54.5,6,12,20
+fssai_group,group:oil seeds except groundnut,222,109,113,50.9,4,10,15
+fssai_group,group:other food grains,429,215,214,49.9,43,29,32
+fssai_group,group:other fruits,280,133,147,52.5,28,8,27
+fssai_group,group:other vegetables,537,238,299,55.7,36,56,37
+fssai_group,group:pome fruit,56,28,28,50.0,7,0,4
+fssai_group,group:spices,38,12,26,68.4,0,2,5
+fssai_group,group:vegetables,537,238,299,55.7,36,56,37
