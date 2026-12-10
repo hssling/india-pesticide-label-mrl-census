@@ -1,0 +1,84 @@
+crop_key,crop,group,registered_no_mrl,n
+rice,80,9,67,156
+cottonseed,62,0,49,111
+chilli,50,4,49,103
+tomato,31,3,59,93
+grape,42,3,44,89
+soybean,34,1,48,83
+potato,27,3,39,69
+groundnut,19,2,43,64
+wheat,37,2,25,64
+maize,17,7,37,61
+brinjal,21,6,31,58
+apple,21,7,27,55
+tea,29,0,25,54
+okra,19,3,26,48
+sugarcane,16,0,25,41
+onion,13,1,23,37
+mango,16,1,19,36
+cabbage,19,4,13,36
+cucumber,8,0,26,34
+black gram,13,2,18,33
+chickpea,7,4,17,28
+pomegranate,6,2,18,26
+pigeon pea,12,1,13,26
+group:citrus,6,5,14,25
+cumin,8,0,15,23
+banana,5,2,12,19
+green gram,2,1,12,15
+sorghum,1,7,7,15
+cauliflower,5,2,8,15
+mustard,6,1,8,15
+coffee,3,0,9,12
+pea,1,3,5,9
+cardamom,2,0,5,7
+watermelon,1,0,6,7
+bean,0,2,4,6
+pearl millet,1,2,3,6
+sunflower,2,1,3,6
+gherkin,5,0,1,6
+bitter gourd,1,0,4,5
+group:food grains,1,0,4,5
+barley,0,3,2,5
+cluster bean,0,1,4,5
+safflower,1,1,2,4
+cherry,2,0,2,4
+coconut,0,0,4,4
+black pepper,2,0,2,4
+mandarin,0,3,0,3
+peach,0,1,2,3
+sesame,0,0,3,3
+acid lime,2,0,0,2
+ber,0,2,0,2
+turmeric,0,0,2,2
+pineapple,2,0,0,2
+mint,1,0,1,2
+cashew,0,0,2,2
+bottle gourd,2,0,0,2
+group:oil seeds,0,0,2,2
+group:spices,0,0,2,2
+guava,0,2,0,2
+group:dry fruits,0,0,2,2
+cowpea,0,1,1,2
+garlic,0,0,2,2
+cucurbits,0,1,1,2
+ginger,0,0,2,2
+french bean,0,1,1,2
+group:nuts,0,0,2,2
+kidney bean,0,0,2,2
+sugar beet,1,0,1,2
+cassava,0,1,0,1
+betel leaf,0,0,1,1
+capsicum,0,0,1,1
+coriander,0,0,1,1
+group:vegetables,0,0,1,1
+grapefruit,0,0,1,1
+finger millet,0,1,0,1
+group:processed food,0,0,1,1
+plum,0,0,1,1
+pear,0,0,1,1
+papaya,1,0,0,1
+poppy,0,0,1,1
+ridge gourd,0,0,1,1
+sweet orange,1,0,0,1
+walnut,0,1,0,1

@@ -82,3 +82,14 @@ def test_q7_spice_without_codex_gets_0_1():
     assert out.loc[("a", "cumin"), "applicable_limit"] == "0.1"
     assert out.loc[("b", "cumin"), "rule"] == "spice_order_not_applicable_no_fssai_mrl"
     assert out.loc[("c", "okra"), "applicable_limit"] == "0.01"
+
+
+def test_table1_totals_match_census(primary):
+    from lmc.analyses import summarise, table1
+    s1 = run_census("S1_crop_specific")
+    q4 = pd.DataFrame({"pesticide_key": [], "crop_key": [], "cxl_level": []})
+    t = table1(primary, s1, q4).set_index("row")
+    o = summarise(primary).query("level == 'overall'").iloc[0]
+    assert t.loc["All registered food uses", "registered"] == o.registered_food
+    assert t.loc["All registered food uses", "no_mrl"] == o.no_mrl
+    assert t.loc[["Field crops", "Stored products"], "registered"].sum() == o.registered_food

@@ -187,3 +187,31 @@ def q7_defaults(pairs: pd.DataFrame, q4: pd.DataFrame) -> pd.DataFrame:
         out.append({"pesticide_key": k[0], "crop_key": k[1], "spice": r["crop_key"] in SPICES, "rule": rule,
                     "applicable_limit": lim})
     return pd.DataFrame(out, columns=["pesticide_key", "crop_key", "spice", "rule", "applicable_limit"])
+
+
+# ---- display items ------------------------------------------------------------------------------------------------
+def table1(pairs: pd.DataFrame, s1: pd.DataFrame, q4: pd.DataFrame) -> pd.DataFrame:
+    """Table 1: registered food pairs with and without an MRL, overall, by stratum and by pesticide class; S1 (group
+    MRLs not counted) and Codex coverage of the pairs without an MRL."""
+    s1k = s1.set_index(["pesticide_key", "crop_key"])["category"]
+    cx = {(p, c) for p, c, lv in zip(q4["pesticide_key"], q4["crop_key"], q4["cxl_level"])
+          if lv in ("commodity", "subgroup", "group")}
+
+    def row(name, p):
+        lab = _label(p)
+        reg = p[lab.isin(["registered_with_mrl", "registered_no_mrl"])]
+        w, n = int((_label(reg) == "registered_with_mrl").sum()), int((_label(reg) == "registered_no_mrl").sum())
+        keys = list(zip(reg["pesticide_key"], reg["crop_key"]))
+        n_s1 = sum(1 for k in keys if s1k.get(k, "") == "registered_no_mrl")
+        gap = [k for k, lb in zip(keys, _label(reg)) if lb == "registered_no_mrl"]
+        return {"row": name, "registered": w + n, "with_mrl": w, "via_group": int((reg["mrl_basis"] == "group").sum()),
+                "no_mrl": n, "pct_no_mrl": round(100 * n / (w + n), 1) if w + n else None, "no_mrl_s1": n_s1,
+                "pct_no_mrl_s1": round(100 * n_s1 / (w + n), 1) if w + n else None,
+                "no_mrl_with_cxl": sum(1 for k in gap if k in cx), "biological": int((lab == "biological").sum())}
+    rows = [row("All registered food uses", pairs),
+            row("Field crops", pairs[pairs.stratum == "field_crop"]),
+            row("Stored products", pairs[pairs.stratum == "stored_product"])]
+    for c, lab in (("insecticide", "Insecticides"), ("fungicide", "Fungicides"), ("herbicide", "Herbicides"),
+                   ("pgr", "Plant growth regulators")):
+        rows.append(row(lab, pairs[pairs["pclass"].str.split(";").map(lambda x: c in x)]))
+    return pd.DataFrame(rows)
