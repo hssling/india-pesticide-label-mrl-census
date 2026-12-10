@@ -26,13 +26,16 @@ goes to docs/DEVIATIONS.md with its date and whether any result had been seen.
   crop by crop, the crops registered without an MRL then (as printed in its Table 2 series) and now.
 - **Q7 Default limits.** The `registered_no_mrl` pairs that fall under the 0.01 mg/kg default (note to regulation
   2.3.1: "Tolerance limit of 0.01 mg/kg shall apply in cases of pesticides for which MRL have not been fixed"), and
-  registered uses on spices and culinary herbs set against the April 2024 order (default 0.1 mg/kg), described as the
-  order states it.
+  registered uses on spices and culinary herbs set against the FSSAI order of 8 April 2024, which states that MRLs are
+  fixed from field-trial data received through CIB&RC; that a pesticide registered with CIB&RC with MRLs for foods
+  other than spices takes the Codex MRL for spices, or 0.1 mg/kg where Codex specifies none; and that a pesticide not
+  registered with CIB&RC takes 0.1 mg/kg. For each registered spice pair without an FSSAI MRL, the applicable limit
+  under the order (Codex MRL or 0.1 mg/kg) is reported.
 
 ## 2. Sources and census date
 
 - Source register: data/source_register.csv (address, access date, SHA-256 of every archived file; 20 documents,
-  17 archived at 10 Dec 2026; 3 author downloads listed in docs/AUTHOR_DOWNLOADS.md).
+  all 20 archived at 10 Dec 2026).
 - Census date **2026-09-30**: the official CIB&RC "Major uses of pesticides" lists on ppqs.gov.in for insecticides,
   fungicides, herbicides, plant growth regulators, bio-insecticides and bio-fungicides are all "UPTO/as on
   30.09.2026". Registered-pesticide list as on 31.03.2026 (371 names; the printed numbering 1-372 skips 277);
@@ -44,7 +47,7 @@ goes to docs/DEVIATIONS.md with its date and whether any result had been seen.
   tea draft are drafts and are never applied (data/mrl_amendments.csv). The table is rebuilt as at 2026-09-30 and,
   as sensitivity `S2_freeze_snapshot`, as at the freeze date.
 - Context documents: CSE 2013 report and NAAS Policy Paper 136 (archived); FSSAI direction of 27.04.2023 on MRLs of
-  pesticides in tea (Section 16(5)) and the 08.04.2024 order on spices and culinary herbs (author downloads).
+  pesticides in tea (Section 16(5)) and the 08.04.2024 order on spices and culinary herbs (author copies, both scans).
 
 ## 3. Units, universe and strata
 
@@ -100,8 +103,8 @@ goes to docs/DEVIATIONS.md with its date and whether any result had been seen.
   without MRLs, per pesticide) and set beside the same counts today.
 - Q7: counts of `registered_no_mrl` pairs on spices and culinary herbs and elsewhere, with the order quoted verbatim.
 - Sensitivity analyses: `S1_crop_specific` (group MRLs do not count as coverage); `S2_freeze_snapshot` (MRL table as at
-  the freeze date); `S3_directions` (MRLs operationalised by the 2023 tea direction count as MRLs, if the direction is
-  obtained); `S4_garbled` (garbled names mapped to the builder's reading); `S5_no_stored` (stored-product claims
+  the freeze date); `S3_directions` (the five tea MRLs operationalised by the direction of 27 April 2023 under Section 16(5),
+  data/directions_mrl.csv, count as MRLs); `S4_garbled` (garbled names mapped to the builder's reading); `S5_no_stored` (stored-product claims
   excluded).
 - Optional add-on (MPRNL): included only if national pesticide-residue monitoring results by pesticide and commodity
   for at least one recent year are publicly available by 17 December 2026; otherwise the paper says it was not
