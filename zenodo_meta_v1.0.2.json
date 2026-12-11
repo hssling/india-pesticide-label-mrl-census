@@ -1,0 +1,41 @@
+{
+ "title": "Registered but unregulated? A census of India's pesticide label claims against its legal residue limits - code, data and results",
+ "upload_type": "software",
+ "version": "1.0.2",
+ "publication_date": "2026-12-11",
+ "access_right": "open",
+ "license": "mit",
+ "creators": [
+  {
+   "name": "Siddalingaiah, H S",
+   "affiliation": "Shridevi Institute of Medical Sciences and Research Hospital, Tumkur, Karnataka, India",
+   "orcid": "0000-0002-4771-8285"
+  }
+ ],
+ "keywords": [
+  "pesticides",
+  "maximum residue limits",
+  "food safety",
+  "regulation",
+  "CIB&RC",
+  "FSSAI",
+  "Codex",
+  "pre-registration",
+  "India"
+ ],
+ "description": "<p>Version 1.0.2 corrects the Codex comparison for chilli: dried-chilli limits, set for a processed food, had been matched to the chilli crop. Fresh chilli-pepper limits are now used (DEV-9). Pairs with a Codex limit 327 to 326; above the 0.01 mg/kg default 286 of 327 to 285 of 326; interquartile range 0.05-0.85 to 0.05-0.70; median 0.3 unchanged. No census count changes.</p><p>Version 1.0.1 (adds DEV-8 after an independent pre-submission review: residue definitions shared between actives flagged, the fumigant proviso of regulation 2.3.1(2) reported, Codex limits compared with the 0.01 mg/kg default, registered antibiotic uses described; pre-submission source re-check; Figure 1 label). Version 1.0.0: the complete census of every pesticide-crop use registered by India's Central Insecticides Board and Registration Committee (CIB&amp;RC 'Major uses of pesticides', as on 30.09.2026) against the maximum residue limits (MRLs) of FSSAI regulation 2.3.1 in force on the same date, with Codex coverage of the gap, waiting periods, change since the Centre for Science and Environment's 2013 review, and the default limits that apply.</p><p>Contents: source register (SHA-256 per document); extraction code with tests pinned to the source pages; frozen name maps and classifier; corrections and third-read decisions from an independent second read of every page and a 300-row author check (297 matched); pair-level census and all outputs; deviations log (DEV-1 to DEV-9). The analysis plan was pre-registered as version 0.1.0 (doi 10.5281/zenodo.25036275).</p><p>Code: MIT licence; derived data: CC BY 4.0. Source documents are not redistributed.</p>",
+ "related_identifiers": [
+  {
+   "identifier": "https://github.com/hssling/india-pesticide-label-mrl-census/tree/v1.0.2",
+   "relation": "isSupplementTo",
+   "resource_type": "software",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.5281/zenodo.25044776",
+   "relation": "isNewVersionOf",
+   "resource_type": "software",
+   "scheme": "doi"
+  }
+ ]
+}

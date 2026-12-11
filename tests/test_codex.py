@@ -70,3 +70,13 @@ def test_crop_without_codex_mapping_is_not_looked_up():
                          "note": [""]})
     pmap = pd.DataFrame({"pesticide_key": ["fluopyram"], "codex_name": ["Fluopyram (243)"]})
     assert codex_match(gap, cxl, cmap, pmap).iloc[0]["cxl_level"] == "not_looked_up"
+
+
+def test_chilli_is_not_matched_to_a_dried_chilli_limit():
+    """The registered use is on the chilli crop; a dried-pepper limit is set for a processed food and is far higher."""
+    from lmc import REPO_ROOT
+    q4 = pd.read_csv(REPO_ROOT / "outputs" / "q4_codex.csv", dtype=str, keep_default_na=False)
+    chilli = q4[q4["crop_key"] == "chilli"]
+    assert len(chilli) and not chilli["cxl_commodity"].str.contains("dried", case=False).any()
+    cmap = pd.read_csv(REPO_ROOT / "data" / "codex_crop_map.csv", dtype=str, keep_default_na=False)
+    assert not cmap[cmap["crop_key"] == "chilli"]["codex_commodity"].str.contains("dried", case=False).any()

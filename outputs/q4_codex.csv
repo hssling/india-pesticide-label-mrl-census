@@ -1,7 +1,7 @@
 pesticide_key,crop_key,codex_name,cxl_level,cxl_mrl,cxl_commodity
 abamectin,apple,Abamectin (177),group,0.01,Pome fruits (group)
 abamectin,tomato,Abamectin (177),commodity,0.05,Tomato
-acephate,chilli,Acephate (95),commodity,50.0,"Peppers chili, dried"
+acephate,chilli,Acephate (95),none,,
 acephate,cardamom,Acephate (95),group,0.2,Spices
 acetamiprid,tea,Acetamiprid (246),none,,
 acetamiprid,soybean,Acetamiprid (246),commodity,0.01,Soya bean (dry)
@@ -93,7 +93,7 @@ dimpropyridaz,tomato,,none,,
 dimpropyridaz,chilli,,none,,
 dinotefuran,brinjal,Dinotefuran (255),group,0.5,"Fruiting vegetables, other than cucurbits (group)"
 emamectin benzoate,cabbage,Emamectin benzoate (247),none,,
-emamectin benzoate,chilli,Emamectin benzoate (247),commodity,0.2,"Peppers chili, dried"
+emamectin benzoate,chilli,Emamectin benzoate (247),group,0.02,"Fruiting vegetables, other than cucurbits (group)"
 emamectin benzoate,brinjal,Emamectin benzoate (247),group,0.02,"Fruiting vegetables, other than cucurbits (group)"
 emamectin benzoate,pigeon pea,Emamectin benzoate (247),none,,
 emamectin benzoate,chickpea,Emamectin benzoate (247),none,,
@@ -245,7 +245,7 @@ thiamethoxam,sunflower,Thiamethoxam (245),group,0.02,Oilseeds and oilfruits (gro
 thiamethoxam,grape,Thiamethoxam (245),group,0.5,Berries and other small fruits
 tolfenpyrad,cottonseed,Tolfenpyrad (269),none,,
 tolfenpyrad,cumin,Tolfenpyrad (269),none,,
-tolfenpyrad,chilli,Tolfenpyrad (269),commodity,5.0,"Peppers chili, dried"
+tolfenpyrad,chilli,Tolfenpyrad (269),subgroup,0.5,Peppers (subgroup)
 tolfenpyrad,mango,Tolfenpyrad (269),none,,
 tolfenpyrad,onion,Tolfenpyrad (269),subgroup,0.09,Bulb onions (subgroup)
 tolfenpyrad,pomegranate,Tolfenpyrad (269),none,,
@@ -258,7 +258,7 @@ acetamiprid,tomato,Acetamiprid (246),group,0.2,"Fruiting vegetables, other than 
 acetamiprid,maize,Acetamiprid (246),none,,
 azoxystrobin,okra,Azoxystrobin (229),group,3.0,"Fruiting vegetables, other than cucurbits (group)"
 tebuconazole,okra,Tebuconazole (189),none,,
-beta-cyfluthrin,chilli,Cyfluthrin/beta-cyfluthrin (157),commodity,1.0,"Peppers chili, dried"
+beta-cyfluthrin,chilli,Cyfluthrin/beta-cyfluthrin (157),subgroup,0.2,Peppers (subgroup)
 beta-cyfluthrin,cucumber,Cyfluthrin/beta-cyfluthrin (157),none,,
 beta-cyfluthrin,wheat,Cyfluthrin/beta-cyfluthrin (157),none,,
 beta-cyfluthrin,cashew,Cyfluthrin/beta-cyfluthrin (157),none,,
@@ -283,8 +283,8 @@ lufenuron,rice,Lufenuron (286),none,,
 lufenuron,tomato,Lufenuron (286),commodity,0.4,Tomato
 lufenuron,maize,Lufenuron (286),commodity,0.01,Maize
 quinalphos,brinjal,,none,,
-bifenthrin,chilli,Bifenthrin (178),commodity,4.0,"Peppers chili, dried"
-dinotefuran,chilli,Dinotefuran (255),commodity,5.0,"Peppers chili, dried"
+bifenthrin,chilli,Bifenthrin (178),subgroup,0.4,Peppers (subgroup)
+dinotefuran,chilli,Dinotefuran (255),group,0.5,"Fruiting vegetables, other than cucurbits (group)"
 emamectin benzoate,cauliflower,Emamectin benzoate (247),subgroup,0.007,Flowerhead brassicas (subgroup)
 lufenuron,tea,Lufenuron (286),none,,
 lufenuron,brinjal,Lufenuron (286),none,,
@@ -309,10 +309,10 @@ abamectin,okra,Abamectin (177),none,,
 bifenthrin,brinjal,Bifenthrin (178),subgroup,0.4,Eggplants (subgroup)
 carboxin,wheat,,none,,
 hexaconazole,wheat,,none,,
-clothianidin,chilli,Clothianidin (238),commodity,0.5,"Peppers chili, dried"
+clothianidin,chilli,Clothianidin (238),group,0.05,"Fruiting vegetables, other than cucurbits (group)"
 lufenuron,soybean,Lufenuron (286),commodity,0.01,Soya bean (dry)
 methoxyfenozide,chickpea,Methoxyfenozide (209),none,,
-methoxyfenozide,chilli,Methoxyfenozide (209),commodity,20.0,"Peppers chili, dried"
+methoxyfenozide,chilli,Methoxyfenozide (209),subgroup,2.0,Peppers (subgroup)
 methoxyfenozide,rice,Methoxyfenozide (209),none,,
 novaluron,pigeon pea,Novaluron (217),none,,
 novaluron,rice,Novaluron (217),commodity,5.0,Rice
@@ -347,7 +347,7 @@ spiropidion,cottonseed,Spiropidion (323),none,,
 tetraniliprole,sugarcane,Tetraniliprole (324),none,,
 tetraniliprole,okra,Tetraniliprole (324),group,0.4,"Fruiting vegetables, other than cucurbits (group)"
 tetraniliprole,cabbage,Tetraniliprole (324),commodity,2.0,"Cabbages, head"
-tetraniliprole,chilli,Tetraniliprole (324),commodity,4.0,"Peppers chili, dried"
+tetraniliprole,chilli,Tetraniliprole (324),group,0.4,"Fruiting vegetables, other than cucurbits (group)"
 tetraniliprole,brinjal,Tetraniliprole (324),group,0.4,"Fruiting vegetables, other than cucurbits (group)"
 spirotetramat,tomato,Spirotetramat (234),group,1.0,"Fruiting vegetables, other than cucurbits (group)"
 lambda-cyhalothrin,group:citrus,Cyhalothrin (includes lambda-cyhalothrin) (146),commodity,0.2,Citrus fruits (group)
@@ -370,7 +370,7 @@ carboxin,barley,,none,,
 carboxin,cottonseed,,none,,
 chlorothalonil,apple,Chlorothalonil (81),none,,
 chlorothalonil,grape,Chlorothalonil (81),commodity,3.0,Grapes
-chlorothalonil,chilli,Chlorothalonil (81),commodity,70.0,"Peppers chili, dried"
+chlorothalonil,chilli,Chlorothalonil (81),subgroup,7.0,Peppers (subgroup)
 chlorothalonil,cauliflower,Chlorothalonil (81),subgroup,5.0,"Flowerhead brassicas (includes Broccoli: Broccoli, Chinese and cauliflower)"
 chlorothalonil,watermelon,Chlorothalonil (81),none,,
 copper oxychloride,grape,,none,,
@@ -546,7 +546,7 @@ ziram,apple,Dithiocarbamates (105),group,5.0,Pome fruits (group)
 ziram,tomato,Dithiocarbamates (105),commodity,2.0,Tomato
 zoxamide,grape,Zoxamide (227),commodity,5.0,Grapes
 boscalid,tomato,Boscalid (221),group,3.0,"Fruiting vegetables, other than cucurbits (group)"
-boscalid,chilli,Boscalid (221),commodity,10.0,"Peppers chili, dried"
+boscalid,chilli,Boscalid (221),group,3.0,"Fruiting vegetables, other than cucurbits (group)"
 azoxystrobin,soybean,Azoxystrobin (229),commodity,0.5,Soya bean (dry)
 carbendazim,soybean,,none,,
 azoxystrobin,groundnut,Azoxystrobin (229),commodity,0.2,Peanut
@@ -611,7 +611,7 @@ propamocarb hydrochloride,potato,Propamocarb (148),commodity,0.3,Potato
 fluopicolide,tomato,Fluopicolide (235),group,1.0,"Fruiting vegetables, other than cucurbits (group)"
 propamocarb hydrochloride,tomato,Propamocarb (148),commodity,2.0,Tomato
 fluopicolide,cucumber,Fluopicolide (235),group,0.5,"Fruiting vegetables, cucurbits (group)"
-fluopyram,chilli,Fluopyram (243),commodity,30.0,"Peppers chili, dried"
+fluopyram,chilli,Fluopyram (243),subgroup,3.0,Peppers (subgroup)
 fluopyram,rice,Fluopyram (243),commodity,4.0,Rice
 fluopyram,apple,Fluopyram (243),group,0.5,Pome fruits (group)
 fluopyram,onion,Fluopyram (243),commodity,0.07,"Onion, bulb"
@@ -624,7 +624,7 @@ trifloxystrobin,rice,Trifloxystrobin (213),commodity,5.0,Rice
 fluopyram,okra,Fluopyram (243),none,,
 trifloxystrobin,okra,Trifloxystrobin (213),none,,
 fluoxapiprolin,potato,Fluoxapiprolin (342),commodity,0.01,Potato
-fluxapyroxad,chilli,Fluxapyroxad (256),commodity,6.0,"Peppers chili, dried"
+fluxapyroxad,chilli,Fluxapyroxad (256),group,0.6,"Fruiting vegetables, other than cucurbits (group)"
 fluxapyroxad,pomegranate,Fluxapyroxad (256),none,,
 fluxapyroxad,tomato,Fluxapyroxad (256),group,0.6,"Fruiting vegetables, other than cucurbits (group)"
 fluxapyroxad,cucumber,Fluxapyroxad (256),group,0.2,"Fruiting vegetables, cucurbits (group)"
@@ -669,7 +669,7 @@ mefentrifluconazole,soybean,Mefentrifluconazole (320),commodity,0.4,Soya bean (d
 mefentrifluconazole,cottonseed,Mefentrifluconazole (320),commodity,0.2,Cotton seed
 mefentrifluconazole,tomato,Mefentrifluconazole (320),subgroup,0.7,Tomatoes (subgroup)
 mefentrifluconazole,maize,Mefentrifluconazole (320),commodity,0.01,Maize
-mefentrifluconazole,chilli,Mefentrifluconazole (320),commodity,15.0,"Peppers chili, dried"
+mefentrifluconazole,chilli,Mefentrifluconazole (320),subgroup,1.5,Peppers (subgroup)
 mefentrifluconazole,rice,Mefentrifluconazole (320),commodity,5.0,Rice
 metalaxyl-m,pomegranate,Metalaxyl (138),none,,
 metalaxyl-m,group:citrus,Metalaxyl (138),commodity,5.0,Citrus fruits (group)
@@ -708,7 +708,7 @@ pydiflumetofen,cottonseed,Pydiflumetofen (309),commodity,0.6,Cotton seed
 pydiflumetofen,soybean,Pydiflumetofen (309),subgroup,0.4,Dry beans (subgroup)
 pydiflumetofen,wheat,Pydiflumetofen (309),subgroup,0.4,"Wheat, similar grains, and pseudocereals without husks (subgroup)"
 pydiflumetofen,grape,Pydiflumetofen (309),subgroup,1.5,Small fruit vine climbing (subgroup)
-pydiflumetofen,chilli,Pydiflumetofen (309),commodity,5.0,"Peppers chili, dried"
+pydiflumetofen,chilli,Pydiflumetofen (309),group,0.5,"Fruiting vegetables, other than cucurbits (group)"
 pydiflumetofen,tomato,Pydiflumetofen (309),group,0.5,"Fruiting vegetables, other than cucurbits (group)"
 pydiflumetofen,groundnut,Pydiflumetofen (309),commodity,0.05,Peanut
 epoxiconazole,groundnut,,none,,
